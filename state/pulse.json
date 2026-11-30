@@ -105,42 +105,42 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 52,
-     "win_rate": 0.3269230769230769,
-     "avg_r": -0.03780938887369288,
-     "total_r": -1.9660882214320299,
+     "trades": 50,
+     "win_rate": 0.32,
+     "avg_r": 0.009499040796684462,
+     "total_r": 0.47495203983422307,
      "sessions": 60
     },
     "orb": {
      "trades": 55,
      "win_rate": 0.34545454545454546,
-     "avg_r": -0.07661442260635662,
-     "total_r": -4.213793243349614,
+     "avg_r": -0.0727389424087559,
+     "total_r": -4.000641832481575,
      "sessions": 60
     },
     "fade": {
-     "trades": 3,
-     "win_rate": 0.6666666666666666,
-     "avg_r": 0.20135717889284946,
-     "total_r": 0.6040715366785484,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_r": 0.27819012704108237,
+     "total_r": 0.5563802540821647,
      "sessions": 60
     },
     "vwap": {
-     "trades": 169,
-     "win_rate": 0.2485207100591716,
-     "avg_r": -0.02091228681685119,
-     "total_r": -3.534176472047851,
+     "trades": 193,
+     "win_rate": 0.21243523316062177,
+     "avg_r": -0.07062013627303325,
+     "total_r": -13.629686300695418,
      "sessions": 60
     },
     "late": {
      "trades": 49,
      "win_rate": 0.32653061224489793,
-     "avg_r": -0.23915049707216443,
-     "total_r": -11.718374356536057,
+     "avg_r": -0.2508296412931075,
+     "total_r": -12.290652423362266,
      "sessions": 60
     }
    },
-   "record_at": "2026-11-28T07:00:40.000178+00:00",
+   "record_at": "2026-11-30T09:10:40.000182+00:00",
    "last_bar": "2026-11-27 12:55:00-05:00",
    "brief_day": "2026-11-27",
    "stance": "up|None",
@@ -677,7 +677,28 @@
   "https://www.trumpstruth.org/statuses/43758",
   "https://www.trumpstruth.org/statuses/43757",
   "https://www.trumpstruth.org/statuses/43762",
-  "https://www.trumpstruth.org/statuses/43761"
+  "https://www.trumpstruth.org/statuses/43761",
+  "https://www.trumpstruth.org/statuses/43768",
+  "https://www.trumpstruth.org/statuses/43767",
+  "https://www.trumpstruth.org/statuses/43766",
+  "https://www.trumpstruth.org/statuses/43765",
+  "https://www.trumpstruth.org/statuses/43764",
+  "https://www.trumpstruth.org/statuses/43763",
+  "https://www.trumpstruth.org/statuses/43769",
+  "https://www.trumpstruth.org/statuses/43770",
+  "https://www.trumpstruth.org/statuses/43772",
+  "https://www.trumpstruth.org/statuses/43771",
+  "https://www.trumpstruth.org/statuses/43773",
+  "https://www.trumpstruth.org/statuses/43774",
+  "https://www.trumpstruth.org/statuses/43776",
+  "https://www.trumpstruth.org/statuses/43778",
+  "https://www.trumpstruth.org/statuses/43777",
+  "https://www.trumpstruth.org/statuses/43780",
+  "https://www.trumpstruth.org/statuses/43779",
+  "https://www.trumpstruth.org/statuses/43782",
+  "https://www.trumpstruth.org/statuses/43781",
+  "https://www.trumpstruth.org/statuses/43783",
+  "https://www.trumpstruth.org/statuses/43784"
  ],
  "trump_checks": [],
  "trump_seeded": true,
@@ -697,10 +718,10 @@
    "last": 1794459641.3043454
   },
   "nightly scan": {
-   "day": "2026-11-28",
+   "day": "2026-11-30",
    "tries": 1,
    "done": true,
-   "last": 1795825540.346691
+   "last": 1796010802.2877104
   },
   "weekly learning": {
    "day": "2026-11-27",
@@ -715,7 +736,7 @@
    "last": 1794465041.5383055
   }
  },
- "scan_day": "2026-11-28",
+ "scan_day": "2026-11-30",
  "trump_record": {
   "Iran / war / strikes": [
    3,
