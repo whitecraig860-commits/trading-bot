@@ -140,12 +140,12 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-11-30T09:10:40.000182+00:00",
-   "last_bar": "2026-11-27 12:55:00-05:00",
-   "brief_day": "2026-11-27",
+   "record_at": "2026-11-30T14:25:40.000199+00:00",
+   "last_bar": "2026-11-30 09:35:00-05:00",
+   "brief_day": "2026-11-30",
    "stance": "up|None",
-   "pending": null,
-   "pending_n": 0,
+   "pending": "none|None",
+   "pending_n": 1,
    "alerts": {},
    "changes": {
     "2026-11-27": 1
