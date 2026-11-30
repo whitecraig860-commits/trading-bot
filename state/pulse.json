@@ -105,17 +105,17 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 50,
-     "win_rate": 0.32,
-     "avg_r": 0.009499040796684462,
-     "total_r": 0.47495203983422307,
+     "trades": 51,
+     "win_rate": 0.3333333333333333,
+     "avg_r": 0.025029877203130133,
+     "total_r": 1.2765237373596368,
      "sessions": 60
     },
     "orb": {
-     "trades": 55,
-     "win_rate": 0.34545454545454546,
-     "avg_r": -0.0727389424087559,
-     "total_r": -4.000641832481575,
+     "trades": 57,
+     "win_rate": 0.3333333333333333,
+     "avg_r": -0.10362372792391944,
+     "total_r": -5.906552491663408,
      "sessions": 60
     },
     "fade": {
@@ -126,31 +126,31 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 193,
-     "win_rate": 0.21243523316062177,
-     "avg_r": -0.07062013627303325,
-     "total_r": -13.629686300695418,
+     "trades": 195,
+     "win_rate": 0.2,
+     "avg_r": -0.09569630834868499,
+     "total_r": -18.660780127993572,
      "sessions": 60
     },
     "late": {
-     "trades": 49,
-     "win_rate": 0.32653061224489793,
-     "avg_r": -0.2508296412931075,
-     "total_r": -12.290652423362266,
+     "trades": 48,
+     "win_rate": 0.3125,
+     "avg_r": -0.2852196895655181,
+     "total_r": -13.690545099144867,
      "sessions": 60
     }
    },
-   "record_at": "2026-11-30T14:25:40.000199+00:00",
-   "last_bar": "2026-11-30 09:35:00-05:00",
+   "record_at": "2026-11-30T19:40:40.000174+00:00",
+   "last_bar": "2026-11-30 15:00:00-05:00",
    "brief_day": "2026-11-30",
    "stance": "up|None",
-   "pending": "none|None",
-   "pending_n": 1,
+   "pending": null,
+   "pending_n": 0,
    "alerts": {},
    "changes": {
-    "2026-11-27": 1
+    "2026-11-30": 1
    },
-   "last_change_at": "2026-11-27T15:25:40.000146+00:00",
+   "last_change_at": "2026-11-30T15:10:40.000176+00:00",
    "stance_desc": "TRENDING UP"
   },
   "IWM": {
@@ -698,7 +698,8 @@
   "https://www.trumpstruth.org/statuses/43782",
   "https://www.trumpstruth.org/statuses/43781",
   "https://www.trumpstruth.org/statuses/43783",
-  "https://www.trumpstruth.org/statuses/43784"
+  "https://www.trumpstruth.org/statuses/43784",
+  "https://www.trumpstruth.org/statuses/43785"
  ],
  "trump_checks": [],
  "trump_seeded": true,
@@ -740,7 +741,7 @@
  "trump_record": {
   "Iran / war / strikes": [
    3,
-   12
+   13
   ],
   "tariffs raised": [
    0,
