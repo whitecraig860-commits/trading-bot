@@ -1,0 +1,170 @@
+{
+ "trade": {
+  "side": 1,
+  "t": "2026-12-01 11:10:03",
+  "entry": 667.9,
+  "qty": 1.97,
+  "atr": 1.7764285714285555,
+  "best": 0.42000000000007276
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10",
+  "10:20",
+  "10:30",
+  "10:40",
+  "10:50",
+  "11:00",
+  "11:10"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-01 10:00:05",
+   "out": "rejected",
+   "why": "blocked by context: choppy market (Bullish, 4 EMA 20 crosses in 30 min)",
+   "ind": {
+    "price": 666.21,
+    "vwap": 662.03,
+    "range_high": 662.45,
+    "range_low": 659.61,
+    "atr5m": 1.788,
+    "noise_band_pct": 0.52,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 71.7
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 666.21
+   }
+  },
+  {
+   "t": "2026-12-01 10:10:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 662.7,
+    "vwap": 662.25,
+    "range_high": 662.45,
+    "range_low": 659.61,
+    "atr5m": 2.098,
+    "noise_band_pct": 0.563,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 45.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:20:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 661.62,
+    "vwap": 662.12,
+    "range_high": 662.45,
+    "range_low": 659.61,
+    "atr5m": 2.248,
+    "noise_band_pct": 0.682,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.6
+   }
+  },
+  {
+   "t": "2026-12-01 10:30:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 661.75,
+    "vwap": 662.1,
+    "range_high": 662.45,
+    "range_low": 659.61,
+    "atr5m": 2.33,
+    "noise_band_pct": 0.729,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 47.2
+   }
+  },
+  {
+   "t": "2026-12-01 10:40:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 664.43,
+    "vwap": 662.22,
+    "range_high": 662.45,
+    "range_low": 659.61,
+    "atr5m": 2.312,
+    "noise_band_pct": 0.818,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 63.3
+   }
+  },
+  {
+   "t": "2026-12-01 10:50:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 665.66,
+    "vwap": 662.4,
+    "range_high": 662.45,
+    "range_low": 659.61,
+    "atr5m": 2.002,
+    "noise_band_pct": 0.943,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 66.9
+   }
+  },
+  {
+   "t": "2026-12-01 11:00:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 666.79,
+    "vwap": 662.64,
+    "range_high": 662.45,
+    "range_low": 659.61,
+    "atr5m": 1.847,
+    "noise_band_pct": 0.898,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 63.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:10:03",
+   "out": "entered",
+   "why": "breakout up: bought QQQ at 667.89",
+   "ind": {
+    "price": 667.89,
+    "vwap": 662.84,
+    "range_high": 662.45,
+    "range_low": 659.61,
+    "atr5m": 1.776,
+    "noise_band_pct": 0.94,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 68.7
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 667.89
+   }
+  }
+ ]
+}

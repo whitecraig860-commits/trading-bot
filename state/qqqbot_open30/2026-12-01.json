@@ -1,0 +1,3098 @@
+{
+ "trades": [
+  {
+   "t": "2026-12-01 10:00:05",
+   "type": "C",
+   "strike": 666.0,
+   "expiry": "2026-12-02",
+   "entry": 4.33,
+   "trigger": "OPEN30",
+   "qqq": 666.21,
+   "stop_px": 3.9,
+   "target_px": 4.76,
+   "ctx": {
+    "trend": "Bullish",
+    "volatility": "Normal",
+    "vwap": 662.03,
+    "ema20": 663.99,
+    "rsi": 71.6,
+    "choppy": true
+   },
+   "mark": 3.79,
+   "mark_t": "2026-12-01 10:00:48",
+   "exit": 3.79,
+   "exit_t": "2026-12-01 10:00:48",
+   "why": "stop",
+   "pnl": -54.06
+  }
+ ],
+ "open": null,
+ "range_done": [
+  "open30"
+ ],
+ "sent": [],
+ "seen_bars": 0,
+ "decisions": [
+  {
+   "t": "2026-12-01 09:30:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:31:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:32:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:33:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:34:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:35:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:36:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:37:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:38:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:39:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:40:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:41:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:42:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:43:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:44:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 09:45:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.23,
+    "vwap": 660.95,
+    "ema9": 661.04,
+    "ema20": 660.7,
+    "ema50": 660.15,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 60.6
+   }
+  },
+  {
+   "t": "2026-12-01 09:46:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.47,
+    "vwap": 661.08,
+    "ema9": 661.32,
+    "ema20": 660.86,
+    "ema50": 660.25,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.7
+   }
+  },
+  {
+   "t": "2026-12-01 09:47:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.15,
+    "vwap": 661.21,
+    "ema9": 661.49,
+    "ema20": 660.99,
+    "ema50": 660.32,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.3
+   }
+  },
+  {
+   "t": "2026-12-01 09:48:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.24,
+    "vwap": 661.23,
+    "ema9": 661.64,
+    "ema20": 661.11,
+    "ema50": 660.4,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.7
+   }
+  },
+  {
+   "t": "2026-12-01 09:49:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.11,
+    "vwap": 661.3,
+    "ema9": 662.13,
+    "ema20": 661.39,
+    "ema50": 660.54,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 68.3
+   }
+  },
+  {
+   "t": "2026-12-01 09:50:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.73,
+    "vwap": 661.39,
+    "ema9": 662.65,
+    "ema20": 661.71,
+    "ema50": 660.71,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 70.5
+   }
+  },
+  {
+   "t": "2026-12-01 09:51:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.3,
+    "vwap": 661.46,
+    "ema9": 662.98,
+    "ema20": 661.96,
+    "ema50": 660.85,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 67.0
+   }
+  },
+  {
+   "t": "2026-12-01 09:52:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.84,
+    "vwap": 661.52,
+    "ema9": 663.15,
+    "ema20": 662.14,
+    "ema50": 660.96,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 63.4
+   }
+  },
+  {
+   "t": "2026-12-01 09:53:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.95,
+    "vwap": 661.54,
+    "ema9": 663.31,
+    "ema20": 662.31,
+    "ema50": 661.08,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 63.9
+   }
+  },
+  {
+   "t": "2026-12-01 09:54:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.96,
+    "vwap": 661.57,
+    "ema9": 663.44,
+    "ema20": 662.47,
+    "ema50": 661.19,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 63.9
+   }
+  },
+  {
+   "t": "2026-12-01 09:55:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.62,
+    "vwap": 661.59,
+    "ema9": 663.68,
+    "ema20": 662.67,
+    "ema50": 661.33,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 67.1
+   }
+  },
+  {
+   "t": "2026-12-01 09:56:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.53,
+    "vwap": 661.71,
+    "ema9": 664.05,
+    "ema20": 662.94,
+    "ema50": 661.49,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 70.9
+   }
+  },
+  {
+   "t": "2026-12-01 09:57:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.74,
+    "vwap": 661.77,
+    "ema9": 664.39,
+    "ema20": 663.21,
+    "ema50": 661.66,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 71.7
+   }
+  },
+  {
+   "t": "2026-12-01 09:58:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.0,
+    "vwap": 661.84,
+    "ema9": 664.71,
+    "ema20": 663.48,
+    "ema50": 661.83,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 72.7
+   }
+  },
+  {
+   "t": "2026-12-01 09:59:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.48,
+    "vwap": 661.94,
+    "ema9": 665.06,
+    "ema20": 663.76,
+    "ema50": 662.01,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 74.5
+   }
+  },
+  {
+   "t": "2026-12-01 10:00:05",
+   "out": "entered",
+   "why": "OPEN30 up cross at 666.21: bought the CALL",
+   "ind": {
+    "price": 666.21,
+    "vwap": 662.03,
+    "ema9": 665.29,
+    "ema20": 663.99,
+    "ema50": 662.18,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 71.6
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "OPEN30",
+    "qqq": 666.21
+   }
+  },
+  {
+   "t": "2026-12-01 10:00:48",
+   "out": "exited",
+   "why": "stop: sold at the bid 3.79 (bought 4.33), -54.06 USD",
+   "ind": null
+  },
+  {
+   "t": "2026-12-01 10:01:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.24,
+    "vwap": 662.13,
+    "ema9": 665.08,
+    "ema20": 664.02,
+    "ema50": 662.26,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 54.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:02:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.44,
+    "vwap": 662.15,
+    "ema9": 664.95,
+    "ema20": 664.06,
+    "ema50": 662.34,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 56.0
+   }
+  },
+  {
+   "t": "2026-12-01 10:03:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.66,
+    "vwap": 662.16,
+    "ema9": 664.7,
+    "ema20": 664.02,
+    "ema50": 662.39,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 50.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:04:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.52,
+    "vwap": 662.17,
+    "ema9": 664.26,
+    "ema20": 663.88,
+    "ema50": 662.4,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.2
+   }
+  },
+  {
+   "t": "2026-12-01 10:05:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.24,
+    "vwap": 662.18,
+    "ema9": 664.06,
+    "ema20": 663.82,
+    "ema50": 662.43,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 48.7
+   }
+  },
+  {
+   "t": "2026-12-01 10:06:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.59,
+    "vwap": 662.2,
+    "ema9": 663.96,
+    "ema20": 663.79,
+    "ema50": 662.48,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 50.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:07:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.89,
+    "vwap": 662.22,
+    "ema9": 663.75,
+    "ema20": 663.71,
+    "ema50": 662.49,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 46.7
+   }
+  },
+  {
+   "t": "2026-12-01 10:08:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.86,
+    "vwap": 662.23,
+    "ema9": 663.77,
+    "ema20": 663.72,
+    "ema50": 662.55,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 52.4
+   }
+  },
+  {
+   "t": "2026-12-01 10:09:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.29,
+    "vwap": 662.24,
+    "ema9": 663.67,
+    "ema20": 663.68,
+    "ema50": 662.58,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 49.1
+   }
+  },
+  {
+   "t": "2026-12-01 10:10:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.7,
+    "vwap": 662.25,
+    "ema9": 663.48,
+    "ema20": 663.59,
+    "ema50": 662.58,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 45.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:11:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.82,
+    "vwap": 662.25,
+    "ema9": 663.35,
+    "ema20": 663.52,
+    "ema50": 662.59,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 46.6
+   }
+  },
+  {
+   "t": "2026-12-01 10:12:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.09,
+    "vwap": 662.27,
+    "ema9": 663.3,
+    "ema20": 663.47,
+    "ema50": 662.61,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 48.4
+   }
+  },
+  {
+   "t": "2026-12-01 10:13:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.86,
+    "vwap": 662.27,
+    "ema9": 663.21,
+    "ema20": 663.42,
+    "ema50": 662.62,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 46.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:14:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.65,
+    "vwap": 662.27,
+    "ema9": 662.9,
+    "ema20": 663.25,
+    "ema50": 662.58,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 40.2
+   }
+  },
+  {
+   "t": "2026-12-01 10:15:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 660.53,
+    "vwap": 662.19,
+    "ema9": 662.42,
+    "ema20": 662.99,
+    "ema50": 662.5,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 35.1
+   }
+  },
+  {
+   "t": "2026-12-01 10:16:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 660.84,
+    "vwap": 662.18,
+    "ema9": 662.11,
+    "ema20": 662.78,
+    "ema50": 662.44,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 37.4
+   }
+  },
+  {
+   "t": "2026-12-01 10:17:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 660.62,
+    "vwap": 662.15,
+    "ema9": 661.81,
+    "ema20": 662.58,
+    "ema50": 662.37,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 36.4
+   }
+  },
+  {
+   "t": "2026-12-01 10:18:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.04,
+    "vwap": 662.13,
+    "ema9": 661.66,
+    "ema20": 662.43,
+    "ema50": 662.31,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 39.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:19:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.12,
+    "vwap": 662.13,
+    "ema9": 661.75,
+    "ema20": 662.4,
+    "ema50": 662.31,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 47.4
+   }
+  },
+  {
+   "t": "2026-12-01 10:20:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.62,
+    "vwap": 662.12,
+    "ema9": 661.72,
+    "ema20": 662.33,
+    "ema50": 662.28,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.6
+   }
+  },
+  {
+   "t": "2026-12-01 10:21:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.58,
+    "vwap": 662.11,
+    "ema9": 661.69,
+    "ema20": 662.26,
+    "ema50": 662.25,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.4
+   }
+  },
+  {
+   "t": "2026-12-01 10:22:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.46,
+    "vwap": 662.11,
+    "ema9": 661.65,
+    "ema20": 662.18,
+    "ema50": 662.22,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 43.6
+   }
+  },
+  {
+   "t": "2026-12-01 10:23:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.34,
+    "vwap": 662.1,
+    "ema9": 661.59,
+    "ema20": 662.1,
+    "ema50": 662.19,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 42.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:24:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.06,
+    "vwap": 662.1,
+    "ema9": 661.48,
+    "ema20": 662.0,
+    "ema50": 662.14,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 41.1
+   }
+  },
+  {
+   "t": "2026-12-01 10:25:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.21,
+    "vwap": 662.1,
+    "ema9": 661.43,
+    "ema20": 661.93,
+    "ema50": 662.11,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 42.5
+   }
+  },
+  {
+   "t": "2026-12-01 10:26:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.77,
+    "vwap": 662.09,
+    "ema9": 661.5,
+    "ema20": 661.91,
+    "ema50": 662.09,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 47.4
+   }
+  },
+  {
+   "t": "2026-12-01 10:27:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.25,
+    "vwap": 662.09,
+    "ema9": 661.65,
+    "ema20": 661.94,
+    "ema50": 662.1,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 51.3
+   }
+  },
+  {
+   "t": "2026-12-01 10:28:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.18,
+    "vwap": 662.11,
+    "ema9": 661.75,
+    "ema20": 661.97,
+    "ema50": 662.1,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 50.7
+   }
+  },
+  {
+   "t": "2026-12-01 10:29:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.72,
+    "vwap": 662.1,
+    "ema9": 661.75,
+    "ema20": 661.94,
+    "ema50": 662.09,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 46.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:30:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 661.75,
+    "vwap": 662.1,
+    "ema9": 661.75,
+    "ema20": 661.92,
+    "ema50": 662.07,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 47.2
+   }
+  },
+  {
+   "t": "2026-12-01 10:31:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 662.27,
+    "vwap": 662.1,
+    "ema9": 661.85,
+    "ema20": 661.96,
+    "ema50": 662.08,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 51.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:32:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.27,
+    "vwap": 662.11,
+    "ema9": 662.14,
+    "ema20": 662.08,
+    "ema50": 662.13,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.3
+   }
+  },
+  {
+   "t": "2026-12-01 10:33:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.21,
+    "vwap": 662.14,
+    "ema9": 662.55,
+    "ema20": 662.29,
+    "ema50": 662.21,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 64.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:34:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.58,
+    "vwap": 662.17,
+    "ema9": 662.76,
+    "ema20": 662.41,
+    "ema50": 662.26,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.1
+   }
+  },
+  {
+   "t": "2026-12-01 10:35:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.33,
+    "vwap": 662.18,
+    "ema9": 662.87,
+    "ema20": 662.5,
+    "ema50": 662.31,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 56.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:36:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.76,
+    "vwap": 662.19,
+    "ema9": 663.05,
+    "ema20": 662.62,
+    "ema50": 662.36,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.6
+   }
+  },
+  {
+   "t": "2026-12-01 10:37:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.8,
+    "vwap": 662.2,
+    "ema9": 663.2,
+    "ema20": 662.73,
+    "ema50": 662.42,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:38:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 663.97,
+    "vwap": 662.21,
+    "ema9": 663.35,
+    "ema20": 662.85,
+    "ema50": 662.48,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.0
+   }
+  },
+  {
+   "t": "2026-12-01 10:39:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.57,
+    "vwap": 662.21,
+    "ema9": 663.59,
+    "ema20": 663.01,
+    "ema50": 662.56,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 64.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:40:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.43,
+    "vwap": 662.22,
+    "ema9": 663.76,
+    "ema20": 663.15,
+    "ema50": 662.63,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 63.3
+   }
+  },
+  {
+   "t": "2026-12-01 10:41:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.39,
+    "vwap": 662.23,
+    "ema9": 663.89,
+    "ema20": 663.26,
+    "ema50": 662.7,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 62.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:42:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 664.37,
+    "vwap": 662.26,
+    "ema9": 663.98,
+    "ema20": 663.37,
+    "ema50": 662.77,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 62.6
+   }
+  },
+  {
+   "t": "2026-12-01 10:43:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.13,
+    "vwap": 662.29,
+    "ema9": 664.21,
+    "ema20": 663.54,
+    "ema50": 662.86,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 67.7
+   }
+  },
+  {
+   "t": "2026-12-01 10:44:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.32,
+    "vwap": 662.32,
+    "ema9": 664.43,
+    "ema20": 663.71,
+    "ema50": 662.96,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 68.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:45:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.63,
+    "vwap": 662.33,
+    "ema9": 664.67,
+    "ema20": 663.89,
+    "ema50": 663.06,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 70.7
+   }
+  },
+  {
+   "t": "2026-12-01 10:46:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.81,
+    "vwap": 662.33,
+    "ema9": 664.9,
+    "ema20": 664.07,
+    "ema50": 663.17,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 71.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:47:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.37,
+    "vwap": 662.34,
+    "ema9": 664.99,
+    "ema20": 664.2,
+    "ema50": 663.26,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 65.6
+   }
+  },
+  {
+   "t": "2026-12-01 10:48:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.52,
+    "vwap": 662.37,
+    "ema9": 665.1,
+    "ema20": 664.32,
+    "ema50": 663.35,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 66.7
+   }
+  },
+  {
+   "t": "2026-12-01 10:49:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.4,
+    "vwap": 662.39,
+    "ema9": 665.16,
+    "ema20": 664.43,
+    "ema50": 663.43,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 64.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:50:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.66,
+    "vwap": 662.4,
+    "ema9": 665.26,
+    "ema20": 664.54,
+    "ema50": 663.51,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 66.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:51:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.16,
+    "vwap": 662.42,
+    "ema9": 665.24,
+    "ema20": 664.6,
+    "ema50": 663.58,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 59.9
+   }
+  },
+  {
+   "t": "2026-12-01 10:52:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.13,
+    "vwap": 662.43,
+    "ema9": 665.22,
+    "ema20": 664.65,
+    "ema50": 663.64,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 59.5
+   }
+  },
+  {
+   "t": "2026-12-01 10:53:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.12,
+    "vwap": 662.44,
+    "ema9": 665.2,
+    "ema20": 664.7,
+    "ema50": 663.7,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 59.4
+   }
+  },
+  {
+   "t": "2026-12-01 10:54:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.61,
+    "vwap": 662.46,
+    "ema9": 665.28,
+    "ema20": 664.78,
+    "ema50": 663.77,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 64.0
+   }
+  },
+  {
+   "t": "2026-12-01 10:55:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.62,
+    "vwap": 662.47,
+    "ema9": 665.35,
+    "ema20": 664.86,
+    "ema50": 663.84,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 64.0
+   }
+  },
+  {
+   "t": "2026-12-01 10:56:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.1,
+    "vwap": 662.54,
+    "ema9": 665.7,
+    "ema20": 665.08,
+    "ema50": 663.97,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 74.2
+   }
+  },
+  {
+   "t": "2026-12-01 10:57:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.88,
+    "vwap": 662.58,
+    "ema9": 666.13,
+    "ema20": 665.34,
+    "ema50": 664.13,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 77.8
+   }
+  },
+  {
+   "t": "2026-12-01 10:58:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.78,
+    "vwap": 662.59,
+    "ema9": 666.46,
+    "ema20": 665.57,
+    "ema50": 664.27,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 76.3
+   }
+  },
+  {
+   "t": "2026-12-01 10:59:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.36,
+    "vwap": 662.61,
+    "ema9": 666.64,
+    "ema20": 665.74,
+    "ema50": 664.39,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 70.3
+   }
+  },
+  {
+   "t": "2026-12-01 11:00:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.79,
+    "vwap": 662.64,
+    "ema9": 666.67,
+    "ema20": 665.84,
+    "ema50": 664.48,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 63.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:01:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.48,
+    "vwap": 662.66,
+    "ema9": 666.63,
+    "ema20": 665.9,
+    "ema50": 664.56,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 59.5
+   }
+  },
+  {
+   "t": "2026-12-01 11:02:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.45,
+    "vwap": 662.67,
+    "ema9": 666.6,
+    "ema20": 665.96,
+    "ema50": 664.64,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 59.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:03:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.47,
+    "vwap": 662.68,
+    "ema9": 666.57,
+    "ema20": 666.0,
+    "ema50": 664.71,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 59.4
+   }
+  },
+  {
+   "t": "2026-12-01 11:04:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.17,
+    "vwap": 662.69,
+    "ema9": 666.69,
+    "ema20": 666.12,
+    "ema50": 664.8,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 64.9
+   }
+  },
+  {
+   "t": "2026-12-01 11:05:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.89,
+    "vwap": 662.7,
+    "ema9": 666.73,
+    "ema20": 666.19,
+    "ema50": 664.89,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 61.3
+   }
+  },
+  {
+   "t": "2026-12-01 11:06:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.0,
+    "vwap": 662.71,
+    "ema9": 666.78,
+    "ema20": 666.27,
+    "ema50": 664.97,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 62.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:07:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.7,
+    "vwap": 662.73,
+    "ema9": 666.97,
+    "ema20": 666.4,
+    "ema50": 665.08,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 67.3
+   }
+  },
+  {
+   "t": "2026-12-01 11:08:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.74,
+    "vwap": 662.77,
+    "ema9": 667.12,
+    "ema20": 666.53,
+    "ema50": 665.18,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 67.6
+   }
+  },
+  {
+   "t": "2026-12-01 11:09:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.73,
+    "vwap": 662.8,
+    "ema9": 667.24,
+    "ema20": 666.64,
+    "ema50": 665.28,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 67.5
+   }
+  },
+  {
+   "t": "2026-12-01 11:10:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.89,
+    "vwap": 662.84,
+    "ema9": 667.37,
+    "ema20": 666.76,
+    "ema50": 665.38,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 68.7
+   }
+  },
+  {
+   "t": "2026-12-01 11:11:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.91,
+    "vwap": 662.86,
+    "ema9": 667.48,
+    "ema20": 666.87,
+    "ema50": 665.48,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 68.8
+   }
+  },
+  {
+   "t": "2026-12-01 11:12:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.6,
+    "vwap": 662.89,
+    "ema9": 667.5,
+    "ema20": 666.94,
+    "ema50": 665.56,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 63.6
+   }
+  },
+  {
+   "t": "2026-12-01 11:13:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.32,
+    "vwap": 662.93,
+    "ema9": 667.47,
+    "ema20": 666.98,
+    "ema50": 665.63,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 59.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:14:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.6,
+    "vwap": 662.96,
+    "ema9": 667.49,
+    "ema20": 667.04,
+    "ema50": 665.71,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 62.0
+   }
+  },
+  {
+   "t": "2026-12-01 11:15:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.62,
+    "vwap": 663.02,
+    "ema9": 667.52,
+    "ema20": 667.09,
+    "ema50": 665.79,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 62.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:16:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.72,
+    "vwap": 663.03,
+    "ema9": 667.56,
+    "ema20": 667.15,
+    "ema50": 665.86,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 63.3
+   }
+  },
+  {
+   "t": "2026-12-01 11:17:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.27,
+    "vwap": 663.06,
+    "ema9": 667.5,
+    "ema20": 667.16,
+    "ema50": 665.92,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 55.8
+   }
+  },
+  {
+   "t": "2026-12-01 11:18:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.03,
+    "vwap": 663.09,
+    "ema9": 667.41,
+    "ema20": 667.15,
+    "ema50": 665.96,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 52.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:19:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.52,
+    "vwap": 663.11,
+    "ema9": 667.23,
+    "ema20": 667.09,
+    "ema50": 665.98,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 45.6
+   }
+  },
+  {
+   "t": "2026-12-01 11:20:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.46,
+    "vwap": 663.13,
+    "ema9": 667.08,
+    "ema20": 667.03,
+    "ema50": 666.0,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 44.8
+   }
+  },
+  {
+   "t": "2026-12-01 11:21:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.32,
+    "vwap": 663.15,
+    "ema9": 666.93,
+    "ema20": 666.96,
+    "ema50": 666.01,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.1
+   }
+  },
+  {
+   "t": "2026-12-01 11:22:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.21,
+    "vwap": 663.2,
+    "ema9": 666.78,
+    "ema20": 666.89,
+    "ema50": 666.02,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.8
+   }
+  },
+  {
+   "t": "2026-12-01 11:23:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.54,
+    "vwap": 663.32,
+    "ema9": 666.73,
+    "ema20": 666.86,
+    "ema50": 666.04,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.1
+   }
+  },
+  {
+   "t": "2026-12-01 11:24:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.72,
+    "vwap": 663.33,
+    "ema9": 666.73,
+    "ema20": 666.85,
+    "ema50": 666.07,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 49.8
+   }
+  },
+  {
+   "t": "2026-12-01 11:25:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.41,
+    "vwap": 663.34,
+    "ema9": 666.67,
+    "ema20": 666.8,
+    "ema50": 666.08,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 45.5
+   }
+  },
+  {
+   "t": "2026-12-01 11:26:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.49,
+    "vwap": 663.35,
+    "ema9": 666.63,
+    "ema20": 666.77,
+    "ema50": 666.1,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.7
+   }
+  },
+  {
+   "t": "2026-12-01 11:27:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.96,
+    "vwap": 663.37,
+    "ema9": 666.7,
+    "ema20": 666.79,
+    "ema50": 666.13,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 53.7
+   }
+  },
+  {
+   "t": "2026-12-01 11:28:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.6,
+    "vwap": 663.42,
+    "ema9": 666.88,
+    "ema20": 666.87,
+    "ema50": 666.19,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.1
+   }
+  },
+  {
+   "t": "2026-12-01 11:29:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.35,
+    "vwap": 663.46,
+    "ema9": 666.97,
+    "ema20": 666.91,
+    "ema50": 666.23,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 57.3
+   }
+  },
+  {
+   "t": "2026-12-01 11:30:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.31,
+    "vwap": 663.54,
+    "ema9": 667.04,
+    "ema20": 666.95,
+    "ema50": 666.28,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 56.6
+   }
+  },
+  {
+   "t": "2026-12-01 11:31:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.91,
+    "vwap": 663.58,
+    "ema9": 667.01,
+    "ema20": 666.95,
+    "ema50": 666.3,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 50.8
+   }
+  },
+  {
+   "t": "2026-12-01 11:32:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.27,
+    "vwap": 663.6,
+    "ema9": 667.06,
+    "ema20": 666.98,
+    "ema50": 666.34,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 55.3
+   }
+  },
+  {
+   "t": "2026-12-01 11:33:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.29,
+    "vwap": 663.62,
+    "ema9": 667.11,
+    "ema20": 667.01,
+    "ema50": 666.38,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 55.6
+   }
+  },
+  {
+   "t": "2026-12-01 11:34:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.06,
+    "vwap": 663.67,
+    "ema9": 667.1,
+    "ema20": 667.01,
+    "ema50": 666.4,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 52.0
+   }
+  },
+  {
+   "t": "2026-12-01 11:35:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.53,
+    "vwap": 663.68,
+    "ema9": 667.19,
+    "ema20": 667.06,
+    "ema50": 666.45,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 57.9
+   }
+  },
+  {
+   "t": "2026-12-01 11:36:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.43,
+    "vwap": 663.68,
+    "ema9": 667.24,
+    "ema20": 667.1,
+    "ema50": 666.49,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 56.3
+   }
+  },
+  {
+   "t": "2026-12-01 11:37:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.98,
+    "vwap": 663.7,
+    "ema9": 666.99,
+    "ema20": 666.99,
+    "ema50": 666.47,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 39.5
+   }
+  },
+  {
+   "t": "2026-12-01 11:38:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 665.76,
+    "vwap": 663.72,
+    "ema9": 666.74,
+    "ema20": 666.87,
+    "ema50": 666.44,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 37.7
+   }
+  },
+  {
+   "t": "2026-12-01 11:39:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.24,
+    "vwap": 663.73,
+    "ema9": 666.64,
+    "ema20": 666.81,
+    "ema50": 666.43,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 43.8
+   }
+  },
+  {
+   "t": "2026-12-01 11:40:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.45,
+    "vwap": 663.73,
+    "ema9": 666.6,
+    "ema20": 666.78,
+    "ema50": 666.43,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 46.3
+   }
+  },
+  {
+   "t": "2026-12-01 11:41:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.29,
+    "vwap": 663.73,
+    "ema9": 666.54,
+    "ema20": 666.73,
+    "ema50": 666.43,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.7
+   }
+  },
+  {
+   "t": "2026-12-01 11:42:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.58,
+    "vwap": 663.73,
+    "ema9": 666.55,
+    "ema20": 666.72,
+    "ema50": 666.43,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 48.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:43:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.9,
+    "vwap": 663.74,
+    "ema9": 666.62,
+    "ema20": 666.74,
+    "ema50": 666.45,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 51.9
+   }
+  },
+  {
+   "t": "2026-12-01 11:44:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.87,
+    "vwap": 663.76,
+    "ema9": 666.67,
+    "ema20": 666.75,
+    "ema50": 666.47,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 51.5
+   }
+  },
+  {
+   "t": "2026-12-01 11:45:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.54,
+    "vwap": 663.78,
+    "ema9": 666.64,
+    "ema20": 666.73,
+    "ema50": 666.47,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 47.5
+   }
+  },
+  {
+   "t": "2026-12-01 11:46:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.88,
+    "vwap": 663.79,
+    "ema9": 666.69,
+    "ema20": 666.74,
+    "ema50": 666.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 51.7
+   }
+  },
+  {
+   "t": "2026-12-01 11:47:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.21,
+    "vwap": 663.8,
+    "ema9": 666.79,
+    "ema20": 666.79,
+    "ema50": 666.51,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 55.4
+   }
+  },
+  {
+   "t": "2026-12-01 11:48:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.28,
+    "vwap": 663.81,
+    "ema9": 666.89,
+    "ema20": 666.84,
+    "ema50": 666.54,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 56.2
+   }
+  },
+  {
+   "t": "2026-12-01 11:49:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.64,
+    "vwap": 663.82,
+    "ema9": 667.04,
+    "ema20": 666.91,
+    "ema50": 666.59,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.9
+   }
+  },
+  {
+   "t": "2026-12-01 11:50:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 668.01,
+    "vwap": 663.85,
+    "ema9": 667.24,
+    "ema20": 667.02,
+    "ema50": 666.64,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 63.4
+   }
+  },
+  {
+   "t": "2026-12-01 11:51:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.86,
+    "vwap": 663.85,
+    "ema9": 667.36,
+    "ema20": 667.1,
+    "ema50": 666.69,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.1
+   }
+  },
+  {
+   "t": "2026-12-01 11:52:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.96,
+    "vwap": 663.86,
+    "ema9": 667.48,
+    "ema20": 667.18,
+    "ema50": 666.74,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 62.0
+   }
+  },
+  {
+   "t": "2026-12-01 11:53:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.84,
+    "vwap": 663.87,
+    "ema9": 667.55,
+    "ema20": 667.24,
+    "ema50": 666.78,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 60.0
+   }
+  },
+  {
+   "t": "2026-12-01 11:54:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.77,
+    "vwap": 663.88,
+    "ema9": 667.59,
+    "ema20": 667.29,
+    "ema50": 666.82,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 58.9
+   }
+  },
+  {
+   "t": "2026-12-01 11:55:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 668.32,
+    "vwap": 663.9,
+    "ema9": 667.74,
+    "ema20": 667.39,
+    "ema50": 666.88,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 64.8
+   }
+  },
+  {
+   "t": "2026-12-01 11:56:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 668.11,
+    "vwap": 663.92,
+    "ema9": 667.81,
+    "ema20": 667.46,
+    "ema50": 666.93,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 61.1
+   }
+  },
+  {
+   "t": "2026-12-01 11:57:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 668.08,
+    "vwap": 663.93,
+    "ema9": 667.87,
+    "ema20": 667.52,
+    "ema50": 666.97,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 60.7
+   }
+  },
+  {
+   "t": "2026-12-01 11:58:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.7,
+    "vwap": 663.94,
+    "ema9": 667.83,
+    "ema20": 667.53,
+    "ema50": 667.0,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.4
+   }
+  },
+  {
+   "t": "2026-12-01 11:59:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.54,
+    "vwap": 663.94,
+    "ema9": 667.77,
+    "ema20": 667.53,
+    "ema50": 667.02,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.9
+   }
+  },
+  {
+   "t": "2026-12-01 12:00:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.82,
+    "vwap": 663.95,
+    "ema9": 667.58,
+    "ema20": 667.47,
+    "ema50": 667.02,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 42.6
+   }
+  },
+  {
+   "t": "2026-12-01 12:01:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.66,
+    "vwap": 663.96,
+    "ema9": 667.4,
+    "ema20": 667.39,
+    "ema50": 667.0,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 40.9
+   }
+  },
+  {
+   "t": "2026-12-01 12:02:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.0,
+    "vwap": 663.97,
+    "ema9": 667.32,
+    "ema20": 667.35,
+    "ema50": 667.0,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.0
+   }
+  },
+  {
+   "t": "2026-12-01 12:03:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.98,
+    "vwap": 663.99,
+    "ema9": 667.25,
+    "ema20": 667.32,
+    "ema50": 667.0,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 45.7
+   }
+  },
+  {
+   "t": "2026-12-01 12:04:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.15,
+    "vwap": 663.99,
+    "ema9": 667.23,
+    "ema20": 667.3,
+    "ema50": 667.01,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.3
+   }
+  },
+  {
+   "t": "2026-12-01 12:05:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.97,
+    "vwap": 664.0,
+    "ema9": 667.18,
+    "ema20": 667.27,
+    "ema50": 667.01,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 45.8
+   }
+  },
+  {
+   "t": "2026-12-01 12:06:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.0,
+    "vwap": 664.01,
+    "ema9": 667.14,
+    "ema20": 667.24,
+    "ema50": 667.01,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.3
+   }
+  },
+  {
+   "t": "2026-12-01 12:07:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.62,
+    "vwap": 664.01,
+    "ema9": 667.04,
+    "ema20": 667.18,
+    "ema50": 666.99,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.2
+   }
+  },
+  {
+   "t": "2026-12-01 12:08:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.32,
+    "vwap": 664.02,
+    "ema9": 666.9,
+    "ema20": 667.1,
+    "ema50": 666.96,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 37.7
+   }
+  },
+  {
+   "t": "2026-12-01 12:09:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.93,
+    "vwap": 664.04,
+    "ema9": 666.9,
+    "ema20": 667.09,
+    "ema50": 666.96,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.5
+   }
+  },
+  {
+   "t": "2026-12-01 12:10:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.56,
+    "vwap": 664.05,
+    "ema9": 666.83,
+    "ema20": 667.04,
+    "ema50": 666.95,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.1
+   }
+  },
+  {
+   "t": "2026-12-01 12:11:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.78,
+    "vwap": 664.05,
+    "ema9": 666.82,
+    "ema20": 667.01,
+    "ema50": 666.94,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.3
+   }
+  },
+  {
+   "t": "2026-12-01 12:12:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.59,
+    "vwap": 664.06,
+    "ema9": 666.78,
+    "ema20": 666.97,
+    "ema50": 666.93,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 44.0
+   }
+  },
+  {
+   "t": "2026-12-01 12:13:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.69,
+    "vwap": 664.07,
+    "ema9": 666.76,
+    "ema20": 666.94,
+    "ema50": 666.92,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 45.5
+   }
+  },
+  {
+   "t": "2026-12-01 12:14:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.38,
+    "vwap": 664.08,
+    "ema9": 666.68,
+    "ema20": 666.89,
+    "ema50": 666.9,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 41.7
+   }
+  },
+  {
+   "t": "2026-12-01 12:15:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.27,
+    "vwap": 664.08,
+    "ema9": 666.6,
+    "ema20": 666.83,
+    "ema50": 666.87,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 40.4
+   }
+  },
+  {
+   "t": "2026-12-01 12:16:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.13,
+    "vwap": 664.09,
+    "ema9": 666.51,
+    "ema20": 666.76,
+    "ema50": 666.84,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 38.7
+   }
+  },
+  {
+   "t": "2026-12-01 12:17:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.42,
+    "vwap": 664.09,
+    "ema9": 666.49,
+    "ema20": 666.73,
+    "ema50": 666.83,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 43.9
+   }
+  },
+  {
+   "t": "2026-12-01 12:18:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.99,
+    "vwap": 664.1,
+    "ema9": 666.59,
+    "ema20": 666.76,
+    "ema50": 666.83,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 52.3
+   }
+  },
+  {
+   "t": "2026-12-01 12:19:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.62,
+    "vwap": 664.11,
+    "ema9": 666.6,
+    "ema20": 666.74,
+    "ema50": 666.82,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 47.4
+   }
+  },
+  {
+   "t": "2026-12-01 12:20:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.37,
+    "vwap": 664.12,
+    "ema9": 666.55,
+    "ema20": 666.71,
+    "ema50": 666.81,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 44.3
+   }
+  },
+  {
+   "t": "2026-12-01 12:21:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.21,
+    "vwap": 664.12,
+    "ema9": 666.48,
+    "ema20": 666.66,
+    "ema50": 666.78,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 42.4
+   }
+  },
+  {
+   "t": "2026-12-01 12:22:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.34,
+    "vwap": 664.13,
+    "ema9": 666.45,
+    "ema20": 666.63,
+    "ema50": 666.77,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 44.4
+   }
+  },
+  {
+   "t": "2026-12-01 12:23:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.41,
+    "vwap": 664.13,
+    "ema9": 666.44,
+    "ema20": 666.61,
+    "ema50": 666.75,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 45.6
+   }
+  },
+  {
+   "t": "2026-12-01 12:24:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.57,
+    "vwap": 664.13,
+    "ema9": 666.47,
+    "ema20": 666.61,
+    "ema50": 666.74,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 48.2
+   }
+  },
+  {
+   "t": "2026-12-01 12:25:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.81,
+    "vwap": 664.14,
+    "ema9": 666.54,
+    "ema20": 666.62,
+    "ema50": 666.75,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.9
+   }
+  },
+  {
+   "t": "2026-12-01 12:26:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.45,
+    "vwap": 664.15,
+    "ema9": 666.72,
+    "ema20": 666.7,
+    "ema50": 666.77,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 60.2
+   }
+  },
+  {
+   "t": "2026-12-01 12:27:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.46,
+    "vwap": 664.16,
+    "ema9": 666.87,
+    "ema20": 666.78,
+    "ema50": 666.8,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 60.3
+   }
+  },
+  {
+   "t": "2026-12-01 12:28:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.96,
+    "vwap": 664.17,
+    "ema9": 666.89,
+    "ema20": 666.79,
+    "ema50": 666.81,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 52.2
+   }
+  },
+  {
+   "t": "2026-12-01 12:29:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.99,
+    "vwap": 664.17,
+    "ema9": 666.91,
+    "ema20": 666.81,
+    "ema50": 666.81,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 52.5
+   }
+  },
+  {
+   "t": "2026-12-01 12:30:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.09,
+    "vwap": 664.18,
+    "ema9": 666.94,
+    "ema20": 666.84,
+    "ema50": 666.83,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 54.0
+   }
+  },
+  {
+   "t": "2026-12-01 12:31:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.48,
+    "vwap": 664.19,
+    "ema9": 667.05,
+    "ema20": 666.9,
+    "ema50": 666.85,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 59.2
+   }
+  },
+  {
+   "t": "2026-12-01 12:32:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.17,
+    "vwap": 664.2,
+    "ema9": 667.07,
+    "ema20": 666.92,
+    "ema50": 666.86,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 54.0
+   }
+  },
+  {
+   "t": "2026-12-01 12:33:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.36,
+    "vwap": 664.2,
+    "ema9": 667.13,
+    "ema20": 666.97,
+    "ema50": 666.88,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 56.5
+   }
+  },
+  {
+   "t": "2026-12-01 12:34:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.8,
+    "vwap": 664.21,
+    "ema9": 667.07,
+    "ema20": 666.95,
+    "ema50": 666.88,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.2
+   }
+  },
+  {
+   "t": "2026-12-01 12:35:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.64,
+    "vwap": 664.21,
+    "ema9": 666.98,
+    "ema20": 666.92,
+    "ema50": 666.87,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.1
+   }
+  },
+  {
+   "t": "2026-12-01 12:36:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.08,
+    "vwap": 664.21,
+    "ema9": 667.0,
+    "ema20": 666.94,
+    "ema50": 666.88,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 52.2
+   }
+  },
+  {
+   "t": "2026-12-01 12:37:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 666.98,
+    "vwap": 664.22,
+    "ema9": 667.0,
+    "ema20": 666.94,
+    "ema50": 666.88,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.8
+   }
+  },
+  {
+   "t": "2026-12-01 12:38:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.21,
+    "vwap": 664.23,
+    "ema9": 667.04,
+    "ema20": 666.97,
+    "ema50": 666.9,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 53.9
+   }
+  },
+  {
+   "t": "2026-12-01 12:39:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.35,
+    "vwap": 664.24,
+    "ema9": 667.1,
+    "ema20": 667.0,
+    "ema50": 666.91,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.7
+   }
+  },
+  {
+   "t": "2026-12-01 12:40:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.28,
+    "vwap": 664.24,
+    "ema9": 667.14,
+    "ema20": 667.03,
+    "ema50": 666.93,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.6
+   }
+  },
+  {
+   "t": "2026-12-01 12:41:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.67,
+    "vwap": 664.24,
+    "ema9": 667.24,
+    "ema20": 667.09,
+    "ema50": 666.96,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 59.6
+   }
+  },
+  {
+   "t": "2026-12-01 12:42:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.67,
+    "vwap": 664.24,
+    "ema9": 667.24,
+    "ema20": 667.09,
+    "ema50": 666.96,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 59.6
+   }
+  },
+  {
+   "t": "2026-12-01 12:43:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 668.13,
+    "vwap": 664.26,
+    "ema9": 667.42,
+    "ema20": 667.19,
+    "ema50": 667.0,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 64.6
+   }
+  },
+  {
+   "t": "2026-12-01 12:44:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.85,
+    "vwap": 664.26,
+    "ema9": 667.51,
+    "ema20": 667.25,
+    "ema50": 667.04,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 59.8
+   }
+  },
+  {
+   "t": "2026-12-01 12:45:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.69,
+    "vwap": 664.27,
+    "ema9": 667.54,
+    "ema20": 667.29,
+    "ema50": 667.06,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 57.1
+   }
+  },
+  {
+   "t": "2026-12-01 12:46:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.63,
+    "vwap": 664.31,
+    "ema9": 667.56,
+    "ema20": 667.33,
+    "ema50": 667.08,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 56.1
+   }
+  },
+  {
+   "t": "2026-12-01 12:47:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 668.02,
+    "vwap": 664.35,
+    "ema9": 667.65,
+    "ema20": 667.39,
+    "ema50": 667.12,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 60.9
+   }
+  },
+  {
+   "t": "2026-12-01 12:48:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 668.14,
+    "vwap": 664.37,
+    "ema9": 667.75,
+    "ema20": 667.46,
+    "ema50": 667.16,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 62.3
+   }
+  },
+  {
+   "t": "2026-12-01 12:49:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 667.84,
+    "vwap": 664.38,
+    "ema9": 667.77,
+    "ema20": 667.5,
+    "ema50": 667.19,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 56.9
+   }
+  }
+ ]
+}
