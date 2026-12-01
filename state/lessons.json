@@ -316,16 +316,41 @@
 "findings": [
 "gave it back"
 ]
+},
+{
+"id": "IXI.L|breakout|2026-10-28",
+"kind": "daily",
+"setup": "breakout",
+"symbol": "IXI.L",
+"r": 0.08936880191825612,
+"conditions": [],
+"date": "2026-12-01",
+"findings": [
+"gave some back"
+]
 }
 ],
-"pending": [],
+"pending": [
+{
+"id": "IXI.L|breakout|2026-10-28",
+"symbol": "IXI.L",
+"exit_date": "2026-12-01",
+"entry": 11.75,
+"stop": 9.218355901123676,
+"exit": 12.0,
+"long": true,
+"reason": "trailing stop",
+"r": 0.08936880191825612,
+"setup": "breakout"
+}
+],
 "paper_tables": {
 "daily|breakout": {
 "all": {
-"n": 3,
-"avg": -1.1160805936201978,
-"win": 0.0,
-"sd": 0.14811421863542176
+"n": 4,
+"avg": -0.8147182447355843,
+"win": 0.25,
+"sd": 0.6147375666160265
 },
 "cond": {
 "2-3 ATR from the 20-day average (stretched)": {
@@ -431,11 +456,18 @@
 "avg": -1.0410087179444778,
 "win": 0.0,
 "sd": 0.0
+},
+"IXI.L": {
+"n": 1,
+"avg": 0.08936880191825612,
+"win": 1.0,
+"sd": 0.0
 }
 },
 "finding": {
 "gapped through the stop": 1,
-"gave it back": 1
+"gave it back": 1,
+"gave some back": 1
 }
 },
 "daily|pullback": {
