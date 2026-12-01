@@ -19,7 +19,14 @@
   "12:10",
   "12:20",
   "12:30",
-  "12:40"
+  "12:40",
+  "13:00",
+  "13:10",
+  "13:20",
+  "13:30",
+  "13:40",
+  "13:50",
+  "14:00"
  ],
  "decisions": [
   {
@@ -309,6 +316,125 @@
     "choppy": false,
     "volatility": "Low",
     "rsi": 56.2
+   }
+  },
+  {
+   "t": "2026-12-01 13:00:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 738.36,
+    "vwap": 737.16,
+    "range_high": 736.6,
+    "range_low": 734.45,
+    "atr5m": 0.651,
+    "noise_band_pct": 0.821,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 42.7
+   }
+  },
+  {
+   "t": "2026-12-01 13:10:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 738.78,
+    "vwap": 737.2,
+    "range_high": 736.6,
+    "range_low": 734.45,
+    "atr5m": 0.62,
+    "noise_band_pct": 0.832,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.6
+   }
+  },
+  {
+   "t": "2026-12-01 13:20:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 738.46,
+    "vwap": 737.23,
+    "range_high": 736.6,
+    "range_low": 734.45,
+    "atr5m": 0.574,
+    "noise_band_pct": 0.862,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.8
+   }
+  },
+  {
+   "t": "2026-12-01 13:30:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 738.12,
+    "vwap": 737.25,
+    "range_high": 736.6,
+    "range_low": 734.45,
+    "atr5m": 0.525,
+    "noise_band_pct": 0.845,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.5
+   }
+  },
+  {
+   "t": "2026-12-01 13:40:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 738.27,
+    "vwap": 737.28,
+    "range_high": 736.6,
+    "range_low": 734.45,
+    "atr5m": 0.496,
+    "noise_band_pct": 0.83,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.5
+   }
+  },
+  {
+   "t": "2026-12-01 13:50:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 739.0,
+    "vwap": 737.3,
+    "range_high": 736.6,
+    "range_low": 734.45,
+    "atr5m": 0.525,
+    "noise_band_pct": 0.861,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 65.5
+   }
+  },
+  {
+   "t": "2026-12-01 14:00:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 738.62,
+    "vwap": 737.34,
+    "range_high": 736.6,
+    "range_low": 734.45,
+    "atr5m": 0.51,
+    "noise_band_pct": 0.807,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.9
    }
   }
  ]
