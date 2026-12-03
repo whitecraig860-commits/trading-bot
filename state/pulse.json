@@ -126,10 +126,10 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 158,
-     "win_rate": 0.2468354430379747,
-     "avg_r": -0.03814772442423045,
-     "total_r": -6.027340459028411,
+     "trades": 161,
+     "win_rate": 0.2422360248447205,
+     "avg_r": -0.04471290524491723,
+     "total_r": -7.198777744431674,
      "sessions": 60
     },
     "late": {
@@ -140,17 +140,17 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-03T18:05:40.000356+00:00",
-   "last_bar": "2026-12-03 13:25:00-05:00",
+   "record_at": "2026-12-03T23:15:40.000432+00:00",
+   "last_bar": "2026-12-03 15:55:00-05:00",
    "brief_day": "2026-12-03",
    "stance": "up|None",
-   "pending": "range|None",
-   "pending_n": 1,
+   "pending": null,
+   "pending_n": 0,
    "alerts": {},
    "changes": {
-    "2026-12-03": 1
+    "2026-12-03": 3
    },
-   "last_change_at": "2026-12-03T15:15:40.000176+00:00",
+   "last_change_at": "2026-12-03T20:25:40.000206+00:00",
    "stance_desc": "LEANING UP, not trending cleanly"
   },
   "IWM": {
@@ -310,11 +310,9 @@
  "trades": [],
  "closed": [],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-02",
+ "summary_day": "2026-12-03",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43371",
-  "https://www.trumpstruth.org/statuses/43370",
   "https://www.trumpstruth.org/statuses/43369",
   "https://www.trumpstruth.org/statuses/43368",
   "https://www.trumpstruth.org/statuses/43367",
@@ -712,7 +710,9 @@
   "https://www.trumpstruth.org/statuses/43796",
   "https://www.trumpstruth.org/statuses/43797",
   "https://www.trumpstruth.org/statuses/43798",
-  "https://www.trumpstruth.org/statuses/43799"
+  "https://www.trumpstruth.org/statuses/43799",
+  "https://www.trumpstruth.org/statuses/43800",
+  "https://www.trumpstruth.org/statuses/43801"
  ],
  "trump_checks": [],
  "trump_seeded": true,
