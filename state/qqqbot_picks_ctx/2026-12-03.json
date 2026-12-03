@@ -3381,6 +3381,3568 @@
     "rsi": 58.8
    },
    "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:51:09",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 675.01,
+    "vwap": 670.37,
+    "ema9": 674.39,
+    "ema20": 674.12,
+    "ema50": 673.81,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 71.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:52:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 674.72,
+    "vwap": 670.4,
+    "ema9": 674.45,
+    "ema20": 674.18,
+    "ema50": 673.84,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 63.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:53:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 674.59,
+    "vwap": 670.41,
+    "ema9": 674.48,
+    "ema20": 674.22,
+    "ema50": 673.87,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 60.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:54:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 674.56,
+    "vwap": 670.42,
+    "ema9": 674.5,
+    "ema20": 674.25,
+    "ema50": 673.9,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 59.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:55:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 674.5,
+    "vwap": 670.43,
+    "ema9": 674.5,
+    "ema20": 674.27,
+    "ema50": 673.92,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 58.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:56:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 674.88,
+    "vwap": 670.44,
+    "ema9": 674.58,
+    "ema20": 674.33,
+    "ema50": 673.96,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 64.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:57:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 674.68,
+    "vwap": 670.45,
+    "ema9": 674.6,
+    "ema20": 674.36,
+    "ema50": 673.99,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 59.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:58:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 674.11,
+    "vwap": 670.46,
+    "ema9": 674.5,
+    "ema20": 674.34,
+    "ema50": 673.99,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 12:59:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 674.08,
+    "vwap": 670.46,
+    "ema9": 674.42,
+    "ema20": 674.32,
+    "ema50": 674.0,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:00:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 673.73,
+    "vwap": 670.48,
+    "ema9": 674.28,
+    "ema20": 674.26,
+    "ema50": 673.99,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.2
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "EMA50",
+    "qqq": 673.73
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:01:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.71,
+    "vwap": 670.5,
+    "ema9": 674.16,
+    "ema20": 674.21,
+    "ema50": 673.98,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 40.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:02:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.63,
+    "vwap": 670.53,
+    "ema9": 674.06,
+    "ema20": 674.15,
+    "ema50": 673.96,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 39.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:03:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.62,
+    "vwap": 670.54,
+    "ema9": 673.97,
+    "ema20": 674.1,
+    "ema50": 673.95,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 39.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:04:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.91,
+    "vwap": 670.54,
+    "ema9": 673.96,
+    "ema20": 674.08,
+    "ema50": 673.95,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:05:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 674.07,
+    "vwap": 670.55,
+    "ema9": 673.98,
+    "ema20": 674.08,
+    "ema50": 673.95,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 49.8
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "EMA50",
+    "qqq": 674.07
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:06:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 673.8,
+    "vwap": 670.55,
+    "ema9": 673.94,
+    "ema20": 674.05,
+    "ema50": 673.95,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 44.7
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "EMA50",
+    "qqq": 673.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:07:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.66,
+    "vwap": 670.56,
+    "ema9": 673.89,
+    "ema20": 674.02,
+    "ema50": 673.93,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 42.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:08:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.45,
+    "vwap": 670.56,
+    "ema9": 673.8,
+    "ema20": 673.96,
+    "ema50": 673.92,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 38.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:09:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.4,
+    "vwap": 670.57,
+    "ema9": 673.72,
+    "ema20": 673.91,
+    "ema50": 673.9,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 38.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:10:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.82,
+    "vwap": 670.57,
+    "ema9": 673.54,
+    "ema20": 673.81,
+    "ema50": 673.85,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 30.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:11:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.47,
+    "vwap": 670.57,
+    "ema9": 673.53,
+    "ema20": 673.77,
+    "ema50": 673.84,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 44.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:12:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.4,
+    "vwap": 670.57,
+    "ema9": 673.5,
+    "ema20": 673.74,
+    "ema50": 673.82,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 43.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:13:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.96,
+    "vwap": 670.58,
+    "ema9": 673.39,
+    "ema20": 673.66,
+    "ema50": 673.79,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 37.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:14:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.7,
+    "vwap": 670.58,
+    "ema9": 673.25,
+    "ema20": 673.57,
+    "ema50": 673.74,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 34.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:15:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.89,
+    "vwap": 670.59,
+    "ema9": 673.18,
+    "ema20": 673.51,
+    "ema50": 673.71,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 38.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:16:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.76,
+    "vwap": 670.59,
+    "ema9": 673.1,
+    "ema20": 673.44,
+    "ema50": 673.67,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 36.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:17:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.18,
+    "vwap": 670.59,
+    "ema9": 673.11,
+    "ema20": 673.41,
+    "ema50": 673.65,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 44.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:18:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 673.08,
+    "vwap": 670.6,
+    "ema9": 673.11,
+    "ema20": 673.38,
+    "ema50": 673.63,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 43.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:19:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.3,
+    "vwap": 670.62,
+    "ema9": 672.95,
+    "ema20": 673.28,
+    "ema50": 673.58,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 34.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:20:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.72,
+    "vwap": 670.63,
+    "ema9": 672.7,
+    "ema20": 673.13,
+    "ema50": 673.51,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 29.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:21:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.49,
+    "vwap": 670.63,
+    "ema9": 672.46,
+    "ema20": 672.97,
+    "ema50": 673.43,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 27.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:22:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.94,
+    "vwap": 670.64,
+    "ema9": 672.35,
+    "ema20": 672.87,
+    "ema50": 673.37,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 35.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:23:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.99,
+    "vwap": 670.64,
+    "ema9": 672.28,
+    "ema20": 672.79,
+    "ema50": 673.31,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 36.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:24:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.02,
+    "vwap": 670.68,
+    "ema9": 672.23,
+    "ema20": 672.72,
+    "ema50": 673.26,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 36.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:25:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.38,
+    "vwap": 670.69,
+    "ema9": 672.26,
+    "ema20": 672.68,
+    "ema50": 673.23,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 42.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:26:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.57,
+    "vwap": 670.69,
+    "ema9": 672.32,
+    "ema20": 672.67,
+    "ema50": 673.2,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 45.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:27:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.48,
+    "vwap": 670.69,
+    "ema9": 672.35,
+    "ema20": 672.66,
+    "ema50": 673.18,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 44.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:28:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.44,
+    "vwap": 670.69,
+    "ema9": 672.37,
+    "ema20": 672.63,
+    "ema50": 673.15,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 44.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:29:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.75,
+    "vwap": 670.7,
+    "ema9": 672.25,
+    "ema20": 672.55,
+    "ema50": 673.09,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 36.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:30:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.68,
+    "vwap": 670.71,
+    "ema9": 672.13,
+    "ema20": 672.47,
+    "ema50": 673.04,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 35.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:31:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.13,
+    "vwap": 670.71,
+    "ema9": 672.13,
+    "ema20": 672.44,
+    "ema50": 673.0,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 43.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:32:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.09,
+    "vwap": 670.71,
+    "ema9": 672.12,
+    "ema20": 672.4,
+    "ema50": 672.97,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 42.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:33:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.78,
+    "vwap": 670.71,
+    "ema9": 672.06,
+    "ema20": 672.34,
+    "ema50": 672.92,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 38.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:34:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.51,
+    "vwap": 670.72,
+    "ema9": 671.95,
+    "ema20": 672.26,
+    "ema50": 672.86,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 36.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:35:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.5,
+    "vwap": 670.72,
+    "ema9": 671.86,
+    "ema20": 672.19,
+    "ema50": 672.81,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 35.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:36:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.08,
+    "vwap": 670.72,
+    "ema9": 671.7,
+    "ema20": 672.09,
+    "ema50": 672.74,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 31.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:37:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 670.63,
+    "vwap": 670.72,
+    "ema9": 671.49,
+    "ema20": 671.95,
+    "ema50": 672.66,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 27.8
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "VWAP",
+    "qqq": 670.63
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:38:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 671.06,
+    "vwap": 670.72,
+    "ema9": 671.4,
+    "ema20": 671.86,
+    "ema50": 672.6,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 35.8
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "VWAP",
+    "qqq": 671.06
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:39:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.12,
+    "vwap": 670.72,
+    "ema9": 671.35,
+    "ema20": 671.79,
+    "ema50": 672.54,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 36.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:40:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.13,
+    "vwap": 670.72,
+    "ema9": 671.3,
+    "ema20": 671.73,
+    "ema50": 672.48,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 37.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:41:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 670.35,
+    "vwap": 670.72,
+    "ema9": 671.11,
+    "ema20": 671.6,
+    "ema50": 672.4,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 29.7
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "VWAP",
+    "qqq": 670.35
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:42:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.2,
+    "vwap": 670.72,
+    "ema9": 670.93,
+    "ema20": 671.46,
+    "ema50": 672.31,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 28.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:43:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.31,
+    "vwap": 670.71,
+    "ema9": 670.81,
+    "ema20": 671.35,
+    "ema50": 672.23,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 30.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:44:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 671.34,
+    "vwap": 670.72,
+    "ema9": 670.91,
+    "ema20": 671.35,
+    "ema50": 672.2,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 46.8
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "VWAP",
+    "qqq": 671.34
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:45:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 670.71,
+    "vwap": 670.72,
+    "ema9": 670.87,
+    "ema20": 671.29,
+    "ema50": 672.14,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 40.6
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "VWAP",
+    "qqq": 670.71
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:46:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.32,
+    "vwap": 670.72,
+    "ema9": 670.76,
+    "ema20": 671.2,
+    "ema50": 672.07,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 37.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:47:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.59,
+    "vwap": 670.72,
+    "ema9": 670.73,
+    "ema20": 671.14,
+    "ema50": 672.01,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 40.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:48:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 670.81,
+    "vwap": 670.72,
+    "ema9": 670.74,
+    "ema20": 671.11,
+    "ema50": 671.96,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 43.7
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "VWAP",
+    "qqq": 670.81
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:49:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.98,
+    "vwap": 670.72,
+    "ema9": 670.79,
+    "ema20": 671.1,
+    "ema50": 671.93,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 45.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:50:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.46,
+    "vwap": 670.72,
+    "ema9": 670.92,
+    "ema20": 671.13,
+    "ema50": 671.91,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 51.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:51:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.03,
+    "vwap": 670.72,
+    "ema9": 670.95,
+    "ema20": 671.12,
+    "ema50": 671.87,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 46.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:52:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.1,
+    "vwap": 670.72,
+    "ema9": 670.98,
+    "ema20": 671.12,
+    "ema50": 671.84,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 47.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:53:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.29,
+    "vwap": 670.72,
+    "ema9": 671.04,
+    "ema20": 671.14,
+    "ema50": 671.82,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 49.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:54:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.35,
+    "vwap": 670.72,
+    "ema9": 671.1,
+    "ema20": 671.16,
+    "ema50": 671.8,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 50.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:55:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.31,
+    "vwap": 670.72,
+    "ema9": 671.14,
+    "ema20": 671.17,
+    "ema50": 671.78,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 50.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:56:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.26,
+    "vwap": 670.72,
+    "ema9": 671.17,
+    "ema20": 671.18,
+    "ema50": 671.76,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 49.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:57:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.69,
+    "vwap": 670.73,
+    "ema9": 671.27,
+    "ema20": 671.23,
+    "ema50": 671.76,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:58:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.03,
+    "vwap": 670.73,
+    "ema9": 671.22,
+    "ema20": 671.21,
+    "ema50": 671.73,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 13:59:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.11,
+    "vwap": 670.73,
+    "ema9": 671.2,
+    "ema20": 671.2,
+    "ema50": 671.71,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:00:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 670.51,
+    "vwap": 670.73,
+    "ema9": 671.06,
+    "ema20": 671.13,
+    "ema50": 671.66,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 40.8
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "VWAP",
+    "qqq": 670.51
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:01:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.54,
+    "vwap": 670.73,
+    "ema9": 670.96,
+    "ema20": 671.08,
+    "ema50": 671.62,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:02:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 670.88,
+    "vwap": 670.73,
+    "ema9": 670.94,
+    "ema20": 671.06,
+    "ema50": 671.59,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.2
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "VWAP",
+    "qqq": 670.88
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:03:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.91,
+    "vwap": 670.74,
+    "ema9": 670.94,
+    "ema20": 671.04,
+    "ema50": 671.56,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:04:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.23,
+    "vwap": 670.74,
+    "ema9": 670.99,
+    "ema20": 671.06,
+    "ema50": 671.55,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:05:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.9,
+    "vwap": 670.74,
+    "ema9": 670.98,
+    "ema20": 671.05,
+    "ema50": 671.52,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:06:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.15,
+    "vwap": 670.74,
+    "ema9": 671.01,
+    "ema20": 671.06,
+    "ema50": 671.51,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:07:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 671.53,
+    "vwap": 670.74,
+    "ema9": 671.11,
+    "ema20": 671.1,
+    "ema50": 671.51,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.0
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "EMA50",
+    "qqq": 671.53
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:08:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 671.47,
+    "vwap": 670.74,
+    "ema9": 671.19,
+    "ema20": 671.14,
+    "ema50": 671.51,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.1
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "EMA50",
+    "qqq": 671.47
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:09:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 671.59,
+    "vwap": 670.74,
+    "ema9": 671.27,
+    "ema20": 671.18,
+    "ema50": 671.51,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.6
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "EMA50",
+    "qqq": 671.59
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:10:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 671.08,
+    "vwap": 670.74,
+    "ema9": 671.23,
+    "ema20": 671.17,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.3
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "EMA50",
+    "qqq": 671.08
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:11:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.0,
+    "vwap": 670.74,
+    "ema9": 671.18,
+    "ema20": 671.15,
+    "ema50": 671.47,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:12:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.09,
+    "vwap": 670.74,
+    "ema9": 671.16,
+    "ema20": 671.15,
+    "ema50": 671.46,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:13:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.9,
+    "vwap": 670.74,
+    "ema9": 671.11,
+    "ema20": 671.12,
+    "ema50": 671.44,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 45.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:14:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 670.73,
+    "vwap": 670.74,
+    "ema9": 671.04,
+    "ema20": 671.09,
+    "ema50": 671.41,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.5
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "VWAP",
+    "qqq": 670.73
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:15:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.61,
+    "vwap": 670.74,
+    "ema9": 670.95,
+    "ema20": 671.04,
+    "ema50": 671.38,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:16:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 670.93,
+    "vwap": 670.74,
+    "ema9": 670.95,
+    "ema20": 671.03,
+    "ema50": 671.36,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.5
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "VWAP",
+    "qqq": 670.93
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:17:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.11,
+    "vwap": 670.74,
+    "ema9": 670.98,
+    "ema20": 671.04,
+    "ema50": 671.35,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:18:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 671.36,
+    "vwap": 670.74,
+    "ema9": 671.06,
+    "ema20": 671.07,
+    "ema50": 671.35,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.2
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "EMA50",
+    "qqq": 671.36
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:19:06",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 671.33,
+    "vwap": 670.74,
+    "ema9": 671.11,
+    "ema20": 671.09,
+    "ema50": 671.35,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 53.7
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "EMA50",
+    "qqq": 671.33
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:20:07",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 671.66,
+    "vwap": 670.74,
+    "ema9": 671.22,
+    "ema20": 671.15,
+    "ema50": 671.36,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 58.5
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "EMA50",
+    "qqq": 671.66
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:21:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.66,
+    "vwap": 670.74,
+    "ema9": 671.22,
+    "ema20": 671.15,
+    "ema50": 671.36,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 58.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:22:06",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.5,
+    "vwap": 670.74,
+    "ema9": 671.28,
+    "ema20": 671.18,
+    "ema50": 671.37,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:23:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.5,
+    "vwap": 670.74,
+    "ema9": 671.28,
+    "ema20": 671.18,
+    "ema50": 671.37,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:24:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.45,
+    "vwap": 670.75,
+    "ema9": 671.31,
+    "ema20": 671.21,
+    "ema50": 671.37,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:25:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.75,
+    "vwap": 670.75,
+    "ema9": 671.4,
+    "ema20": 671.26,
+    "ema50": 671.39,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 59.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:26:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.58,
+    "vwap": 670.75,
+    "ema9": 671.43,
+    "ema20": 671.29,
+    "ema50": 671.39,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:27:04",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 671.35,
+    "vwap": 670.75,
+    "ema9": 671.42,
+    "ema20": 671.29,
+    "ema50": 671.39,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.4
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "EMA50",
+    "qqq": 671.35
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:28:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.84,
+    "vwap": 670.75,
+    "ema9": 671.3,
+    "ema20": 671.25,
+    "ema50": 671.37,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:29:04",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 670.48,
+    "vwap": 670.75,
+    "ema9": 671.14,
+    "ema20": 671.18,
+    "ema50": 671.33,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 38.9
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "VWAP",
+    "qqq": 670.48
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:30:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.18,
+    "vwap": 670.75,
+    "ema9": 670.95,
+    "ema20": 671.08,
+    "ema50": 671.29,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 35.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:31:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.5,
+    "vwap": 670.75,
+    "ema9": 670.86,
+    "ema20": 671.03,
+    "ema50": 671.26,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:32:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.45,
+    "vwap": 670.75,
+    "ema9": 670.77,
+    "ema20": 670.97,
+    "ema50": 671.23,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 40.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:33:06",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.34,
+    "vwap": 670.75,
+    "ema9": 670.69,
+    "ema20": 670.91,
+    "ema50": 671.19,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 39.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:34:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.45,
+    "vwap": 670.74,
+    "ema9": 670.64,
+    "ema20": 670.87,
+    "ema50": 671.16,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:35:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.43,
+    "vwap": 670.74,
+    "ema9": 670.6,
+    "ema20": 670.83,
+    "ema50": 671.13,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:36:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.55,
+    "vwap": 670.74,
+    "ema9": 670.59,
+    "ema20": 670.8,
+    "ema50": 671.11,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:37:05",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 670.8,
+    "vwap": 670.74,
+    "ema9": 670.63,
+    "ema20": 670.8,
+    "ema50": 671.1,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.7
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "VWAP",
+    "qqq": 670.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:38:06",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.77,
+    "vwap": 670.74,
+    "ema9": 670.66,
+    "ema20": 670.8,
+    "ema50": 671.09,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:39:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.93,
+    "vwap": 670.74,
+    "ema9": 670.71,
+    "ema20": 670.81,
+    "ema50": 671.08,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:40:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.87,
+    "vwap": 670.74,
+    "ema9": 670.74,
+    "ema20": 670.82,
+    "ema50": 671.07,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:41:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.93,
+    "vwap": 670.74,
+    "ema9": 670.78,
+    "ema20": 670.83,
+    "ema50": 671.07,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:42:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.9,
+    "vwap": 670.74,
+    "ema9": 670.81,
+    "ema20": 670.83,
+    "ema50": 671.06,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:43:07",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 670.71,
+    "vwap": 670.74,
+    "ema9": 670.79,
+    "ema20": 670.82,
+    "ema50": 671.05,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.4
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "VWAP",
+    "qqq": 670.71
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:44:03",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 670.75,
+    "vwap": 670.74,
+    "ema9": 670.78,
+    "ema20": 670.81,
+    "ema50": 671.03,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.4
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "VWAP",
+    "qqq": 670.75
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:45:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.9,
+    "vwap": 670.75,
+    "ema9": 670.8,
+    "ema20": 670.82,
+    "ema50": 671.03,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:46:05",
+   "out": "rejected",
+   "why": "skipped: weak cross (rule F3)",
+   "ind": {
+    "price": 670.71,
+    "vwap": 670.75,
+    "ema9": 670.78,
+    "ema20": 670.81,
+    "ema50": 671.02,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.6
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "VWAP",
+    "qqq": 670.71
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:47:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.03,
+    "vwap": 670.74,
+    "ema9": 670.63,
+    "ema20": 670.74,
+    "ema50": 670.98,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 35.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:48:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 669.76,
+    "vwap": 670.74,
+    "ema9": 670.46,
+    "ema20": 670.64,
+    "ema50": 670.93,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 31.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:49:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 669.56,
+    "vwap": 670.74,
+    "ema9": 670.28,
+    "ema20": 670.54,
+    "ema50": 670.88,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 29.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:50:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 669.8,
+    "vwap": 670.74,
+    "ema9": 670.18,
+    "ema20": 670.47,
+    "ema50": 670.83,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 35.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:51:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 669.97,
+    "vwap": 670.74,
+    "ema9": 670.14,
+    "ema20": 670.42,
+    "ema50": 670.8,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 39.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:52:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.08,
+    "vwap": 670.74,
+    "ema9": 670.13,
+    "ema20": 670.39,
+    "ema50": 670.77,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:53:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.14,
+    "vwap": 670.74,
+    "ema9": 670.13,
+    "ema20": 670.37,
+    "ema50": 670.75,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:54:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.73,
+    "vwap": 670.74,
+    "ema9": 670.25,
+    "ema20": 670.4,
+    "ema50": 670.75,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:55:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.59,
+    "vwap": 670.74,
+    "ema9": 670.32,
+    "ema20": 670.42,
+    "ema50": 670.74,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:56:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.69,
+    "vwap": 670.73,
+    "ema9": 670.39,
+    "ema20": 670.44,
+    "ema50": 670.74,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 53.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:57:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.61,
+    "vwap": 670.73,
+    "ema9": 670.43,
+    "ema20": 670.46,
+    "ema50": 670.73,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:58:05",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 670.88,
+    "vwap": 670.74,
+    "ema9": 670.52,
+    "ema20": 670.5,
+    "ema50": 670.74,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 56.5
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "EMA50",
+    "qqq": 670.88
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 14:59:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.82,
+    "vwap": 670.74,
+    "ema9": 670.58,
+    "ema20": 670.53,
+    "ema50": 670.74,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:00:05",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 670.14,
+    "vwap": 670.73,
+    "ema9": 670.49,
+    "ema20": 670.49,
+    "ema50": 670.72,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.2
+   },
+   "sig": {
+    "side": "P",
+    "trigger": "EMA50",
+    "qqq": 670.14
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:01:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.31,
+    "vwap": 670.73,
+    "ema9": 670.46,
+    "ema20": 670.48,
+    "ema50": 670.7,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:02:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.7,
+    "vwap": 670.73,
+    "ema9": 670.51,
+    "ema20": 670.5,
+    "ema50": 670.7,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 52.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:03:05",
+   "out": "rejected",
+   "why": "skipped: not a 'pick like him' signal (EMA 9/20, candle strength, before 12:00)",
+   "ind": {
+    "price": 670.99,
+    "vwap": 670.73,
+    "ema9": 670.6,
+    "ema20": 670.54,
+    "ema50": 670.71,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 57.0
+   },
+   "sig": {
+    "side": "C",
+    "trigger": "EMA50",
+    "qqq": 670.99
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:04:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.99,
+    "vwap": 670.73,
+    "ema9": 670.6,
+    "ema20": 670.54,
+    "ema50": 670.71,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 57.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:05:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.14,
+    "vwap": 670.74,
+    "ema9": 670.71,
+    "ema20": 670.6,
+    "ema50": 670.73,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 59.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:06:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.95,
+    "vwap": 670.74,
+    "ema9": 670.76,
+    "ema20": 670.63,
+    "ema50": 670.74,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:07:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.87,
+    "vwap": 670.74,
+    "ema9": 670.78,
+    "ema20": 670.66,
+    "ema50": 670.74,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:08:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.2,
+    "vwap": 670.74,
+    "ema9": 670.86,
+    "ema20": 670.71,
+    "ema50": 670.76,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 58.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:09:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.2,
+    "vwap": 670.74,
+    "ema9": 670.93,
+    "ema20": 670.76,
+    "ema50": 670.78,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 58.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:10:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.74,
+    "vwap": 670.74,
+    "ema9": 671.09,
+    "ema20": 670.85,
+    "ema50": 670.82,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 65.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:11:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.56,
+    "vwap": 670.75,
+    "ema9": 671.39,
+    "ema20": 671.01,
+    "ema50": 670.89,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 73.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:12:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.23,
+    "vwap": 670.75,
+    "ema9": 671.56,
+    "ema20": 671.13,
+    "ema50": 670.94,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 66.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:13:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.0,
+    "vwap": 670.75,
+    "ema9": 671.64,
+    "ema20": 671.21,
+    "ema50": 670.98,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 62.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:14:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.29,
+    "vwap": 670.75,
+    "ema9": 671.77,
+    "ema20": 671.31,
+    "ema50": 671.03,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 65.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:15:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.38,
+    "vwap": 670.76,
+    "ema9": 671.89,
+    "ema20": 671.41,
+    "ema50": 671.08,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 66.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:16:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.15,
+    "vwap": 670.76,
+    "ema9": 671.94,
+    "ema20": 671.48,
+    "ema50": 671.13,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 62.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:17:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.23,
+    "vwap": 670.76,
+    "ema9": 672.0,
+    "ema20": 671.56,
+    "ema50": 671.17,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 63.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:18:06",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.23,
+    "vwap": 670.76,
+    "ema9": 672.0,
+    "ema20": 671.56,
+    "ema50": 671.17,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 63.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:19:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.25,
+    "vwap": 670.77,
+    "ema9": 672.05,
+    "ema20": 671.62,
+    "ema50": 671.21,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 63.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:20:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.23,
+    "vwap": 670.77,
+    "ema9": 672.09,
+    "ema20": 671.68,
+    "ema50": 671.25,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 63.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:21:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.14,
+    "vwap": 670.77,
+    "ema9": 672.1,
+    "ema20": 671.72,
+    "ema50": 671.29,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 61.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:22:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.22,
+    "vwap": 670.77,
+    "ema9": 672.12,
+    "ema20": 671.77,
+    "ema50": 671.32,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 62.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:23:06",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.08,
+    "vwap": 670.78,
+    "ema9": 672.11,
+    "ema20": 671.8,
+    "ema50": 671.35,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 58.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:24:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.2,
+    "vwap": 670.78,
+    "ema9": 672.13,
+    "ema20": 671.84,
+    "ema50": 671.39,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 60.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:25:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.37,
+    "vwap": 670.78,
+    "ema9": 672.18,
+    "ema20": 671.89,
+    "ema50": 671.42,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 63.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:26:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.17,
+    "vwap": 670.78,
+    "ema9": 672.18,
+    "ema20": 671.91,
+    "ema50": 671.45,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 58.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:27:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.96,
+    "vwap": 670.79,
+    "ema9": 672.13,
+    "ema20": 671.92,
+    "ema50": 671.47,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 53.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:28:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.92,
+    "vwap": 670.79,
+    "ema9": 672.09,
+    "ema20": 671.92,
+    "ema50": 671.49,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 53.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:29:06",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.02,
+    "vwap": 670.79,
+    "ema9": 672.08,
+    "ema20": 671.93,
+    "ema50": 671.51,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 55.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:30:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.74,
+    "vwap": 670.79,
+    "ema9": 672.01,
+    "ema20": 671.91,
+    "ema50": 671.52,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 48.9
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:31:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.07,
+    "vwap": 670.79,
+    "ema9": 672.02,
+    "ema20": 671.93,
+    "ema50": 671.54,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:32:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.31,
+    "vwap": 670.8,
+    "ema9": 672.08,
+    "ema20": 671.96,
+    "ema50": 671.57,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 59.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:33:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.34,
+    "vwap": 670.81,
+    "ema9": 672.13,
+    "ema20": 672.0,
+    "ema50": 671.6,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 59.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:34:06",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.23,
+    "vwap": 670.81,
+    "ema9": 672.15,
+    "ema20": 672.02,
+    "ema50": 671.63,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 57.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:35:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.88,
+    "vwap": 670.81,
+    "ema9": 672.1,
+    "ema20": 672.01,
+    "ema50": 671.64,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 49.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:36:06",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.91,
+    "vwap": 670.82,
+    "ema9": 672.06,
+    "ema20": 672.0,
+    "ema50": 671.65,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 50.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:37:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.86,
+    "vwap": 670.82,
+    "ema9": 672.02,
+    "ema20": 671.98,
+    "ema50": 671.66,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 49.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:38:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.12,
+    "vwap": 670.82,
+    "ema9": 672.04,
+    "ema20": 672.0,
+    "ema50": 671.67,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:39:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.15,
+    "vwap": 670.82,
+    "ema9": 672.06,
+    "ema20": 672.01,
+    "ema50": 671.69,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:40:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.01,
+    "vwap": 670.82,
+    "ema9": 672.05,
+    "ema20": 672.01,
+    "ema50": 671.71,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:41:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.97,
+    "vwap": 670.83,
+    "ema9": 672.04,
+    "ema20": 672.01,
+    "ema50": 671.72,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:42:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.06,
+    "vwap": 670.83,
+    "ema9": 672.04,
+    "ema20": 672.01,
+    "ema50": 671.73,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 52.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:43:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.94,
+    "vwap": 670.83,
+    "ema9": 672.02,
+    "ema20": 672.01,
+    "ema50": 671.74,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 49.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:44:07",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.48,
+    "vwap": 670.83,
+    "ema9": 671.91,
+    "ema20": 671.96,
+    "ema50": 671.73,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 40.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:45:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.29,
+    "vwap": 670.84,
+    "ema9": 671.79,
+    "ema20": 671.89,
+    "ema50": 671.71,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 37.0
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:46:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.35,
+    "vwap": 670.84,
+    "ema9": 671.7,
+    "ema20": 671.84,
+    "ema50": 671.7,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 38.5
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:47:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.24,
+    "vwap": 670.84,
+    "ema9": 671.61,
+    "ema20": 671.78,
+    "ema50": 671.68,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 36.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:48:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.92,
+    "vwap": 670.84,
+    "ema9": 671.47,
+    "ema20": 671.7,
+    "ema50": 671.65,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 31.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:49:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.0,
+    "vwap": 670.85,
+    "ema9": 671.38,
+    "ema20": 671.63,
+    "ema50": 671.62,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 34.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:50:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.6,
+    "vwap": 670.84,
+    "ema9": 671.22,
+    "ema20": 671.54,
+    "ema50": 671.58,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 28.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:51:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.6,
+    "vwap": 670.84,
+    "ema9": 671.1,
+    "ema20": 671.45,
+    "ema50": 671.54,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 28.8
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:52:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.91,
+    "vwap": 670.84,
+    "ema9": 671.06,
+    "ema20": 671.4,
+    "ema50": 671.52,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 37.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:53:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.97,
+    "vwap": 670.84,
+    "ema9": 671.04,
+    "ema20": 671.36,
+    "ema50": 671.5,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 39.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:54:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.71,
+    "vwap": 670.84,
+    "ema9": 670.98,
+    "ema20": 671.29,
+    "ema50": 671.47,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 35.1
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:55:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 670.52,
+    "vwap": 670.84,
+    "ema9": 670.89,
+    "ema20": 671.22,
+    "ema50": 671.43,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 32.4
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:56:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.48,
+    "vwap": 670.84,
+    "ema9": 671.0,
+    "ema20": 671.25,
+    "ema50": 671.43,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 52.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:57:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.63,
+    "vwap": 670.88,
+    "ema9": 671.13,
+    "ema20": 671.28,
+    "ema50": 671.44,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 54.6
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:58:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.75,
+    "vwap": 670.89,
+    "ema9": 671.25,
+    "ema20": 671.33,
+    "ema50": 671.45,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 56.3
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 15:59:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 671.92,
+    "vwap": 670.91,
+    "ema9": 671.39,
+    "ema20": 671.38,
+    "ema50": 671.47,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 58.7
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:00:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:01:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:02:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:03:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:04:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:05:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:06:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:07:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:08:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:09:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:10:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
+  },
+  {
+   "t": "2026-12-03 16:11:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 672.1,
+    "vwap": 670.96,
+    "ema9": 671.53,
+    "ema20": 671.45,
+    "ema50": 671.49,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 61.2
+   },
+   "ctx_rule": "twin: needs the shared trend on its side and no chop"
   }
  ],
  "sigs": [
@@ -3482,6 +7044,122 @@
   ],
   [
    "12:22",
+   "C"
+  ],
+  [
+   "13:00",
+   "P"
+  ],
+  [
+   "13:05",
+   "C"
+  ],
+  [
+   "13:06",
+   "P"
+  ],
+  [
+   "13:37",
+   "P"
+  ],
+  [
+   "13:38",
+   "C"
+  ],
+  [
+   "13:41",
+   "P"
+  ],
+  [
+   "13:44",
+   "C"
+  ],
+  [
+   "13:45",
+   "P"
+  ],
+  [
+   "13:48",
+   "C"
+  ],
+  [
+   "14:00",
+   "P"
+  ],
+  [
+   "14:02",
+   "C"
+  ],
+  [
+   "14:07",
+   "C"
+  ],
+  [
+   "14:08",
+   "P"
+  ],
+  [
+   "14:09",
+   "C"
+  ],
+  [
+   "14:10",
+   "P"
+  ],
+  [
+   "14:14",
+   "P"
+  ],
+  [
+   "14:16",
+   "C"
+  ],
+  [
+   "14:18",
+   "C"
+  ],
+  [
+   "14:19",
+   "P"
+  ],
+  [
+   "14:20",
+   "C"
+  ],
+  [
+   "14:27",
+   "P"
+  ],
+  [
+   "14:29",
+   "P"
+  ],
+  [
+   "14:37",
+   "C"
+  ],
+  [
+   "14:43",
+   "P"
+  ],
+  [
+   "14:44",
+   "C"
+  ],
+  [
+   "14:46",
+   "P"
+  ],
+  [
+   "14:58",
+   "C"
+  ],
+  [
+   "15:00",
+   "P"
+  ],
+  [
+   "15:03",
    "C"
   ]
  ]
