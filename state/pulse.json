@@ -105,43 +105,43 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 49,
-     "win_rate": 0.3469387755102041,
-     "avg_r": 0.022561261881255474,
-     "total_r": 1.1055018321815182,
+     "trades": 47,
+     "win_rate": 0.3404255319148936,
+     "avg_r": 0.06242618637353498,
+     "total_r": 2.934030759556144,
      "sessions": 60
     },
     "orb": {
      "trades": 57,
      "win_rate": 0.3508771929824561,
-     "avg_r": -0.07970767989349371,
-     "total_r": -4.5433377539291415,
+     "avg_r": -0.08057379510557104,
+     "total_r": -4.592706321017549,
      "sessions": 60
     },
     "fade": {
      "trades": 3,
      "win_rate": 0.6666666666666666,
-     "avg_r": 0.20135717889284946,
-     "total_r": 0.6040715366785484,
+     "avg_r": 0.3047418943647766,
+     "total_r": 0.9142256830943298,
      "sessions": 60
     },
     "vwap": {
-     "trades": 166,
-     "win_rate": 0.24096385542168675,
-     "avg_r": -0.049186452056753996,
-     "total_r": -8.164951041421164,
+     "trades": 190,
+     "win_rate": 0.2,
+     "avg_r": -0.09967043989254461,
+     "total_r": -18.937383579583475,
      "sessions": 60
     },
     "late": {
-     "trades": 49,
-     "win_rate": 0.2857142857142857,
-     "avg_r": -0.28610748123521335,
-     "total_r": -14.019266580525455,
+     "trades": 50,
+     "win_rate": 0.3,
+     "avg_r": -0.24762871393450556,
+     "total_r": -12.381435696725278,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-02T20:05:40.000168+00:00",
-   "last_bar": "2026-12-02 15:45:00-05:00",
+   "record_at": "2026-12-03T00:10:40.000328+00:00",
+   "last_bar": "2026-12-02 15:55:00-05:00",
    "brief_day": "2026-12-02",
    "stance": "up|None",
    "pending": null,
@@ -310,7 +310,7 @@
  "trades": [],
  "closed": [],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-01",
+ "summary_day": "2026-12-02",
  "scalper_day": "2026-11-05",
  "trump_seen": [
   "https://www.trumpstruth.org/statuses/43372",
@@ -708,27 +708,10 @@
   "https://www.trumpstruth.org/statuses/43791",
   "https://www.trumpstruth.org/statuses/43792",
   "https://www.trumpstruth.org/statuses/43793",
-  "https://www.trumpstruth.org/statuses/43794"
+  "https://www.trumpstruth.org/statuses/43794",
+  "https://www.trumpstruth.org/statuses/43795"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/43794",
-   "text": "China is spending over 4 Trillion Dollars, including Subsidies, on their Militar",
-   "at": "2026-12-02T19:35:40.768600+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": -1,
-     "p0": 667.9099731445312,
-     "open": true,
-     "topic": "China"
-    }
-   ],
-   "done": [
-    30
-   ]
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -783,8 +766,8 @@
    2
   ],
   "China": [
-   1,
-   1
+   2,
+   2
   ],
   "the stock market (talked up)": [
    1,
