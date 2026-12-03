@@ -1,0 +1,75 @@
+{
+ "trade": {
+  "side": 1,
+  "t": "2026-12-03 10:20:03",
+  "entry": 669.18,
+  "qty": 1.9663,
+  "atr": 1.394999999999998,
+  "best": 5.155000000000086
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10",
+  "10:20"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-03 10:00:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 668.13,
+    "vwap": 665.89,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.094,
+    "noise_band_pct": 0.5,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 58.0
+   }
+  },
+  {
+   "t": "2026-12-03 10:10:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 667.93,
+    "vwap": 666.18,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.341,
+    "noise_band_pct": 0.496,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 54.9
+   }
+  },
+  {
+   "t": "2026-12-03 10:20:03",
+   "out": "entered",
+   "why": "breakout up: bought QQQ at 669.17",
+   "ind": {
+    "price": 669.17,
+    "vwap": 666.38,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.395,
+    "noise_band_pct": 0.628,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 62.3
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 669.17
+   }
+  }
+ ]
+}

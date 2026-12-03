@@ -1,0 +1,57 @@
+{
+ "trade": {
+  "side": 1,
+  "t": "2026-12-03 10:10:03",
+  "entry": 736.04,
+  "qty": 1.7877,
+  "atr": 1.1914285714285922,
+  "best": 3.980000000000018
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-03 10:00:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 735.59,
+    "vwap": 734.58,
+    "range_high": 735.5,
+    "range_low": 733.0,
+    "atr5m": 1.066,
+    "noise_band_pct": 0.371,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 50.0
+   }
+  },
+  {
+   "t": "2026-12-03 10:10:03",
+   "out": "entered",
+   "why": "breakout up: bought SPY at 736.03",
+   "ind": {
+    "price": 736.03,
+    "vwap": 734.83,
+    "range_high": 735.5,
+    "range_low": 733.0,
+    "atr5m": 1.191,
+    "noise_band_pct": 0.356,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 54.1
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 736.03
+   }
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "trade": {
+  "side": 1,
+  "t": "2026-12-03 11:20:07",
+  "entry": 671.97,
+  "qty": 1.9581,
+  "atr": 1.7785714285714431,
+  "best": 2.365000000000009
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10",
+  "10:20",
+  "10:30",
+  "10:40",
+  "10:50",
+  "11:00",
+  "11:10",
+  "11:20"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-03 10:00:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 668.13,
+    "vwap": 665.89,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.094,
+    "noise_band_pct": 0.5,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 58.0
+   }
+  },
+  {
+   "t": "2026-12-03 10:10:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 667.93,
+    "vwap": 666.18,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.341,
+    "noise_band_pct": 0.496,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 54.9
+   }
+  },
+  {
+   "t": "2026-12-03 10:20:03",
+   "out": "rejected",
+   "why": "blocked by context: choppy market (Bullish, 13 EMA 20 crosses in 30 min)",
+   "ind": {
+    "price": 669.17,
+    "vwap": 666.38,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.395,
+    "noise_band_pct": 0.628,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 62.3
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 669.17
+   }
+  },
+  {
+   "t": "2026-12-03 10:30:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 669.09,
+    "vwap": 666.75,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.687,
+    "noise_band_pct": 0.715,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 60.4
+   }
+  },
+  {
+   "t": "2026-12-03 10:40:07",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 668.18,
+    "vwap": 667.07,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.801,
+    "noise_band_pct": 0.831,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 46.5
+   }
+  },
+  {
+   "t": "2026-12-03 10:50:07",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 668.81,
+    "vwap": 667.23,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.784,
+    "noise_band_pct": 0.962,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 49.8
+   }
+  },
+  {
+   "t": "2026-12-03 11:00:07",
+   "out": "rejected",
+   "why": "blocked by context: choppy market (Bullish, 6 EMA 20 crosses in 30 min)",
+   "ind": {
+    "price": 671.19,
+    "vwap": 667.65,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.762,
+    "noise_band_pct": 0.908,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 66.6
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 671.19
+   }
+  },
+  {
+   "t": "2026-12-03 11:10:07",
+   "out": "rejected",
+   "why": "blocked by context: choppy market (Bullish, 5 EMA 20 crosses in 30 min)",
+   "ind": {
+    "price": 674.16,
+    "vwap": 668.28,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.849,
+    "noise_band_pct": 0.962,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 74.8
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 674.16
+   }
+  },
+  {
+   "t": "2026-12-03 11:20:07",
+   "out": "entered",
+   "why": "breakout up: bought QQQ at 671.96",
+   "ind": {
+    "price": 671.96,
+    "vwap": 668.67,
+    "range_high": 667.85,
+    "range_low": 663.46,
+    "atr5m": 1.779,
+    "noise_band_pct": 1.054,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 49.4
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 671.96
+   }
+  }
+ ]
+}
