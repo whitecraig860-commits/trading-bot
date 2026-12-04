@@ -1,0 +1,57 @@
+{
+ "trade": {
+  "side": -1,
+  "t": "2026-12-04 10:10:03",
+  "entry": 654.0600000000001,
+  "qty": 2.0117,
+  "atr": 2.5910214285714313,
+  "best": 0.0
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-04 10:00:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 658.55,
+    "vwap": 660.12,
+    "range_high": 663.77,
+    "range_low": 660.01,
+    "atr5m": 2.368,
+    "noise_band_pct": 0.474,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 36.9
+   }
+  },
+  {
+   "t": "2026-12-04 10:10:03",
+   "out": "entered",
+   "why": "breakout down: shorted QQQ at 654.07",
+   "ind": {
+    "price": 654.07,
+    "vwap": 658.99,
+    "range_high": 663.77,
+    "range_low": 660.01,
+    "atr5m": 2.591,
+    "noise_band_pct": 0.502,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 24.5
+   },
+   "sig": {
+    "side": "S",
+    "trigger": "one-a-day breakout",
+    "qqq": 654.07
+   }
+  }
+ ]
+}
