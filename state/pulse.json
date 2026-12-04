@@ -105,42 +105,42 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 49,
-     "win_rate": 0.3469387755102041,
-     "avg_r": 0.022561262160001552,
-     "total_r": 1.105501845840076,
+     "trades": 47,
+     "win_rate": 0.3404255319148936,
+     "avg_r": 0.062426186666381826,
+     "total_r": 2.9340307733199458,
      "sessions": 60
     },
     "orb": {
      "trades": 56,
      "win_rate": 0.375,
-     "avg_r": -0.016859357568845157,
-     "total_r": -0.9441240238553288,
+     "avg_r": -0.01842665704778402,
+     "total_r": -1.0318927946759051,
      "sessions": 60
     },
     "fade": {
-     "trades": 3,
-     "win_rate": 0.6666666666666666,
-     "avg_r": 0.20135717889284946,
-     "total_r": 0.6040715366785484,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_r": 0.27819012704108237,
+     "total_r": 0.5563802540821647,
      "sessions": 60
     },
     "vwap": {
-     "trades": 161,
-     "win_rate": 0.2422360248447205,
-     "avg_r": -0.04471290524491723,
-     "total_r": -7.198777744431674,
+     "trades": 188,
+     "win_rate": 0.20212765957446807,
+     "avg_r": -0.09394827700890428,
+     "total_r": -17.662276077674004,
      "sessions": 60
     },
     "late": {
      "trades": 49,
      "win_rate": 0.2857142857142857,
-     "avg_r": -0.25181063028648426,
-     "total_r": -12.338720884037729,
+     "avg_r": -0.2602114036454936,
+     "total_r": -12.750358778629188,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-03T23:15:40.000432+00:00",
+   "record_at": "2026-12-04T00:20:40.000139+00:00",
    "last_bar": "2026-12-03 15:55:00-05:00",
    "brief_day": "2026-12-03",
    "stance": "up|None",
@@ -313,10 +313,6 @@
  "summary_day": "2026-12-03",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43369",
-  "https://www.trumpstruth.org/statuses/43368",
-  "https://www.trumpstruth.org/statuses/43367",
-  "https://www.trumpstruth.org/statuses/43366",
   "https://www.trumpstruth.org/statuses/43365",
   "https://www.trumpstruth.org/statuses/43364",
   "https://www.trumpstruth.org/statuses/43363",
@@ -712,9 +708,29 @@
   "https://www.trumpstruth.org/statuses/43798",
   "https://www.trumpstruth.org/statuses/43799",
   "https://www.trumpstruth.org/statuses/43800",
-  "https://www.trumpstruth.org/statuses/43801"
+  "https://www.trumpstruth.org/statuses/43801",
+  "https://www.trumpstruth.org/statuses/43802",
+  "https://www.trumpstruth.org/statuses/43805",
+  "https://www.trumpstruth.org/statuses/43804",
+  "https://www.trumpstruth.org/statuses/43803"
  ],
- "trump_checks": [],
+ "trump_checks": [
+  {
+   "id": "https://www.trumpstruth.org/statuses/43802",
+   "text": "The Ballroom that is being built at the White House is a contribution to the Uni",
+   "at": "2026-12-04T00:05:40.264090+00:00",
+   "markets": [
+    {
+     "market": "QQQ",
+     "direction": -1,
+     "p0": 672.1099853515625,
+     "open": false,
+     "topic": "China"
+    }
+   ],
+   "done": []
+  }
+ ],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
