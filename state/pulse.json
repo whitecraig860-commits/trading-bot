@@ -105,10 +105,10 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 47,
-     "win_rate": 0.3404255319148936,
-     "avg_r": 0.062426186666381826,
-     "total_r": 2.9340307733199458,
+     "trades": 48,
+     "win_rate": 0.3333333333333333,
+     "avg_r": 0.03903777786812501,
+     "total_r": 1.8738133376700006,
      "sessions": 60
     },
     "orb": {
@@ -126,10 +126,10 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 188,
-     "win_rate": 0.20212765957446807,
-     "avg_r": -0.09394827700890428,
-     "total_r": -17.662276077674004,
+     "trades": 190,
+     "win_rate": 0.2,
+     "avg_r": -0.10056664003070177,
+     "total_r": -19.107661605833336,
      "sessions": 60
     },
     "late": {
@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-04T00:20:40.000139+00:00",
+   "record_at": "2026-12-04T04:30:40.000165+00:00",
    "last_bar": "2026-12-03 15:55:00-05:00",
    "brief_day": "2026-12-03",
    "stance": "up|None",
@@ -313,10 +313,6 @@
  "summary_day": "2026-12-03",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43365",
-  "https://www.trumpstruth.org/statuses/43364",
-  "https://www.trumpstruth.org/statuses/43363",
-  "https://www.trumpstruth.org/statuses/43362",
   "https://www.trumpstruth.org/statuses/43361",
   "https://www.trumpstruth.org/statuses/43360",
   "https://www.trumpstruth.org/statuses/43359",
@@ -712,27 +708,13 @@
   "https://www.trumpstruth.org/statuses/43802",
   "https://www.trumpstruth.org/statuses/43805",
   "https://www.trumpstruth.org/statuses/43804",
-  "https://www.trumpstruth.org/statuses/43803"
+  "https://www.trumpstruth.org/statuses/43803",
+  "https://www.trumpstruth.org/statuses/43807",
+  "https://www.trumpstruth.org/statuses/43806",
+  "https://www.trumpstruth.org/statuses/43809",
+  "https://www.trumpstruth.org/statuses/43808"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/43802",
-   "text": "The Ballroom that is being built at the White House is a contribution to the Uni",
-   "at": "2026-12-04T00:05:40.264090+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": -1,
-     "p0": 672.1099853515625,
-     "open": false,
-     "topic": "China"
-    }
-   ],
-   "done": [
-    30
-   ]
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -756,10 +738,10 @@
    "last": 1796343940.2491274
   },
   "weekly learning": {
-   "day": "2026-11-27",
+   "day": "2026-12-04",
    "tries": 1,
    "done": true,
-   "last": 1795740040.4184885
+   "last": 1796345140.2747793
   },
   "morning briefing": {
    "day": "2026-11-12",
