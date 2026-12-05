@@ -126,10 +126,10 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 159,
-     "win_rate": 0.23270440251572327,
-     "avg_r": -0.05056051454165804,
-     "total_r": -8.039121812123629,
+     "trades": 158,
+     "win_rate": 0.23417721518987342,
+     "avg_r": -0.04674251726787649,
+     "total_r": -7.385317728324486,
      "sessions": 60
     },
     "late": {
@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-04T23:30:40.000191+00:00",
+   "record_at": "2026-12-05T02:40:40.000453+00:00",
    "last_bar": "2026-12-04 15:55:00-05:00",
    "brief_day": "2026-12-04",
    "stance": "down|None",
@@ -313,7 +313,6 @@
  "summary_day": "2026-12-04",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43348",
   "https://www.trumpstruth.org/statuses/43347",
   "https://www.trumpstruth.org/statuses/43346",
   "https://www.trumpstruth.org/statuses/43345",
@@ -712,7 +711,8 @@
   "https://www.trumpstruth.org/statuses/43819",
   "https://www.trumpstruth.org/statuses/43820",
   "https://www.trumpstruth.org/statuses/43822",
-  "https://www.trumpstruth.org/statuses/43821"
+  "https://www.trumpstruth.org/statuses/43821",
+  "https://www.trumpstruth.org/statuses/43823"
  ],
  "trump_checks": [],
  "trump_seeded": true,
@@ -732,10 +732,10 @@
    "last": 1794459641.3043454
   },
   "nightly scan": {
-   "day": "2026-12-04",
+   "day": "2026-12-05",
    "tries": 1,
    "done": true,
-   "last": 1796343940.2491274
+   "last": 1796430340.3825068
   },
   "weekly learning": {
    "day": "2026-12-04",
@@ -750,7 +750,7 @@
    "last": 1794465041.5383055
   }
  },
- "scan_day": "2026-12-04",
+ "scan_day": "2026-12-05",
  "trump_record": {
   "Iran / war / strikes": [
    3,
