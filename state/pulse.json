@@ -105,42 +105,42 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 52,
-     "win_rate": 0.34615384615384615,
-     "avg_r": 0.00728190759609832,
-     "total_r": 0.37865919499711265,
+     "trades": 49,
+     "win_rate": 0.32653061224489793,
+     "avg_r": 0.023038382517942164,
+     "total_r": 1.128880743379166,
      "sessions": 60
     },
     "orb": {
      "trades": 56,
      "win_rate": 0.375,
-     "avg_r": -0.011561993051953798,
-     "total_r": -0.6474716109094127,
+     "avg_r": -0.013027291156658818,
+     "total_r": -0.7295283047728938,
      "sessions": 60
     },
     "fade": {
-     "trades": 3,
-     "win_rate": 0.6666666666666666,
-     "avg_r": 0.20135717889284946,
-     "total_r": 0.6040715366785484,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_r": 0.27819012704108237,
+     "total_r": 0.5563802540821647,
      "sessions": 60
     },
     "vwap": {
-     "trades": 159,
-     "win_rate": 0.2389937106918239,
-     "avg_r": -0.046939932403895414,
-     "total_r": -7.4634492522193705,
+     "trades": 186,
+     "win_rate": 0.1989247311827957,
+     "avg_r": -0.09109777575078616,
+     "total_r": -16.944186289646225,
      "sessions": 60
     },
     "late": {
      "trades": 49,
      "win_rate": 0.2653061224489796,
-     "avg_r": -0.30703884464043407,
-     "total_r": -15.04490338738127,
+     "avg_r": -0.31543777175605797,
+     "total_r": -15.456450816046841,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-08T06:20:40.000171+00:00",
+   "record_at": "2026-12-08T11:30:40.000279+00:00",
    "last_bar": "2026-12-07 15:55:00-05:00",
    "brief_day": "2026-12-07",
    "stance": "down|None",
@@ -313,18 +313,6 @@
  "summary_day": "2026-12-07",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43481",
-  "https://www.trumpstruth.org/statuses/43482",
-  "https://www.trumpstruth.org/statuses/43483",
-  "https://www.trumpstruth.org/statuses/43484",
-  "https://www.trumpstruth.org/statuses/43485",
-  "https://www.trumpstruth.org/statuses/43486",
-  "https://www.trumpstruth.org/statuses/43487",
-  "https://www.trumpstruth.org/statuses/43488",
-  "https://www.trumpstruth.org/statuses/43489",
-  "https://www.trumpstruth.org/statuses/43490",
-  "https://www.trumpstruth.org/statuses/43491",
-  "https://www.trumpstruth.org/statuses/43492",
   "https://www.trumpstruth.org/statuses/43493",
   "https://www.trumpstruth.org/statuses/43494",
   "https://www.trumpstruth.org/statuses/43495",
@@ -712,9 +700,54 @@
   "https://www.trumpstruth.org/statuses/43888",
   "https://www.trumpstruth.org/statuses/43890",
   "https://www.trumpstruth.org/statuses/43891",
-  "https://www.trumpstruth.org/statuses/43892"
+  "https://www.trumpstruth.org/statuses/43892",
+  "https://www.trumpstruth.org/statuses/43893",
+  "https://www.trumpstruth.org/statuses/43894",
+  "https://www.trumpstruth.org/statuses/43895",
+  "https://www.trumpstruth.org/statuses/43898",
+  "https://www.trumpstruth.org/statuses/43897",
+  "https://www.trumpstruth.org/statuses/43900",
+  "https://www.trumpstruth.org/statuses/43902",
+  "https://www.trumpstruth.org/statuses/43904",
+  "https://www.trumpstruth.org/statuses/43906",
+  "https://www.trumpstruth.org/statuses/43908",
+  "https://www.trumpstruth.org/statuses/43907",
+  "https://www.trumpstruth.org/statuses/43909"
  ],
- "trump_checks": [],
+ "trump_checks": [
+  {
+   "id": "https://www.trumpstruth.org/statuses/43894",
+   "text": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage",
+   "at": "2026-12-08T11:40:40.265243+00:00",
+   "markets": [
+    {
+     "market": "QQQ",
+     "direction": 1,
+     "p0": 644.0800170898438,
+     "open": false,
+     "topic": "Nvidia"
+    }
+   ],
+   "done": [
+    30
+   ]
+  },
+  {
+   "id": "https://www.trumpstruth.org/statuses/43909",
+   "text": "The Ballroom that is being built at the White House is a contribution to the Uni",
+   "at": "2026-12-08T12:10:40.267599+00:00",
+   "markets": [
+    {
+     "market": "QQQ",
+     "direction": -1,
+     "p0": 644.0800170898438,
+     "open": false,
+     "topic": "China"
+    }
+   ],
+   "done": []
+  }
+ ],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
