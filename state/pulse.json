@@ -105,10 +105,10 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 51,
-     "win_rate": 0.35294117647058826,
-     "avg_r": 0.02973324019761481,
-     "total_r": 1.5163952500783553,
+     "trades": 52,
+     "win_rate": 0.34615384615384615,
+     "avg_r": 0.008886989119113871,
+     "total_r": 0.4621234341939213,
      "sessions": 60
     },
     "orb": {
@@ -126,22 +126,22 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 159,
-     "win_rate": 0.2389937106918239,
-     "avg_r": -0.04670953999708721,
-     "total_r": -7.426816859536867,
+     "trades": 160,
+     "win_rate": 0.24375,
+     "avg_r": -0.03865287170540416,
+     "total_r": -6.184459472864665,
      "sessions": 60
     },
     "late": {
-     "trades": 49,
-     "win_rate": 0.2653061224489796,
-     "avg_r": -0.3070389772794143,
-     "total_r": -15.044909886691302,
+     "trades": 50,
+     "win_rate": 0.26,
+     "avg_r": -0.3066459587833236,
+     "total_r": -15.332297939166182,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-08T17:50:40.000183+00:00",
-   "last_bar": "2026-12-08 12:45:00-05:00",
+   "record_at": "2026-12-08T23:00:40.000332+00:00",
+   "last_bar": "2026-12-08 15:55:00-05:00",
    "brief_day": "2026-12-08",
    "stance": "up|None",
    "pending": null,
@@ -310,12 +310,9 @@
  "trades": [],
  "closed": [],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-07",
+ "summary_day": "2026-12-08",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43493",
-  "https://www.trumpstruth.org/statuses/43494",
-  "https://www.trumpstruth.org/statuses/43495",
   "https://www.trumpstruth.org/statuses/43496",
   "https://www.trumpstruth.org/statuses/43497",
   "https://www.trumpstruth.org/statuses/43498",
@@ -712,7 +709,10 @@
   "https://www.trumpstruth.org/statuses/43906",
   "https://www.trumpstruth.org/statuses/43908",
   "https://www.trumpstruth.org/statuses/43907",
-  "https://www.trumpstruth.org/statuses/43909"
+  "https://www.trumpstruth.org/statuses/43909",
+  "https://www.trumpstruth.org/statuses/43911",
+  "https://www.trumpstruth.org/statuses/43910",
+  "https://www.trumpstruth.org/statuses/43912"
  ],
  "trump_checks": [],
  "trump_seeded": true,
