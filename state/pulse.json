@@ -112,10 +112,10 @@
      "sessions": 60
     },
     "orb": {
-     "trades": 55,
-     "win_rate": 0.38181818181818183,
-     "avg_r": 0.0004641297402651815,
-     "total_r": 0.02552713571458498,
+     "trades": 56,
+     "win_rate": 0.375,
+     "avg_r": -0.013027291156658818,
+     "total_r": -0.7295283047728938,
      "sessions": 60
     },
     "fade": {
@@ -126,26 +126,26 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 188,
-     "win_rate": 0.20212765957446807,
-     "avg_r": -0.0895961296019109,
-     "total_r": -16.84407236515925,
+     "trades": 189,
+     "win_rate": 0.20105820105820105,
+     "avg_r": -0.09101689497563784,
+     "total_r": -17.20219315039555,
      "sessions": 60
     },
     "late": {
-     "trades": 48,
-     "win_rate": 0.2708333333333333,
-     "avg_r": -0.3082872513286085,
-     "total_r": -14.797788063773208,
+     "trades": 49,
+     "win_rate": 0.2653061224489796,
+     "avg_r": -0.31543777175605797,
+     "total_r": -15.456450816046841,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-07T19:50:40.000185+00:00",
-   "last_bar": "2026-12-07 15:05:00-05:00",
+   "record_at": "2026-12-08T00:05:40.000161+00:00",
+   "last_bar": "2026-12-07 15:55:00-05:00",
    "brief_day": "2026-12-07",
    "stance": "down|None",
-   "pending": null,
-   "pending_n": 0,
+   "pending": "none|None",
+   "pending_n": 1,
    "alerts": {},
    "changes": {
     "2026-12-07": 1
@@ -310,7 +310,7 @@
  "trades": [],
  "closed": [],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-04",
+ "summary_day": "2026-12-07",
  "scalper_day": "2026-11-05",
  "trump_seen": [
   "https://www.trumpstruth.org/statuses/43481",
