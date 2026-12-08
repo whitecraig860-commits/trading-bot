@@ -105,53 +105,53 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 49,
-     "win_rate": 0.32653061224489793,
-     "avg_r": 0.023038382517942164,
-     "total_r": 1.128880743379166,
+     "trades": 51,
+     "win_rate": 0.35294117647058826,
+     "avg_r": 0.02973324019761481,
+     "total_r": 1.5163952500783553,
      "sessions": 60
     },
     "orb": {
      "trades": 56,
-     "win_rate": 0.375,
-     "avg_r": -0.013027291156658818,
-     "total_r": -0.7295283047728938,
+     "win_rate": 0.35714285714285715,
+     "avg_r": -0.06466395781456805,
+     "total_r": -3.621181637615811,
      "sessions": 60
     },
     "fade": {
-     "trades": 2,
-     "win_rate": 0.5,
-     "avg_r": 0.27819012704108237,
-     "total_r": 0.5563802540821647,
+     "trades": 3,
+     "win_rate": 0.6666666666666666,
+     "avg_r": 0.20135717889284946,
+     "total_r": 0.6040715366785484,
      "sessions": 60
     },
     "vwap": {
-     "trades": 186,
-     "win_rate": 0.1989247311827957,
-     "avg_r": -0.09109777575078616,
-     "total_r": -16.944186289646225,
+     "trades": 159,
+     "win_rate": 0.2389937106918239,
+     "avg_r": -0.04670953999708721,
+     "total_r": -7.426816859536867,
      "sessions": 60
     },
     "late": {
      "trades": 49,
      "win_rate": 0.2653061224489796,
-     "avg_r": -0.31543777175605797,
-     "total_r": -15.456450816046841,
+     "avg_r": -0.3070389772794143,
+     "total_r": -15.044909886691302,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-08T11:30:40.000279+00:00",
-   "last_bar": "2026-12-07 15:55:00-05:00",
-   "brief_day": "2026-12-07",
-   "stance": "down|None",
-   "pending": "none|None",
-   "pending_n": 1,
+   "record_at": "2026-12-08T17:50:40.000183+00:00",
+   "last_bar": "2026-12-08 12:45:00-05:00",
+   "brief_day": "2026-12-08",
+   "stance": "up|None",
+   "pending": null,
+   "pending_n": 0,
    "alerts": {},
    "changes": {
-    "2026-12-07": 1
+    "2026-12-08": 2
    },
-   "last_change_at": "2026-12-07T15:55:40.000170+00:00",
-   "stance_desc": "TRENDING DOWN"
+   "last_change_at": "2026-12-08T17:20:40.000309+00:00",
+   "stance_desc": "TRENDING UP"
   },
   "IWM": {
    "record": {
@@ -714,40 +714,7 @@
   "https://www.trumpstruth.org/statuses/43907",
   "https://www.trumpstruth.org/statuses/43909"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/43894",
-   "text": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage",
-   "at": "2026-12-08T11:40:40.265243+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": 1,
-     "p0": 644.0800170898438,
-     "open": false,
-     "topic": "Nvidia"
-    }
-   ],
-   "done": [
-    30
-   ]
-  },
-  {
-   "id": "https://www.trumpstruth.org/statuses/43909",
-   "text": "The Ballroom that is being built at the White House is a contribution to the Uni",
-   "at": "2026-12-08T12:10:40.267599+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": -1,
-     "p0": 644.0800170898438,
-     "open": false,
-     "topic": "China"
-    }
-   ],
-   "done": []
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
