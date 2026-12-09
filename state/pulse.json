@@ -105,52 +105,52 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 49,
-     "win_rate": 0.32653061224489793,
-     "avg_r": 0.02489458461586101,
-     "total_r": 1.2198346461771894,
-     "sessions": 60
+     "trades": 47,
+     "win_rate": 0.3191489361702128,
+     "avg_r": -0.0040538036251652875,
+     "total_r": -0.1905287703827685,
+     "sessions": 59
     },
     "orb": {
      "trades": 56,
      "win_rate": 0.35714285714285715,
      "avg_r": -0.06613182694579865,
      "total_r": -3.7033823089647244,
-     "sessions": 60
+     "sessions": 59
     },
     "fade": {
      "trades": 2,
      "win_rate": 0.5,
      "avg_r": 0.27819012704108237,
      "total_r": 0.5563802540821647,
-     "sessions": 60
+     "sessions": 59
     },
     "vwap": {
-     "trades": 187,
-     "win_rate": 0.19786096256684493,
-     "avg_r": -0.10233103173613813,
-     "total_r": -19.135902934657828,
-     "sessions": 60
+     "trades": 186,
+     "win_rate": 0.1989247311827957,
+     "avg_r": -0.09960220712842033,
+     "total_r": -18.526010525886182,
+     "sessions": 59
     },
     "late": {
-     "trades": 50,
-     "win_rate": 0.26,
-     "avg_r": -0.3148769072264627,
-     "total_r": -15.743845361323135,
-     "sessions": 60
+     "trades": 49,
+     "win_rate": 0.24489795918367346,
+     "avg_r": -0.33967616308167387,
+     "total_r": -16.64413199100202,
+     "sessions": 59
     }
    },
-   "record_at": "2026-12-09T09:15:40.000196+00:00",
-   "last_bar": "2026-12-08 15:55:00-05:00",
-   "brief_day": "2026-12-08",
+   "record_at": "2026-12-09T14:30:40.000185+00:00",
+   "last_bar": "2026-12-09 10:25:00-05:00",
+   "brief_day": "2026-12-09",
    "stance": "up|None",
    "pending": null,
    "pending_n": 0,
    "alerts": {},
    "changes": {
-    "2026-12-08": 2
+    "2026-12-09": 1
    },
-   "last_change_at": "2026-12-08T17:20:40.000309+00:00",
+   "last_change_at": "2026-12-09T15:15:40.000154+00:00",
    "stance_desc": "TRENDING UP"
   },
   "IWM": {
@@ -313,8 +313,6 @@
  "summary_day": "2026-12-08",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43501",
-  "https://www.trumpstruth.org/statuses/43500",
   "https://www.trumpstruth.org/statuses/43499",
   "https://www.trumpstruth.org/statuses/43502",
   "https://www.trumpstruth.org/statuses/43503",
@@ -712,7 +710,9 @@
   "https://www.trumpstruth.org/statuses/43912",
   "https://www.trumpstruth.org/statuses/43913",
   "https://www.trumpstruth.org/statuses/43914",
-  "https://www.trumpstruth.org/statuses/43915"
+  "https://www.trumpstruth.org/statuses/43915",
+  "https://www.trumpstruth.org/statuses/43916",
+  "https://www.trumpstruth.org/statuses/43917"
  ],
  "trump_checks": [],
  "trump_seeded": true,
