@@ -1,0 +1,75 @@
+{
+ "trades": [],
+ "open": null,
+ "range_done": [],
+ "sent": [],
+ "seen_bars": 0,
+ "decisions": [
+  {
+   "t": "2026-12-07 09:30:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-07 09:31:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-07 09:32:04",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": null
+  },
+  {
+   "t": "2026-12-07 16:10:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 644.13,
+    "vwap": 644.17,
+    "ema9": 643.93,
+    "ema20": 643.75,
+    "ema50": 643.37,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 58.3
+   }
+  },
+  {
+   "t": "2026-12-07 16:11:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 644.13,
+    "vwap": 644.17,
+    "ema9": 643.93,
+    "ema20": 643.75,
+    "ema50": 643.37,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 58.3
+   }
+  },
+  {
+   "t": "2026-12-07 16:12:05",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 644.13,
+    "vwap": 644.17,
+    "ema9": 643.93,
+    "ema20": 643.75,
+    "ema50": 643.37,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 58.3
+   }
+  }
+ ]
+}

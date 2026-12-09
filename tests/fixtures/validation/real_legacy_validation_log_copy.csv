@@ -1,0 +1,19 @@
+date,bot,status,exp_side,live_side,exp_entry_t,live_entry_t,exp_entry,live_entry,exp_exit_t,live_exit_t,exp_why,live_why,exp_ret%,live_ret%,live_pnl,spread_paid,stale_quotes,note
+2026-11-24,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-11-24,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
+2026-11-25,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-11-25,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
+2026-11-26,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-11-26,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
+2026-11-27,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-11-27,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
+2026-12-01,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-12-01,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
+2026-12-02,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-12-02,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
+2026-12-03,shares_oneaday,DEVIATION,1,1,10:20,10:20,669.17,669.18,15:44,13:20,time,trail,0.317,0.377,4.96,,,exit reason trail vs time
+2026-12-03,oneaday_options,match,1,1,,10:21,,4.45,,13:20,,shares bot exit,,,150.94,17.06,0,
+2026-12-04,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-12-04,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
+2026-12-08,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-12-08,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
