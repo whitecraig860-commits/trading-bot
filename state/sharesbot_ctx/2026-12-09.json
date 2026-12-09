@@ -1,0 +1,62 @@
+{
+ "trade": {
+  "side": 1,
+  "t": "2026-12-09 10:10:04",
+  "entry": 655.1899999999999,
+  "qty": 2.0083,
+  "atr": 1.2760642857142719,
+  "best": 0.0
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-09 10:00:03",
+   "out": "rejected",
+   "why": "blocked by context: choppy market (Bullish, 5 EMA 20 crosses in 30 min)",
+   "ind": {
+    "price": 653.43,
+    "vwap": 651.6,
+    "range_high": 652.68,
+    "range_low": 646.54,
+    "atr5m": 1.192,
+    "noise_band_pct": 0.413,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.3
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 653.43
+   }
+  },
+  {
+   "t": "2026-12-09 10:10:04",
+   "out": "entered",
+   "why": "breakout up: bought QQQ at 655.18",
+   "ind": {
+    "price": 655.18,
+    "vwap": 652.47,
+    "range_high": 652.68,
+    "range_low": 646.54,
+    "atr5m": 1.276,
+    "noise_band_pct": 0.388,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 67.0
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 655.18
+   }
+  }
+ ]
+}

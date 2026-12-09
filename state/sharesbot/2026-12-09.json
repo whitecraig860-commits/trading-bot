@@ -1,0 +1,39 @@
+{
+ "trade": {
+  "side": 1,
+  "t": "2026-12-09 10:00:03",
+  "entry": 653.4399999999999,
+  "qty": 2.0136,
+  "atr": 1.1921357142857036,
+  "best": 1.740000000000009
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-09 10:00:03",
+   "out": "entered",
+   "why": "breakout up: bought QQQ at 653.43",
+   "ind": {
+    "price": 653.43,
+    "vwap": 651.6,
+    "range_high": 652.68,
+    "range_low": 646.54,
+    "atr5m": 1.192,
+    "noise_band_pct": 0.413,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 59.3
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 653.43
+   }
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "trade": {
+  "side": 1,
+  "t": "2026-12-09 10:00:03",
+  "entry": 727.15,
+  "qty": 1.8095,
+  "atr": 0.8924499999999885,
+  "best": 0.31500000000005457
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-09 10:00:03",
+   "out": "entered",
+   "why": "breakout up: bought SPY at 727.14",
+   "ind": {
+    "price": 727.14,
+    "vwap": 725.42,
+    "range_high": 726.48,
+    "range_low": 722.02,
+    "atr5m": 0.892,
+    "noise_band_pct": 0.3,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 62.0
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 727.14
+   }
+  }
+ ]
+}
