@@ -140,12 +140,12 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-09T20:50:40.000176+00:00",
-   "last_bar": "2026-12-09 15:50:00-05:00",
+   "record_at": "2026-12-10T00:00:40.000283+00:00",
+   "last_bar": "2026-12-09 15:55:00-05:00",
    "brief_day": "2026-12-09",
    "stance": "down|None",
-   "pending": null,
-   "pending_n": 0,
+   "pending": "none|None",
+   "pending_n": 1,
    "alerts": {},
    "changes": {
     "2026-12-09": 3
@@ -310,11 +310,9 @@
  "trades": [],
  "closed": [],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-08",
+ "summary_day": "2026-12-09",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43502",
-  "https://www.trumpstruth.org/statuses/43503",
   "https://www.trumpstruth.org/statuses/43504",
   "https://www.trumpstruth.org/statuses/43506",
   "https://www.trumpstruth.org/statuses/43505",
@@ -712,9 +710,27 @@
   "https://www.trumpstruth.org/statuses/43915",
   "https://www.trumpstruth.org/statuses/43916",
   "https://www.trumpstruth.org/statuses/43917",
-  "https://www.trumpstruth.org/statuses/43918"
+  "https://www.trumpstruth.org/statuses/43918",
+  "https://www.trumpstruth.org/statuses/43919",
+  "https://www.trumpstruth.org/statuses/43920"
  ],
- "trump_checks": [],
+ "trump_checks": [
+  {
+   "id": "https://www.trumpstruth.org/statuses/43920",
+   "text": "We\u2019re in the process of winning the war with Iran and the Democrats are demandin",
+   "at": "2026-12-10T00:00:40.573363+00:00",
+   "markets": [
+    {
+     "market": "QQQ",
+     "direction": -1,
+     "p0": 653.8099975585938,
+     "open": false,
+     "topic": "Iran / war / strikes"
+    }
+   ],
+   "done": []
+  }
+ ],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
