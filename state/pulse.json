@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-10T00:00:40.000283+00:00",
+   "record_at": "2026-12-10T02:10:40.000295+00:00",
    "last_bar": "2026-12-09 15:55:00-05:00",
    "brief_day": "2026-12-09",
    "stance": "down|None",
@@ -714,23 +714,7 @@
   "https://www.trumpstruth.org/statuses/43919",
   "https://www.trumpstruth.org/statuses/43920"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/43920",
-   "text": "We\u2019re in the process of winning the war with Iran and the Democrats are demandin",
-   "at": "2026-12-10T00:00:40.573363+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": -1,
-     "p0": 653.8099975585938,
-     "open": false,
-     "topic": "Iran / war / strikes"
-    }
-   ],
-   "done": []
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -748,10 +732,10 @@
    "last": 1794459641.3043454
   },
   "nightly scan": {
-   "day": "2026-12-09",
+   "day": "2026-12-10",
    "tries": 1,
    "done": true,
-   "last": 1796775940.231106
+   "last": 1796862340.276973
   },
   "weekly learning": {
    "day": "2026-12-04",
@@ -766,7 +750,7 @@
    "last": 1794465041.5383055
   }
  },
- "scan_day": "2026-12-09",
+ "scan_day": "2026-12-10",
  "trump_record": {
   "Iran / war / strikes": [
    3,
