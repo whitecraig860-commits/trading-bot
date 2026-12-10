@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-10T07:25:40.000182+00:00",
+   "record_at": "2026-12-10T12:40:40.000168+00:00",
    "last_bar": "2026-12-09 15:55:00-05:00",
    "brief_day": "2026-12-09",
    "stance": "down|None",
@@ -313,15 +313,6 @@
  "summary_day": "2026-12-09",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43504",
-  "https://www.trumpstruth.org/statuses/43506",
-  "https://www.trumpstruth.org/statuses/43505",
-  "https://www.trumpstruth.org/statuses/43507",
-  "https://www.trumpstruth.org/statuses/43508",
-  "https://www.trumpstruth.org/statuses/43509",
-  "https://www.trumpstruth.org/statuses/43510",
-  "https://www.trumpstruth.org/statuses/43512",
-  "https://www.trumpstruth.org/statuses/43511",
   "https://www.trumpstruth.org/statuses/43513",
   "https://www.trumpstruth.org/statuses/43516",
   "https://www.trumpstruth.org/statuses/43515",
@@ -712,9 +703,36 @@
   "https://www.trumpstruth.org/statuses/43917",
   "https://www.trumpstruth.org/statuses/43918",
   "https://www.trumpstruth.org/statuses/43919",
-  "https://www.trumpstruth.org/statuses/43920"
+  "https://www.trumpstruth.org/statuses/43920",
+  "https://www.trumpstruth.org/statuses/43924",
+  "https://www.trumpstruth.org/statuses/43923",
+  "https://www.trumpstruth.org/statuses/43922",
+  "https://www.trumpstruth.org/statuses/43921",
+  "https://www.trumpstruth.org/statuses/43927",
+  "https://www.trumpstruth.org/statuses/43926",
+  "https://www.trumpstruth.org/statuses/43925",
+  "https://www.trumpstruth.org/statuses/43929",
+  "https://www.trumpstruth.org/statuses/43928"
  ],
- "trump_checks": [],
+ "trump_checks": [
+  {
+   "id": "https://www.trumpstruth.org/statuses/43928",
+   "text": "RT @ realDonaldTrump We\u2019re in the process of winning the war with Iran and the D",
+   "at": "2026-12-10T11:15:40.440955+00:00",
+   "markets": [
+    {
+     "market": "QQQ",
+     "direction": -1,
+     "p0": 653.8099975585938,
+     "open": false,
+     "topic": "Iran / war / strikes"
+    }
+   ],
+   "done": [
+    30
+   ]
+  }
+ ],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
