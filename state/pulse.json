@@ -105,53 +105,53 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 47,
-     "win_rate": 0.3191489361702128,
-     "avg_r": -0.0040538036251652875,
-     "total_r": -0.1905287703827685,
+     "trades": 51,
+     "win_rate": 0.35294117647058826,
+     "avg_r": 0.009203234017782563,
+     "total_r": 0.46936493490691067,
      "sessions": 60
     },
     "orb": {
-     "trades": 56,
-     "win_rate": 0.35714285714285715,
-     "avg_r": -0.06613182694579865,
-     "total_r": -3.7033823089647244,
+     "trades": 53,
+     "win_rate": 0.37735849056603776,
+     "avg_r": -0.009146977070767016,
+     "total_r": -0.4847897847506518,
      "sessions": 60
     },
     "fade": {
-     "trades": 2,
-     "win_rate": 0.5,
-     "avg_r": 0.27819012704108237,
-     "total_r": 0.5563802540821647,
+     "trades": 3,
+     "win_rate": 0.6666666666666666,
+     "avg_r": 0.20135717889284946,
+     "total_r": 0.6040715366785484,
      "sessions": 60
     },
     "vwap": {
-     "trades": 191,
-     "win_rate": 0.20418848167539266,
-     "avg_r": -0.09075241185886429,
-     "total_r": -17.33371066504308,
+     "trades": 160,
+     "win_rate": 0.24375,
+     "avg_r": -0.032526447664433814,
+     "total_r": -5.20423162630941,
      "sessions": 60
     },
     "late": {
-     "trades": 49,
-     "win_rate": 0.24489795918367346,
-     "avg_r": -0.33967616308167387,
-     "total_r": -16.64413199100202,
+     "trades": 48,
+     "win_rate": 0.22916666666666666,
+     "avg_r": -0.348213258069854,
+     "total_r": -16.71423638735299,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-10T12:40:40.000168+00:00",
-   "last_bar": "2026-12-09 15:55:00-05:00",
-   "brief_day": "2026-12-09",
+   "record_at": "2026-12-10T18:00:40.000303+00:00",
+   "last_bar": "2026-12-10 13:30:00-05:00",
+   "brief_day": "2026-12-10",
    "stance": "down|None",
-   "pending": "none|None",
-   "pending_n": 1,
+   "pending": null,
+   "pending_n": 0,
    "alerts": {},
    "changes": {
-    "2026-12-09": 3
+    "2026-12-10": 1
    },
-   "last_change_at": "2026-12-09T20:15:40.000334+00:00",
-   "stance_desc": "LEANING DOWN, not trending cleanly"
+   "last_change_at": "2026-12-10T15:35:40.000152+00:00",
+   "stance_desc": "TRENDING DOWN"
   },
   "IWM": {
    "record": {
@@ -714,25 +714,7 @@
   "https://www.trumpstruth.org/statuses/43929",
   "https://www.trumpstruth.org/statuses/43928"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/43928",
-   "text": "RT @ realDonaldTrump We\u2019re in the process of winning the war with Iran and the D",
-   "at": "2026-12-10T11:15:40.440955+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": -1,
-     "p0": 653.8099975585938,
-     "open": false,
-     "topic": "Iran / war / strikes"
-    }
-   ],
-   "done": [
-    30
-   ]
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
