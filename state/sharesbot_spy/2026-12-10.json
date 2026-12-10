@@ -1,0 +1,93 @@
+{
+ "trade": {
+  "side": -1,
+  "t": "2026-12-10 10:30:05",
+  "entry": 714.57,
+  "qty": 1.8414,
+  "atr": 2.858214285714285,
+  "best": 6.550000000000068
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10",
+  "10:20",
+  "10:30"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-10 10:00:04",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 721.89,
+    "vwap": 722.92,
+    "range_high": 725.58,
+    "range_low": 717.93,
+    "atr5m": 2.689,
+    "noise_band_pct": 0.344,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 45.3
+   }
+  },
+  {
+   "t": "2026-12-10 10:10:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 718.81,
+    "vwap": 721.8,
+    "range_high": 725.58,
+    "range_low": 717.93,
+    "atr5m": 2.729,
+    "noise_band_pct": 0.322,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 39.6
+   }
+  },
+  {
+   "t": "2026-12-10 10:20:05",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 716.11,
+    "vwap": 721.46,
+    "range_high": 725.58,
+    "range_low": 717.93,
+    "atr5m": 2.822,
+    "noise_band_pct": 0.292,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 33.6
+   }
+  },
+  {
+   "t": "2026-12-10 10:30:05",
+   "out": "entered",
+   "why": "breakout down: shorted SPY at 714.58",
+   "ind": {
+    "price": 714.58,
+    "vwap": 720.75,
+    "range_high": 725.58,
+    "range_low": 717.93,
+    "atr5m": 2.858,
+    "noise_band_pct": 0.323,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 35.1
+   },
+   "sig": {
+    "side": "S",
+    "trigger": "one-a-day breakout",
+    "qqq": 714.58
+   }
+  }
+ ]
+}
