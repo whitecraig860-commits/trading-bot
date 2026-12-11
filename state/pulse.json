@@ -126,10 +126,10 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 185,
-     "win_rate": 0.21081081081081082,
-     "avg_r": -0.07769728100793409,
-     "total_r": -14.373996986467807,
+     "trades": 184,
+     "win_rate": 0.20652173913043478,
+     "avg_r": -0.0835425765511574,
+     "total_r": -15.371834085412964,
      "sessions": 60
     },
     "late": {
@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-11T00:15:40.000178+00:00",
+   "record_at": "2026-12-11T04:30:40.000367+00:00",
    "last_bar": "2026-12-10 15:55:00-05:00",
    "brief_day": "2026-12-10",
    "stance": "down|None",
@@ -714,23 +714,7 @@
   "https://www.trumpstruth.org/statuses/43930",
   "https://www.trumpstruth.org/statuses/43931"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/43931",
-   "text": "THE FED IS KILLING THE MARKET!!! President DJT",
-   "at": "2026-12-11T00:35:40.225371+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": 1,
-     "p0": 632.4199829101562,
-     "open": false,
-     "topic": "Fed / rates (pressure to cut)"
-    }
-   ],
-   "done": []
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -754,10 +738,10 @@
    "last": 1796948740.2590616
   },
   "weekly learning": {
-   "day": "2026-12-04",
+   "day": "2026-12-11",
    "tries": 1,
    "done": true,
-   "last": 1796345140.2747793
+   "last": 1796950240.2488167
   },
   "morning briefing": {
    "day": "2026-11-12",
