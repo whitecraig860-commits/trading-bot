@@ -1,0 +1,111 @@
+{
+ "trade": {
+  "side": 1,
+  "t": "2026-12-11 10:40:03",
+  "entry": 637.98,
+  "qty": 2.0624,
+  "atr": 2.54928571428571,
+  "best": 6.949999999999932
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10",
+  "10:20",
+  "10:30",
+  "10:40"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-11 10:00:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 632.26,
+    "vwap": 633.95,
+    "range_high": 636.45,
+    "range_low": 631.98,
+    "atr5m": 1.871,
+    "noise_band_pct": 0.573,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 39.1
+   }
+  },
+  {
+   "t": "2026-12-11 10:10:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 635.0,
+    "vwap": 633.97,
+    "range_high": 636.45,
+    "range_low": 631.98,
+    "atr5m": 2.217,
+    "noise_band_pct": 0.498,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 56.5
+   }
+  },
+  {
+   "t": "2026-12-11 10:20:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 633.23,
+    "vwap": 634.04,
+    "range_high": 636.45,
+    "range_low": 631.98,
+    "atr5m": 2.26,
+    "noise_band_pct": 0.471,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.8
+   }
+  },
+  {
+   "t": "2026-12-11 10:30:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 636.99,
+    "vwap": 634.49,
+    "range_high": 636.45,
+    "range_low": 631.98,
+    "atr5m": 2.539,
+    "noise_band_pct": 0.505,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 60.7
+   }
+  },
+  {
+   "t": "2026-12-11 10:40:03",
+   "out": "entered",
+   "why": "breakout up: bought QQQ at 637.97",
+   "ind": {
+    "price": 637.97,
+    "vwap": 635.25,
+    "range_high": 636.45,
+    "range_low": 631.98,
+    "atr5m": 2.549,
+    "noise_band_pct": 0.479,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 58.6
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 637.97
+   }
+  }
+ ]
+}
