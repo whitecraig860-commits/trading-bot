@@ -1,1 +1,1 @@
-["loss:five", "target:brakes:30", "target:brakes:40", "target:combo:30", "target:combo:40", "target:combo:50", "target:combo:60", "target:options:30", "target:options:40", "target:skipweak:30", "target:skipweak:40", "target:skipweak:50", "target:skipweak:60"]
+["loss:five", "loss:five_ctx", "target:brakes:30", "target:brakes:40", "target:combo:30", "target:combo:40", "target:combo:50", "target:combo:60", "target:options:30", "target:options:40", "target:skipweak:30", "target:skipweak:40", "target:skipweak:50", "target:skipweak:60"]
