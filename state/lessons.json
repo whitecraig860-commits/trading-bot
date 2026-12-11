@@ -328,6 +328,28 @@
 "findings": [
 "gave some back"
 ]
+},
+{
+"id": "AAPL|breakout|2026-11-12",
+"kind": "daily",
+"setup": "breakout",
+"symbol": "AAPL",
+"r": -1.03110056516221,
+"conditions": [
+"1-2 ATR from the 20-day average",
+"signal day was a normal-sized move",
+"light volume",
+"weak trend (ADX under 20)",
+"lively market (2-4% a day)",
+"score 60-79",
+"regime: market agrees",
+"news: good",
+"confidence: HIGH"
+],
+"date": "2026-12-11",
+"findings": [
+"wrong from the start"
+]
 }
 ],
 "pending": [
@@ -342,15 +364,27 @@
 "reason": "trailing stop",
 "r": 0.08936880191825612,
 "setup": "breakout"
+},
+{
+"id": "AAPL|breakout|2026-11-12",
+"symbol": "AAPL",
+"exit_date": "2026-12-11",
+"entry": 357.7099914550781,
+"stop": 340.4000757314938,
+"exit": 340.55999755859375,
+"long": true,
+"reason": "trailing stop",
+"r": -1.03110056516221,
+"setup": "breakout"
 }
 ],
 "paper_tables": {
 "daily|breakout": {
 "all": {
-"n": 4,
-"avg": -0.8147182447355843,
-"win": 0.25,
-"sd": 0.6147375666160265
+"n": 5,
+"avg": -0.8579947088209094,
+"win": 0.2,
+"sd": 0.5411016249979179
 },
 "cond": {
 "2-3 ATR from the 20-day average (stretched)": {
@@ -360,10 +394,10 @@
 "sd": 0.0
 },
 "signal day was a normal-sized move": {
-"n": 1,
-"avg": -1.286699144424134,
+"n": 2,
+"avg": -1.1588998547931721,
 "win": 0.0,
-"sd": 0.0
+"sd": 0.18073548865775368
 },
 "heavy volume (1.5x+)": {
 "n": 2,
@@ -390,16 +424,16 @@
 "sd": 0.0
 },
 "regime: market agrees": {
-"n": 2,
-"avg": -1.163853931184306,
+"n": 3,
+"avg": -1.1196028091769408,
 "win": 0.0,
-"sd": 0.1737293666363798
+"sd": 0.14479444676047154
 },
 "confidence: HIGH": {
-"n": 1,
-"avg": -1.286699144424134,
+"n": 2,
+"avg": -1.1588998547931721,
 "win": 0.0,
-"sd": 0.0
+"sd": 0.18073548865775368
 },
 "3+ ATR from the 20-day average (chasing)": {
 "n": 1,
@@ -420,20 +454,44 @@
 "sd": 0.0
 },
 "lively market (2-4% a day)": {
-"n": 1,
-"avg": -1.0410087179444778,
+"n": 2,
+"avg": -1.0360546415533438,
 "win": 0.0,
-"sd": 0.0
+"sd": 0.007006122021373886
 },
 "score 60-79": {
-"n": 1,
-"avg": -1.0410087179444778,
+"n": 2,
+"avg": -1.0360546415533438,
 "win": 0.0,
-"sd": 0.0
+"sd": 0.007006122021373886
 },
 "confidence: NORMAL": {
 "n": 1,
 "avg": -1.0410087179444778,
+"win": 0.0,
+"sd": 0.0
+},
+"1-2 ATR from the 20-day average": {
+"n": 1,
+"avg": -1.03110056516221,
+"win": 0.0,
+"sd": 0.0
+},
+"light volume": {
+"n": 1,
+"avg": -1.03110056516221,
+"win": 0.0,
+"sd": 0.0
+},
+"weak trend (ADX under 20)": {
+"n": 1,
+"avg": -1.03110056516221,
+"win": 0.0,
+"sd": 0.0
+},
+"news: good": {
+"n": 1,
+"avg": -1.03110056516221,
 "win": 0.0,
 "sd": 0.0
 }
@@ -462,12 +520,19 @@
 "avg": 0.08936880191825612,
 "win": 1.0,
 "sd": 0.0
+},
+"AAPL": {
+"n": 1,
+"avg": -1.03110056516221,
+"win": 0.0,
+"sd": 0.0
 }
 },
 "finding": {
 "gapped through the stop": 1,
 "gave it back": 1,
-"gave some back": 1
+"gave some back": 1,
+"wrong from the start": 1
 }
 },
 "daily|pullback": {
