@@ -398,3 +398,4 @@ run_utc,bar,symbol,setup,direction,score,alerted
 2026-12-07T03:58:02.756508+00:00,2026-12-04,KNSA,breakout,long,82,False
 2026-12-08T00:25:42.302212+00:00,2026-12-07,MGNI,breakout,long,82,False
 2026-12-10T00:25:43.053654+00:00,2026-12-09,GKOS,pullback,long,81,True
+2026-12-12T00:25:41.868474+00:00,2026-12-11,AAPL,pullback,long,56,False
