@@ -3054,6 +3054,3222 @@
     "volatility": "Normal",
     "rsi": 49.6
    }
+  },
+  {
+   "t": "2026-12-14 12:51:32",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.03,
+    "vwap": 643.14,
+    "ema9": 637.13,
+    "ema20": 636.99,
+    "ema50": 637.75,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 49.8
+   }
+  },
+  {
+   "t": "2026-12-14 12:52:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.02,
+    "vwap": 643.13,
+    "ema9": 637.1,
+    "ema20": 636.99,
+    "ema50": 637.72,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 49.7
+   }
+  },
+  {
+   "t": "2026-12-14 12:53:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.12,
+    "vwap": 643.12,
+    "ema9": 637.11,
+    "ema20": 637.0,
+    "ema50": 637.7,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 50.7
+   }
+  },
+  {
+   "t": "2026-12-14 12:54:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.94,
+    "vwap": 643.12,
+    "ema9": 637.07,
+    "ema20": 637.0,
+    "ema50": 637.67,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 48.8
+   }
+  },
+  {
+   "t": "2026-12-14 12:55:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.66,
+    "vwap": 643.1,
+    "ema9": 636.99,
+    "ema20": 636.97,
+    "ema50": 637.63,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 45.8
+   }
+  },
+  {
+   "t": "2026-12-14 12:56:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.39,
+    "vwap": 643.08,
+    "ema9": 636.87,
+    "ema20": 636.91,
+    "ema50": 637.58,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.0
+   }
+  },
+  {
+   "t": "2026-12-14 12:57:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.24,
+    "vwap": 643.05,
+    "ema9": 636.74,
+    "ema20": 636.85,
+    "ema50": 637.53,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.5
+   }
+  },
+  {
+   "t": "2026-12-14 12:58:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.26,
+    "vwap": 642.99,
+    "ema9": 636.65,
+    "ema20": 636.79,
+    "ema50": 637.48,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.8
+   }
+  },
+  {
+   "t": "2026-12-14 12:59:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.67,
+    "vwap": 642.88,
+    "ema9": 636.45,
+    "ema20": 636.68,
+    "ema50": 637.41,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 36.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:00:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.02,
+    "vwap": 642.82,
+    "ema9": 636.37,
+    "ema20": 636.62,
+    "ema50": 637.35,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 41.2
+   }
+  },
+  {
+   "t": "2026-12-14 13:01:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.94,
+    "vwap": 642.81,
+    "ema9": 636.28,
+    "ema20": 636.56,
+    "ema50": 637.3,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 40.4
+   }
+  },
+  {
+   "t": "2026-12-14 13:02:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.79,
+    "vwap": 642.81,
+    "ema9": 636.18,
+    "ema20": 636.48,
+    "ema50": 637.24,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 38.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:03:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.96,
+    "vwap": 642.77,
+    "ema9": 636.14,
+    "ema20": 636.43,
+    "ema50": 637.19,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.5
+   }
+  },
+  {
+   "t": "2026-12-14 13:04:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.0,
+    "vwap": 642.76,
+    "ema9": 636.11,
+    "ema20": 636.39,
+    "ema50": 637.14,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 42.2
+   }
+  },
+  {
+   "t": "2026-12-14 13:05:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.76,
+    "vwap": 642.75,
+    "ema9": 636.04,
+    "ema20": 636.33,
+    "ema50": 637.09,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 39.4
+   }
+  },
+  {
+   "t": "2026-12-14 13:06:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.76,
+    "vwap": 642.74,
+    "ema9": 635.98,
+    "ema20": 636.28,
+    "ema50": 637.03,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 39.4
+   }
+  },
+  {
+   "t": "2026-12-14 13:07:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.5,
+    "vwap": 642.71,
+    "ema9": 636.09,
+    "ema20": 636.3,
+    "ema50": 637.01,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 51.0
+   }
+  },
+  {
+   "t": "2026-12-14 13:08:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.66,
+    "vwap": 642.69,
+    "ema9": 636.2,
+    "ema20": 636.33,
+    "ema50": 637.0,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 53.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:09:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.51,
+    "vwap": 642.68,
+    "ema9": 636.26,
+    "ema20": 636.35,
+    "ema50": 636.98,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 50.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:10:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.66,
+    "vwap": 642.67,
+    "ema9": 636.34,
+    "ema20": 636.38,
+    "ema50": 636.97,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 53.0
+   }
+  },
+  {
+   "t": "2026-12-14 13:11:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.09,
+    "vwap": 642.66,
+    "ema9": 636.29,
+    "ema20": 636.35,
+    "ema50": 636.93,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 45.2
+   }
+  },
+  {
+   "t": "2026-12-14 13:12:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.45,
+    "vwap": 642.64,
+    "ema9": 636.32,
+    "ema20": 636.36,
+    "ema50": 636.91,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.2
+   }
+  },
+  {
+   "t": "2026-12-14 13:13:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.48,
+    "vwap": 642.62,
+    "ema9": 636.35,
+    "ema20": 636.37,
+    "ema50": 636.9,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.5
+   }
+  },
+  {
+   "t": "2026-12-14 13:14:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.91,
+    "vwap": 642.61,
+    "ema9": 636.47,
+    "ema20": 636.42,
+    "ema50": 636.9,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 56.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:15:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.03,
+    "vwap": 642.6,
+    "ema9": 636.58,
+    "ema20": 636.48,
+    "ema50": 636.9,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 57.6
+   }
+  },
+  {
+   "t": "2026-12-14 13:16:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.85,
+    "vwap": 642.58,
+    "ema9": 636.63,
+    "ema20": 636.52,
+    "ema50": 636.9,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.7
+   }
+  },
+  {
+   "t": "2026-12-14 13:17:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.64,
+    "vwap": 642.57,
+    "ema9": 636.64,
+    "ema20": 636.53,
+    "ema50": 636.89,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.5
+   }
+  },
+  {
+   "t": "2026-12-14 13:18:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.57,
+    "vwap": 642.56,
+    "ema9": 636.62,
+    "ema20": 636.53,
+    "ema50": 636.88,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.4
+   }
+  },
+  {
+   "t": "2026-12-14 13:19:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.46,
+    "vwap": 642.56,
+    "ema9": 636.59,
+    "ema20": 636.53,
+    "ema50": 636.86,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.7
+   }
+  },
+  {
+   "t": "2026-12-14 13:20:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.25,
+    "vwap": 642.56,
+    "ema9": 636.52,
+    "ema20": 636.5,
+    "ema50": 636.84,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 45.5
+   }
+  },
+  {
+   "t": "2026-12-14 13:21:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.01,
+    "vwap": 642.55,
+    "ema9": 636.42,
+    "ema20": 636.45,
+    "ema50": 636.8,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 42.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:22:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.47,
+    "vwap": 642.53,
+    "ema9": 636.43,
+    "ema20": 636.45,
+    "ema50": 636.79,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 49.8
+   }
+  },
+  {
+   "t": "2026-12-14 13:23:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.05,
+    "vwap": 642.51,
+    "ema9": 636.55,
+    "ema20": 636.51,
+    "ema50": 636.8,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 57.5
+   }
+  },
+  {
+   "t": "2026-12-14 13:24:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.08,
+    "vwap": 642.49,
+    "ema9": 636.66,
+    "ema20": 636.57,
+    "ema50": 636.81,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 57.8
+   }
+  },
+  {
+   "t": "2026-12-14 13:25:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.85,
+    "vwap": 642.47,
+    "ema9": 636.7,
+    "ema20": 636.59,
+    "ema50": 636.81,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 54.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:26:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.02,
+    "vwap": 642.45,
+    "ema9": 636.76,
+    "ema20": 636.63,
+    "ema50": 636.82,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 56.3
+   }
+  },
+  {
+   "t": "2026-12-14 13:27:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.08,
+    "vwap": 642.44,
+    "ema9": 636.82,
+    "ema20": 636.68,
+    "ema50": 636.83,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 57.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:28:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.07,
+    "vwap": 642.43,
+    "ema9": 636.87,
+    "ema20": 636.71,
+    "ema50": 636.84,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 57.0
+   }
+  },
+  {
+   "t": "2026-12-14 13:29:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.43,
+    "vwap": 642.41,
+    "ema9": 636.98,
+    "ema20": 636.78,
+    "ema50": 636.86,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 61.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:30:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.55,
+    "vwap": 642.4,
+    "ema9": 637.1,
+    "ema20": 636.85,
+    "ema50": 636.89,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 63.3
+   }
+  },
+  {
+   "t": "2026-12-14 13:31:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.01,
+    "vwap": 642.37,
+    "ema9": 637.28,
+    "ema20": 636.96,
+    "ema50": 636.94,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 68.4
+   }
+  },
+  {
+   "t": "2026-12-14 13:32:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.12,
+    "vwap": 642.32,
+    "ema9": 637.45,
+    "ema20": 637.07,
+    "ema50": 636.98,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 69.5
+   }
+  },
+  {
+   "t": "2026-12-14 13:33:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.09,
+    "vwap": 642.31,
+    "ema9": 637.58,
+    "ema20": 637.17,
+    "ema50": 637.03,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 68.8
+   }
+  },
+  {
+   "t": "2026-12-14 13:34:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.11,
+    "vwap": 642.29,
+    "ema9": 637.68,
+    "ema20": 637.26,
+    "ema50": 637.07,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 69.0
+   }
+  },
+  {
+   "t": "2026-12-14 13:35:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.34,
+    "vwap": 642.29,
+    "ema9": 637.81,
+    "ema20": 637.36,
+    "ema50": 637.12,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 71.5
+   }
+  },
+  {
+   "t": "2026-12-14 13:36:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.69,
+    "vwap": 642.28,
+    "ema9": 637.99,
+    "ema20": 637.49,
+    "ema50": 637.18,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 74.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:37:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.62,
+    "vwap": 642.27,
+    "ema9": 638.11,
+    "ema20": 637.6,
+    "ema50": 637.24,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 72.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:38:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.87,
+    "vwap": 642.27,
+    "ema9": 638.26,
+    "ema20": 637.72,
+    "ema50": 637.3,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 75.3
+   }
+  },
+  {
+   "t": "2026-12-14 13:39:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.93,
+    "vwap": 642.25,
+    "ema9": 638.4,
+    "ema20": 637.83,
+    "ema50": 637.36,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 75.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:40:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.07,
+    "vwap": 642.25,
+    "ema9": 638.53,
+    "ema20": 637.95,
+    "ema50": 637.43,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 77.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:41:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.74,
+    "vwap": 642.23,
+    "ema9": 638.57,
+    "ema20": 638.03,
+    "ema50": 637.48,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 68.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:42:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.24,
+    "vwap": 642.21,
+    "ema9": 638.71,
+    "ema20": 638.14,
+    "ema50": 637.55,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 73.2
+   }
+  },
+  {
+   "t": "2026-12-14 13:43:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.62,
+    "vwap": 642.2,
+    "ema9": 638.89,
+    "ema20": 638.28,
+    "ema50": 637.63,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 76.3
+   }
+  },
+  {
+   "t": "2026-12-14 13:44:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.49,
+    "vwap": 642.19,
+    "ema9": 639.01,
+    "ema20": 638.4,
+    "ema50": 637.7,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 73.2
+   }
+  },
+  {
+   "t": "2026-12-14 13:45:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.57,
+    "vwap": 642.19,
+    "ema9": 639.12,
+    "ema20": 638.51,
+    "ema50": 637.78,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 73.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:46:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.16,
+    "vwap": 642.18,
+    "ema9": 639.13,
+    "ema20": 638.57,
+    "ema50": 637.83,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 64.6
+   }
+  },
+  {
+   "t": "2026-12-14 13:47:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.43,
+    "vwap": 642.16,
+    "ema9": 639.19,
+    "ema20": 638.65,
+    "ema50": 637.89,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 67.5
+   }
+  },
+  {
+   "t": "2026-12-14 13:48:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.59,
+    "vwap": 642.16,
+    "ema9": 639.27,
+    "ema20": 638.74,
+    "ema50": 637.96,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 69.1
+   }
+  },
+  {
+   "t": "2026-12-14 13:49:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.3,
+    "vwap": 642.15,
+    "ema9": 639.28,
+    "ema20": 638.8,
+    "ema50": 638.01,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 62.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:50:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.37,
+    "vwap": 642.14,
+    "ema9": 639.29,
+    "ema20": 638.85,
+    "ema50": 638.07,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 63.8
+   }
+  },
+  {
+   "t": "2026-12-14 13:51:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.23,
+    "vwap": 642.13,
+    "ema9": 639.28,
+    "ema20": 638.89,
+    "ema50": 638.11,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 60.8
+   }
+  },
+  {
+   "t": "2026-12-14 13:52:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.26,
+    "vwap": 642.11,
+    "ema9": 639.28,
+    "ema20": 638.92,
+    "ema50": 638.16,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 61.2
+   }
+  },
+  {
+   "t": "2026-12-14 13:53:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.46,
+    "vwap": 642.1,
+    "ema9": 639.31,
+    "ema20": 638.97,
+    "ema50": 638.21,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 63.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:54:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.31,
+    "vwap": 642.09,
+    "ema9": 639.31,
+    "ema20": 639.0,
+    "ema50": 638.25,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 60.6
+   }
+  },
+  {
+   "t": "2026-12-14 13:55:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 639.05,
+    "vwap": 642.08,
+    "ema9": 639.26,
+    "ema20": 639.01,
+    "ema50": 638.28,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 55.0
+   }
+  },
+  {
+   "t": "2026-12-14 13:56:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.94,
+    "vwap": 642.08,
+    "ema9": 639.2,
+    "ema20": 639.0,
+    "ema50": 638.31,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 52.7
+   }
+  },
+  {
+   "t": "2026-12-14 13:57:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.9,
+    "vwap": 642.08,
+    "ema9": 639.14,
+    "ema20": 638.99,
+    "ema50": 638.33,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 51.9
+   }
+  },
+  {
+   "t": "2026-12-14 13:58:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.5,
+    "vwap": 642.07,
+    "ema9": 639.01,
+    "ema20": 638.95,
+    "ema50": 638.34,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 44.4
+   }
+  },
+  {
+   "t": "2026-12-14 13:59:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.71,
+    "vwap": 642.07,
+    "ema9": 638.95,
+    "ema20": 638.92,
+    "ema50": 638.35,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 48.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:00:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.6,
+    "vwap": 642.07,
+    "ema9": 638.88,
+    "ema20": 638.89,
+    "ema50": 638.36,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:01:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.77,
+    "vwap": 642.06,
+    "ema9": 638.86,
+    "ema20": 638.88,
+    "ema50": 638.38,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.1
+   }
+  },
+  {
+   "t": "2026-12-14 14:02:07",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.86,
+    "vwap": 642.06,
+    "ema9": 638.86,
+    "ema20": 638.88,
+    "ema50": 638.4,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 51.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:03:07",
+   "out": "no signal",
+   "why": "news pressure -2.9 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 639.05,
+    "vwap": 642.06,
+    "ema9": 638.9,
+    "ema20": 638.89,
+    "ema50": 638.42,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.3
+   }
+  },
+  {
+   "t": "2026-12-14 14:04:07",
+   "out": "no signal",
+   "why": "news pressure -2.7 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 639.07,
+    "vwap": 642.05,
+    "ema9": 638.93,
+    "ema20": 638.91,
+    "ema50": 638.45,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:05:07",
+   "out": "no signal",
+   "why": "news pressure -2.6 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 638.95,
+    "vwap": 642.05,
+    "ema9": 638.93,
+    "ema20": 638.91,
+    "ema50": 638.47,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 52.8
+   }
+  },
+  {
+   "t": "2026-12-14 14:06:07",
+   "out": "no signal",
+   "why": "news pressure -2.5 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 638.66,
+    "vwap": 642.04,
+    "ema9": 638.88,
+    "ema20": 638.89,
+    "ema50": 638.48,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:07:07",
+   "out": "no signal",
+   "why": "news pressure -2.4 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.71,
+    "vwap": 642.02,
+    "ema9": 638.64,
+    "ema20": 638.78,
+    "ema50": 638.44,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 33.1
+   }
+  },
+  {
+   "t": "2026-12-14 14:08:07",
+   "out": "no signal",
+   "why": "news pressure -2.3 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.99,
+    "vwap": 642.01,
+    "ema9": 638.51,
+    "ema20": 638.7,
+    "ema50": 638.43,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 38.8
+   }
+  },
+  {
+   "t": "2026-12-14 14:09:07",
+   "out": "no signal",
+   "why": "news pressure -2.2 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 638.0,
+    "vwap": 641.99,
+    "ema9": 638.41,
+    "ema20": 638.64,
+    "ema50": 638.41,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 39.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:10:07",
+   "out": "no signal",
+   "why": "news pressure -2.1 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.93,
+    "vwap": 641.99,
+    "ema9": 638.31,
+    "ema20": 638.57,
+    "ema50": 638.39,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 38.1
+   }
+  },
+  {
+   "t": "2026-12-14 14:11:07",
+   "out": "no signal",
+   "why": "news pressure -2.0 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 638.15,
+    "vwap": 641.98,
+    "ema9": 638.28,
+    "ema20": 638.53,
+    "ema50": 638.38,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 42.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:12:07",
+   "out": "no signal",
+   "why": "news pressure -1.9 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.63,
+    "vwap": 641.96,
+    "ema9": 638.15,
+    "ema20": 638.44,
+    "ema50": 638.35,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 35.9
+   }
+  },
+  {
+   "t": "2026-12-14 14:13:07",
+   "out": "no signal",
+   "why": "news pressure -1.8 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 638.03,
+    "vwap": 641.96,
+    "ema9": 638.13,
+    "ema20": 638.4,
+    "ema50": 638.34,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.5
+   }
+  },
+  {
+   "t": "2026-12-14 14:14:07",
+   "out": "no signal",
+   "why": "news pressure -1.7 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.92,
+    "vwap": 641.96,
+    "ema9": 638.09,
+    "ema20": 638.36,
+    "ema50": 638.32,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 42.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:15:07",
+   "out": "no signal",
+   "why": "news pressure -1.6 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 638.0,
+    "vwap": 641.95,
+    "ema9": 638.07,
+    "ema20": 638.32,
+    "ema50": 638.31,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.3
+   }
+  },
+  {
+   "t": "2026-12-14 14:16:03",
+   "out": "no signal",
+   "why": "news pressure -1.6 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.59,
+    "vwap": 641.95,
+    "ema9": 637.97,
+    "ema20": 638.25,
+    "ema50": 638.28,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 38.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:17:03",
+   "out": "no signal",
+   "why": "news pressure -1.5 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.72,
+    "vwap": 641.94,
+    "ema9": 637.92,
+    "ema20": 638.2,
+    "ema50": 638.26,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 40.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:18:03",
+   "out": "no signal",
+   "why": "news pressure -1.4 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.58,
+    "vwap": 641.94,
+    "ema9": 637.85,
+    "ema20": 638.14,
+    "ema50": 638.23,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 38.6
+   }
+  },
+  {
+   "t": "2026-12-14 14:19:03",
+   "out": "no signal",
+   "why": "news pressure -1.4 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.52,
+    "vwap": 641.92,
+    "ema9": 637.79,
+    "ema20": 638.08,
+    "ema50": 638.21,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 37.9
+   }
+  },
+  {
+   "t": "2026-12-14 14:20:03",
+   "out": "no signal",
+   "why": "news pressure -1.3 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.52,
+    "vwap": 641.92,
+    "ema9": 637.73,
+    "ema20": 638.03,
+    "ema50": 638.18,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 37.9
+   }
+  },
+  {
+   "t": "2026-12-14 14:21:03",
+   "out": "no signal",
+   "why": "news pressure -1.2 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.36,
+    "vwap": 641.91,
+    "ema9": 637.66,
+    "ema20": 637.97,
+    "ema50": 638.15,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 35.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:22:03",
+   "out": "no signal",
+   "why": "news pressure -1.2 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.4,
+    "vwap": 641.91,
+    "ema9": 637.61,
+    "ema20": 637.91,
+    "ema50": 638.12,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 36.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:23:03",
+   "out": "no signal",
+   "why": "news pressure -1.1 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.55,
+    "vwap": 641.9,
+    "ema9": 637.6,
+    "ema20": 637.88,
+    "ema50": 638.1,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 40.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:24:03",
+   "out": "no signal",
+   "why": "news pressure -1.1 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.49,
+    "vwap": 641.9,
+    "ema9": 637.57,
+    "ema20": 637.84,
+    "ema50": 638.07,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 39.3
+   }
+  },
+  {
+   "t": "2026-12-14 14:25:03",
+   "out": "no signal",
+   "why": "news pressure -1.0 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.43,
+    "vwap": 641.89,
+    "ema9": 637.54,
+    "ema20": 637.8,
+    "ema50": 638.05,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 38.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:26:03",
+   "out": "no signal",
+   "why": "news pressure -1.0 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.47,
+    "vwap": 641.89,
+    "ema9": 637.53,
+    "ema20": 637.77,
+    "ema50": 638.02,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 39.5
+   }
+  },
+  {
+   "t": "2026-12-14 14:27:03",
+   "out": "no signal",
+   "why": "news pressure -0.9 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.6,
+    "vwap": 641.88,
+    "ema9": 637.54,
+    "ema20": 637.75,
+    "ema50": 638.01,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 43.1
+   }
+  },
+  {
+   "t": "2026-12-14 14:28:03",
+   "out": "no signal",
+   "why": "news pressure -0.9 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.07,
+    "vwap": 641.88,
+    "ema9": 637.45,
+    "ema20": 637.69,
+    "ema50": 637.97,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 34.1
+   }
+  },
+  {
+   "t": "2026-12-14 14:29:03",
+   "out": "no signal",
+   "why": "news pressure -0.9 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 636.97,
+    "vwap": 641.87,
+    "ema9": 637.35,
+    "ema20": 637.62,
+    "ema50": 637.93,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 32.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:30:03",
+   "out": "no signal",
+   "why": "news pressure -0.8 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.04,
+    "vwap": 641.87,
+    "ema9": 637.29,
+    "ema20": 637.56,
+    "ema50": 637.9,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 34.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:31:03",
+   "out": "no signal",
+   "why": "news pressure -0.8 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 636.85,
+    "vwap": 641.86,
+    "ema9": 637.2,
+    "ema20": 637.5,
+    "ema50": 637.85,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 31.8
+   }
+  },
+  {
+   "t": "2026-12-14 14:32:03",
+   "out": "no signal",
+   "why": "news pressure -0.8 (needs +/-4) from 'US Supreme Court Declines to Hear Apple-Masimo Patent Dispute' (-1.0x3: declines)",
+   "ind": {
+    "price": 637.07,
+    "vwap": 641.85,
+    "ema9": 637.17,
+    "ema20": 637.46,
+    "ema50": 637.82,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 38.2
+   }
+  },
+  {
+   "t": "2026-12-14 14:33:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.5,
+    "vwap": 641.84,
+    "ema9": 637.24,
+    "ema20": 637.46,
+    "ema50": 637.81,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 48.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:34:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.41,
+    "vwap": 641.84,
+    "ema9": 637.27,
+    "ema20": 637.45,
+    "ema50": 637.8,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 46.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:35:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.83,
+    "vwap": 641.83,
+    "ema9": 637.38,
+    "ema20": 637.49,
+    "ema50": 637.8,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:36:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.54,
+    "vwap": 641.82,
+    "ema9": 637.41,
+    "ema20": 637.49,
+    "ema50": 637.79,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 49.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:37:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.6,
+    "vwap": 641.81,
+    "ema9": 637.45,
+    "ema20": 637.5,
+    "ema50": 637.78,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 50.1
+   }
+  },
+  {
+   "t": "2026-12-14 14:38:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.6,
+    "vwap": 641.81,
+    "ema9": 637.48,
+    "ema20": 637.51,
+    "ema50": 637.77,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 50.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:39:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.8,
+    "vwap": 641.8,
+    "ema9": 637.54,
+    "ema20": 637.54,
+    "ema50": 637.77,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:40:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.9,
+    "vwap": 641.8,
+    "ema9": 637.62,
+    "ema20": 637.57,
+    "ema50": 637.78,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 55.9
+   }
+  },
+  {
+   "t": "2026-12-14 14:41:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.52,
+    "vwap": 641.79,
+    "ema9": 637.6,
+    "ema20": 637.57,
+    "ema50": 637.77,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:42:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.99,
+    "vwap": 641.78,
+    "ema9": 637.68,
+    "ema20": 637.61,
+    "ema50": 637.78,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 56.2
+   }
+  },
+  {
+   "t": "2026-12-14 14:43:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.28,
+    "vwap": 641.78,
+    "ema9": 637.8,
+    "ema20": 637.67,
+    "ema50": 637.8,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 60.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:44:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.0,
+    "vwap": 641.78,
+    "ema9": 637.84,
+    "ema20": 637.7,
+    "ema50": 637.8,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.9
+   }
+  },
+  {
+   "t": "2026-12-14 14:45:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 638.13,
+    "vwap": 641.77,
+    "ema9": 637.9,
+    "ema20": 637.75,
+    "ema50": 637.82,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 57.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:46:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.76,
+    "vwap": 641.77,
+    "ema9": 637.87,
+    "ema20": 637.75,
+    "ema50": 637.81,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.2
+   }
+  },
+  {
+   "t": "2026-12-14 14:47:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.69,
+    "vwap": 641.75,
+    "ema9": 637.83,
+    "ema20": 637.74,
+    "ema50": 637.81,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 49.1
+   }
+  },
+  {
+   "t": "2026-12-14 14:48:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.52,
+    "vwap": 641.75,
+    "ema9": 637.77,
+    "ema20": 637.72,
+    "ema50": 637.8,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:49:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.47,
+    "vwap": 641.75,
+    "ema9": 637.71,
+    "ema20": 637.7,
+    "ema50": 637.79,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 45.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:50:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.87,
+    "vwap": 641.75,
+    "ema9": 637.74,
+    "ema20": 637.71,
+    "ema50": 637.79,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 52.7
+   }
+  },
+  {
+   "t": "2026-12-14 14:51:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.74,
+    "vwap": 641.75,
+    "ema9": 637.74,
+    "ema20": 637.72,
+    "ema50": 637.79,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.4
+   }
+  },
+  {
+   "t": "2026-12-14 14:52:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.88,
+    "vwap": 641.74,
+    "ema9": 637.77,
+    "ema20": 637.73,
+    "ema50": 637.79,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 52.9
+   }
+  },
+  {
+   "t": "2026-12-14 14:53:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.73,
+    "vwap": 641.74,
+    "ema9": 637.76,
+    "ema20": 637.73,
+    "ema50": 637.79,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 50.0
+   }
+  },
+  {
+   "t": "2026-12-14 14:54:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.43,
+    "vwap": 641.74,
+    "ema9": 637.7,
+    "ema20": 637.7,
+    "ema50": 637.77,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 44.8
+   }
+  },
+  {
+   "t": "2026-12-14 14:55:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.41,
+    "vwap": 641.73,
+    "ema9": 637.64,
+    "ema20": 637.67,
+    "ema50": 637.76,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 44.5
+   }
+  },
+  {
+   "t": "2026-12-14 14:56:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.65,
+    "vwap": 641.72,
+    "ema9": 637.64,
+    "ema20": 637.67,
+    "ema50": 637.76,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 49.3
+   }
+  },
+  {
+   "t": "2026-12-14 14:57:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.61,
+    "vwap": 641.72,
+    "ema9": 637.63,
+    "ema20": 637.67,
+    "ema50": 637.75,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 48.5
+   }
+  },
+  {
+   "t": "2026-12-14 14:58:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.48,
+    "vwap": 641.71,
+    "ema9": 637.6,
+    "ema20": 637.65,
+    "ema50": 637.74,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 46.1
+   }
+  },
+  {
+   "t": "2026-12-14 14:59:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.44,
+    "vwap": 641.7,
+    "ema9": 637.57,
+    "ema20": 637.63,
+    "ema50": 637.73,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 45.3
+   }
+  },
+  {
+   "t": "2026-12-14 15:00:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.33,
+    "vwap": 641.7,
+    "ema9": 637.52,
+    "ema20": 637.6,
+    "ema50": 637.71,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.1
+   }
+  },
+  {
+   "t": "2026-12-14 15:01:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.89,
+    "vwap": 641.69,
+    "ema9": 637.6,
+    "ema20": 637.63,
+    "ema50": 637.72,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.8
+   }
+  },
+  {
+   "t": "2026-12-14 15:02:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.49,
+    "vwap": 641.68,
+    "ema9": 637.57,
+    "ema20": 637.61,
+    "ema50": 637.71,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 47.4
+   }
+  },
+  {
+   "t": "2026-12-14 15:03:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.11,
+    "vwap": 641.65,
+    "ema9": 637.48,
+    "ema20": 637.57,
+    "ema50": 637.69,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.6
+   }
+  },
+  {
+   "t": "2026-12-14 15:04:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.18,
+    "vwap": 641.65,
+    "ema9": 637.42,
+    "ema20": 637.53,
+    "ema50": 637.67,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 43.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:05:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.12,
+    "vwap": 641.64,
+    "ema9": 637.36,
+    "ema20": 637.49,
+    "ema50": 637.64,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 42.2
+   }
+  },
+  {
+   "t": "2026-12-14 15:06:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 637.06,
+    "vwap": 641.61,
+    "ema9": 637.3,
+    "ema20": 637.45,
+    "ema50": 637.62,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 41.2
+   }
+  },
+  {
+   "t": "2026-12-14 15:07:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.75,
+    "vwap": 641.61,
+    "ema9": 637.19,
+    "ema20": 637.38,
+    "ema50": 637.59,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 36.7
+   }
+  },
+  {
+   "t": "2026-12-14 15:08:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.55,
+    "vwap": 641.6,
+    "ema9": 637.06,
+    "ema20": 637.3,
+    "ema50": 637.55,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 34.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:09:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.81,
+    "vwap": 641.59,
+    "ema9": 637.01,
+    "ema20": 637.26,
+    "ema50": 637.52,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 40.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:10:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.59,
+    "vwap": 641.58,
+    "ema9": 636.93,
+    "ema20": 637.19,
+    "ema50": 637.48,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 36.9
+   }
+  },
+  {
+   "t": "2026-12-14 15:11:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.16,
+    "vwap": 641.58,
+    "ema9": 636.77,
+    "ema20": 637.09,
+    "ema50": 637.43,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 31.8
+   }
+  },
+  {
+   "t": "2026-12-14 15:12:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.3,
+    "vwap": 641.58,
+    "ema9": 636.68,
+    "ema20": 637.02,
+    "ema50": 637.39,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 35.1
+   }
+  },
+  {
+   "t": "2026-12-14 15:13:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.99,
+    "vwap": 641.55,
+    "ema9": 636.54,
+    "ema20": 636.92,
+    "ema50": 637.33,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 31.6
+   }
+  },
+  {
+   "t": "2026-12-14 15:14:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.03,
+    "vwap": 641.54,
+    "ema9": 636.44,
+    "ema20": 636.84,
+    "ema50": 637.28,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 32.5
+   }
+  },
+  {
+   "t": "2026-12-14 15:15:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.83,
+    "vwap": 641.54,
+    "ema9": 636.32,
+    "ema20": 636.74,
+    "ema50": 637.22,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 30.2
+   }
+  },
+  {
+   "t": "2026-12-14 15:16:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.01,
+    "vwap": 641.52,
+    "ema9": 636.26,
+    "ema20": 636.67,
+    "ema50": 637.18,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 34.7
+   }
+  },
+  {
+   "t": "2026-12-14 15:17:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.15,
+    "vwap": 641.51,
+    "ema9": 636.24,
+    "ema20": 636.62,
+    "ema50": 637.14,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 38.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:18:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.98,
+    "vwap": 641.51,
+    "ema9": 636.18,
+    "ema20": 636.56,
+    "ema50": 637.09,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 35.6
+   }
+  },
+  {
+   "t": "2026-12-14 15:19:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.06,
+    "vwap": 641.49,
+    "ema9": 636.16,
+    "ema20": 636.51,
+    "ema50": 637.05,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 37.5
+   }
+  },
+  {
+   "t": "2026-12-14 15:20:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.96,
+    "vwap": 641.48,
+    "ema9": 636.12,
+    "ema20": 636.46,
+    "ema50": 637.01,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 36.1
+   }
+  },
+  {
+   "t": "2026-12-14 15:21:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.76,
+    "vwap": 641.47,
+    "ema9": 636.05,
+    "ema20": 636.39,
+    "ema50": 636.96,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 33.3
+   }
+  },
+  {
+   "t": "2026-12-14 15:22:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.73,
+    "vwap": 641.47,
+    "ema9": 635.98,
+    "ema20": 636.33,
+    "ema50": 636.91,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 32.9
+   }
+  },
+  {
+   "t": "2026-12-14 15:23:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.54,
+    "vwap": 641.46,
+    "ema9": 635.9,
+    "ema20": 636.26,
+    "ema50": 636.86,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 30.4
+   }
+  },
+  {
+   "t": "2026-12-14 15:24:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.58,
+    "vwap": 641.46,
+    "ema9": 635.83,
+    "ema20": 636.19,
+    "ema50": 636.81,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 31.6
+   }
+  },
+  {
+   "t": "2026-12-14 15:25:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.57,
+    "vwap": 641.44,
+    "ema9": 635.78,
+    "ema20": 636.13,
+    "ema50": 636.76,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 31.4
+   }
+  },
+  {
+   "t": "2026-12-14 15:26:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.62,
+    "vwap": 641.41,
+    "ema9": 635.75,
+    "ema20": 636.08,
+    "ema50": 636.71,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 33.2
+   }
+  },
+  {
+   "t": "2026-12-14 15:27:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.85,
+    "vwap": 641.4,
+    "ema9": 635.77,
+    "ema20": 636.06,
+    "ema50": 636.68,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 40.3
+   }
+  },
+  {
+   "t": "2026-12-14 15:28:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.71,
+    "vwap": 641.4,
+    "ema9": 635.76,
+    "ema20": 636.03,
+    "ema50": 636.64,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 37.7
+   }
+  },
+  {
+   "t": "2026-12-14 15:29:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 635.79,
+    "vwap": 641.39,
+    "ema9": 635.76,
+    "ema20": 636.0,
+    "ema50": 636.61,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 40.1
+   }
+  },
+  {
+   "t": "2026-12-14 15:30:03",
+   "out": "no signal",
+   "why": "news pressure +0.0 (needs +/-4): no scored headlines",
+   "ind": {
+    "price": 636.26,
+    "vwap": 641.38,
+    "ema9": 635.86,
+    "ema20": 636.03,
+    "ema50": 636.59,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 51.8
+   }
+  },
+  {
+   "t": "2026-12-14 15:31:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.93,
+    "vwap": 641.34,
+    "ema9": 635.88,
+    "ema20": 636.02,
+    "ema50": 636.57,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 45.1
+   }
+  },
+  {
+   "t": "2026-12-14 15:32:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 636.09,
+    "vwap": 641.33,
+    "ema9": 635.92,
+    "ema20": 636.03,
+    "ema50": 636.55,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 48.6
+   }
+  },
+  {
+   "t": "2026-12-14 15:33:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.85,
+    "vwap": 641.31,
+    "ema9": 635.9,
+    "ema20": 636.01,
+    "ema50": 636.52,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.1
+   }
+  },
+  {
+   "t": "2026-12-14 15:34:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.55,
+    "vwap": 641.29,
+    "ema9": 635.83,
+    "ema20": 635.97,
+    "ema50": 636.48,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 39.2
+   }
+  },
+  {
+   "t": "2026-12-14 15:35:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.4,
+    "vwap": 641.28,
+    "ema9": 635.75,
+    "ema20": 635.91,
+    "ema50": 636.44,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 37.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:36:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.4,
+    "vwap": 641.27,
+    "ema9": 635.68,
+    "ema20": 635.86,
+    "ema50": 636.4,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 37.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:37:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.42,
+    "vwap": 641.26,
+    "ema9": 635.63,
+    "ema20": 635.82,
+    "ema50": 636.36,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 37.5
+   }
+  },
+  {
+   "t": "2026-12-14 15:38:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.52,
+    "vwap": 641.25,
+    "ema9": 635.6,
+    "ema20": 635.79,
+    "ema50": 636.33,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 40.3
+   }
+  },
+  {
+   "t": "2026-12-14 15:39:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.67,
+    "vwap": 641.24,
+    "ema9": 635.62,
+    "ema20": 635.78,
+    "ema50": 636.3,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.3
+   }
+  },
+  {
+   "t": "2026-12-14 15:40:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.68,
+    "vwap": 641.22,
+    "ema9": 635.63,
+    "ema20": 635.77,
+    "ema50": 636.28,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.6
+   }
+  },
+  {
+   "t": "2026-12-14 15:41:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.46,
+    "vwap": 641.2,
+    "ema9": 635.6,
+    "ema20": 635.74,
+    "ema50": 636.25,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 40.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:42:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.38,
+    "vwap": 641.17,
+    "ema9": 635.55,
+    "ema20": 635.71,
+    "ema50": 636.21,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 38.4
+   }
+  },
+  {
+   "t": "2026-12-14 15:43:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.28,
+    "vwap": 641.16,
+    "ema9": 635.5,
+    "ema20": 635.67,
+    "ema50": 636.18,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 36.6
+   }
+  },
+  {
+   "t": "2026-12-14 15:44:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.63,
+    "vwap": 641.13,
+    "ema9": 635.52,
+    "ema20": 635.66,
+    "ema50": 636.15,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 46.5
+   }
+  },
+  {
+   "t": "2026-12-14 15:45:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.5,
+    "vwap": 641.12,
+    "ema9": 635.52,
+    "ema20": 635.65,
+    "ema50": 636.13,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 43.9
+   }
+  },
+  {
+   "t": "2026-12-14 15:46:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.68,
+    "vwap": 641.09,
+    "ema9": 635.55,
+    "ema20": 635.65,
+    "ema50": 636.11,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 48.3
+   }
+  },
+  {
+   "t": "2026-12-14 15:47:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.37,
+    "vwap": 641.08,
+    "ema9": 635.52,
+    "ema20": 635.62,
+    "ema50": 636.08,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 42.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:48:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.67,
+    "vwap": 641.04,
+    "ema9": 635.55,
+    "ema20": 635.63,
+    "ema50": 636.07,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 48.9
+   }
+  },
+  {
+   "t": "2026-12-14 15:49:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.43,
+    "vwap": 641.04,
+    "ema9": 635.52,
+    "ema20": 635.61,
+    "ema50": 636.04,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 44.4
+   }
+  },
+  {
+   "t": "2026-12-14 15:50:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.48,
+    "vwap": 641.02,
+    "ema9": 635.51,
+    "ema20": 635.6,
+    "ema50": 636.02,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 45.5
+   }
+  },
+  {
+   "t": "2026-12-14 15:51:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.24,
+    "vwap": 640.94,
+    "ema9": 635.46,
+    "ema20": 635.56,
+    "ema50": 635.99,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 41.1
+   }
+  },
+  {
+   "t": "2026-12-14 15:52:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 634.83,
+    "vwap": 640.85,
+    "ema9": 635.33,
+    "ema20": 635.49,
+    "ema50": 635.94,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 34.9
+   }
+  },
+  {
+   "t": "2026-12-14 15:53:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.05,
+    "vwap": 640.81,
+    "ema9": 635.28,
+    "ema20": 635.45,
+    "ema50": 635.91,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 40.3
+   }
+  },
+  {
+   "t": "2026-12-14 15:54:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.07,
+    "vwap": 640.73,
+    "ema9": 635.24,
+    "ema20": 635.41,
+    "ema50": 635.88,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 40.6
+   }
+  },
+  {
+   "t": "2026-12-14 15:55:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 635.02,
+    "vwap": 640.65,
+    "ema9": 635.19,
+    "ema20": 635.38,
+    "ema50": 635.84,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 39.8
+   }
+  },
+  {
+   "t": "2026-12-14 15:56:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 633.57,
+    "vwap": 640.56,
+    "ema9": 634.87,
+    "ema20": 635.21,
+    "ema50": 635.75,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 24.3
+   }
+  },
+  {
+   "t": "2026-12-14 15:57:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 633.24,
+    "vwap": 640.43,
+    "ema9": 634.54,
+    "ema20": 635.02,
+    "ema50": 635.65,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 22.2
+   }
+  },
+  {
+   "t": "2026-12-14 15:58:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 632.85,
+    "vwap": 640.16,
+    "ema9": 634.2,
+    "ema20": 634.81,
+    "ema50": 635.54,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 20.0
+   }
+  },
+  {
+   "t": "2026-12-14 15:59:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 632.85,
+    "vwap": 639.91,
+    "ema9": 633.93,
+    "ema20": 634.62,
+    "ema50": 635.44,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 20.0
+   }
+  },
+  {
+   "t": "2026-12-14 16:00:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:01:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:02:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:03:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:04:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:05:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:06:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:07:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:08:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:09:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:10:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
+  },
+  {
+   "t": "2026-12-14 16:11:03",
+   "out": "no signal",
+   "why": "no trigger on the candle that just closed",
+   "ind": {
+    "price": 631.77,
+    "vwap": 639.26,
+    "ema9": 633.5,
+    "ema20": 634.35,
+    "ema50": 635.29,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "High",
+    "rsi": 15.1
+   }
   }
  ]
 }
