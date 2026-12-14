@@ -105,10 +105,10 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 46,
-     "win_rate": 0.34782608695652173,
-     "avg_r": 0.07199794214836841,
-     "total_r": 3.311905338824947,
+     "trades": 47,
+     "win_rate": 0.3617021276595745,
+     "avg_r": 0.11196608652837234,
+     "total_r": 5.2624060668335,
      "sessions": 60
     },
     "orb": {
@@ -126,10 +126,10 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 185,
-     "win_rate": 0.20540540540540542,
-     "avg_r": -0.09174157659470768,
-     "total_r": -16.97219167002092,
+     "trades": 186,
+     "win_rate": 0.20967741935483872,
+     "avg_r": -0.08063256189350303,
+     "total_r": -14.997656512191563,
      "sessions": 60
     },
     "late": {
@@ -140,18 +140,18 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-14T15:25:40.000185+00:00",
-   "last_bar": "2026-12-14 10:30:00-05:00",
+   "record_at": "2026-12-14T20:35:40.000154+00:00",
+   "last_bar": "2026-12-14 15:55:00-05:00",
    "brief_day": "2026-12-14",
-   "stance": "up|None",
-   "pending": "none|None",
-   "pending_n": 1,
+   "stance": "down|trend",
+   "pending": null,
+   "pending_n": 0,
    "alerts": {},
    "changes": {
-    "2026-12-14": 1
+    "2026-12-14": 3
    },
-   "last_change_at": "2026-12-14T15:30:40.000181+00:00",
-   "stance_desc": "TRENDING UP"
+   "last_change_at": "2026-12-14T20:45:40.000339+00:00",
+   "stance_desc": "TRENDING DOWN"
   },
   "IWM": {
    "record": {
@@ -310,7 +310,7 @@
  "trades": [],
  "closed": [],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-11",
+ "summary_day": "2026-12-14",
  "scalper_day": "2026-11-05",
  "trump_seen": [
   "https://www.trumpstruth.org/statuses/43536",
