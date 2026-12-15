@@ -105,10 +105,10 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 47,
-     "win_rate": 0.3617021276595745,
-     "avg_r": 0.11196608652837234,
-     "total_r": 5.2624060668335,
+     "trades": 45,
+     "win_rate": 0.37777777777777777,
+     "avg_r": 0.1480283130209529,
+     "total_r": 6.661274085942881,
      "sessions": 60
     },
     "orb": {
@@ -126,32 +126,34 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 186,
-     "win_rate": 0.20967741935483872,
-     "avg_r": -0.07930839541944362,
-     "total_r": -14.751361548016515,
+     "trades": 191,
+     "win_rate": 0.2094240837696335,
+     "avg_r": -0.07410090458441249,
+     "total_r": -14.153272775622785,
      "sessions": 60
     },
     "late": {
-     "trades": 47,
-     "win_rate": 0.2127659574468085,
-     "avg_r": -0.44861634443926884,
-     "total_r": -21.084968188645636,
+     "trades": 46,
+     "win_rate": 0.1956521739130435,
+     "avg_r": -0.4633353472155578,
+     "total_r": -21.31342597191566,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-15T12:20:40.000181+00:00",
-   "last_bar": "2026-12-14 15:55:00-05:00",
-   "brief_day": "2026-12-14",
-   "stance": "down|trend",
+   "record_at": "2026-12-15T18:35:40.000179+00:00",
+   "last_bar": "2026-12-15 13:35:00-05:00",
+   "brief_day": "2026-12-15",
+   "stance": "down|None",
    "pending": null,
    "pending_n": 0,
-   "alerts": {},
-   "changes": {
-    "2026-12-14": 3
+   "alerts": {
+    "2026-12-15": 1
    },
-   "last_change_at": "2026-12-14T20:45:40.000339+00:00",
-   "stance_desc": "TRENDING DOWN"
+   "changes": {
+    "2026-12-15": 2
+   },
+   "last_change_at": "2026-12-15T16:20:40.000250+00:00",
+   "stance_desc": "LEANING DOWN, not trending cleanly"
   },
   "IWM": {
    "record": {
@@ -308,7 +310,28 @@
   }
  },
  "trades": [],
- "closed": [],
+ "closed": [
+  {
+   "symbol": "QQQ",
+   "approach": "trend",
+   "side": "short",
+   "signal_time": "2026-12-15 10:25:00-05:00",
+   "signal_price": 632.9949951171875,
+   "entry": 632.885009765625,
+   "stop": 635.5400662143524,
+   "target": 627.5748968681703,
+   "opened_said": true,
+   "entry_time": "2026-12-15 10:30:00-05:00",
+   "risk": 2.6550564487273505,
+   "session": "2026-12-15",
+   "status": "closed",
+   "exit": 634.760009765625,
+   "exit_time": "2026-12-15 11:05:00-05:00",
+   "reason": "closed back above VWAP",
+   "r": -0.7300366445713963,
+   "money": -1.0719182234905953
+  }
+ ],
  "insiders_day": "2026-11-05",
  "summary_day": "2026-12-14",
  "scalper_day": "2026-11-05",
