@@ -1,0 +1,39 @@
+{
+ "trade": {
+  "side": -1,
+  "t": "2026-12-15 10:00:04",
+  "entry": 697.6800000000001,
+  "qty": 1.8859,
+  "atr": 1.3543357142857124,
+  "best": 5.3900000000001
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-15 10:00:04",
+   "out": "entered",
+   "why": "breakout down: shorted SPY at 697.69",
+   "ind": {
+    "price": 697.69,
+    "vwap": 699.73,
+    "range_high": 701.77,
+    "range_low": 699.68,
+    "atr5m": 1.354,
+    "noise_band_pct": 0.326,
+    "trend": "Bearish",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 37.1
+   },
+   "sig": {
+    "side": "S",
+    "trigger": "one-a-day breakout",
+    "qqq": 697.69
+   }
+  }
+ ]
+}

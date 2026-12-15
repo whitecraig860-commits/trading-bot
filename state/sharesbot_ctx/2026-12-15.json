@@ -1,0 +1,39 @@
+{
+ "trade": {
+  "side": -1,
+  "t": "2026-12-15 10:00:04",
+  "entry": 633.695,
+  "qty": 2.0764,
+  "atr": 1.8423714285714172,
+  "best": 2.525000000000091
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-15 10:00:04",
+   "out": "entered",
+   "why": "breakout down: shorted QQQ at 633.71",
+   "ind": {
+    "price": 633.71,
+    "vwap": 636.16,
+    "range_high": 639.05,
+    "range_low": 635.81,
+    "atr5m": 1.842,
+    "noise_band_pct": 0.545,
+    "trend": "Bearish",
+    "choppy": false,
+    "volatility": "Normal",
+    "rsi": 36.9
+   },
+   "sig": {
+    "side": "S",
+    "trigger": "one-a-day breakout",
+    "qqq": 633.71
+   }
+  }
+ ]
+}
