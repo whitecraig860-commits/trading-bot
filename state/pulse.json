@@ -112,10 +112,10 @@
      "sessions": 60
     },
     "orb": {
-     "trades": 54,
-     "win_rate": 0.4074074074074074,
-     "avg_r": 0.08219989097224295,
-     "total_r": 4.438794112501119,
+     "trades": 55,
+     "win_rate": 0.41818181818181815,
+     "avg_r": 0.09967020905122413,
+     "total_r": 5.481861497817327,
      "sessions": 60
     },
     "fade": {
@@ -140,12 +140,12 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-15T18:35:40.000179+00:00",
-   "last_bar": "2026-12-15 13:35:00-05:00",
+   "record_at": "2026-12-15T23:45:40.000368+00:00",
+   "last_bar": "2026-12-15 15:55:00-05:00",
    "brief_day": "2026-12-15",
    "stance": "down|None",
-   "pending": null,
-   "pending_n": 0,
+   "pending": "down|trend",
+   "pending_n": 1,
    "alerts": {
     "2026-12-15": 1
    },
@@ -333,7 +333,7 @@
   }
  ],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-14",
+ "summary_day": "2026-12-15",
  "scalper_day": "2026-11-05",
  "trump_seen": [
   "https://www.trumpstruth.org/statuses/43536",
