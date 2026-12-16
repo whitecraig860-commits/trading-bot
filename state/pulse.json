@@ -105,55 +105,53 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 51,
-     "win_rate": 0.39215686274509803,
-     "avg_r": 0.10693264768066184,
-     "total_r": 5.453565031713754,
+     "trades": 45,
+     "win_rate": 0.37777777777777777,
+     "avg_r": 0.14803443830055113,
+     "total_r": 6.661549723524801,
      "sessions": 60
     },
     "orb": {
-     "trades": 55,
-     "win_rate": 0.41818181818181815,
-     "avg_r": 0.10116476671211348,
-     "total_r": 5.564062169166242,
+     "trades": 54,
+     "win_rate": 0.4074074074074074,
+     "avg_r": 0.06511128871240623,
+     "total_r": 3.5160095904699364,
      "sessions": 60
     },
     "fade": {
-     "trades": 3,
-     "win_rate": 0.6666666666666666,
-     "avg_r": 0.20135717889284946,
-     "total_r": 0.6040715366785484,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_r": 0.27819012704108237,
+     "total_r": 0.5563802540821647,
      "sessions": 60
     },
     "vwap": {
-     "trades": 167,
-     "win_rate": 0.24550898203592814,
-     "avg_r": -0.02108145561907566,
-     "total_r": -3.520603088385635,
+     "trades": 188,
+     "win_rate": 0.2127659574468085,
+     "avg_r": -0.0692635028734911,
+     "total_r": -13.021538540216328,
      "sessions": 60
     },
     "late": {
-     "trades": 46,
-     "win_rate": 0.1956521739130435,
-     "avg_r": -0.4557370174376935,
-     "total_r": -20.9639028021339,
+     "trades": 45,
+     "win_rate": 0.2,
+     "avg_r": -0.46494268312604997,
+     "total_r": -20.922420740672248,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-16T10:10:40.000450+00:00",
-   "last_bar": "2026-12-15 15:55:00-05:00",
-   "brief_day": "2026-12-15",
-   "stance": "down|None",
-   "pending": "down|trend",
-   "pending_n": 1,
-   "alerts": {
-    "2026-12-15": 1
-   },
+   "record_at": "2026-12-16T15:25:40.000152+00:00",
+   "last_bar": "2026-12-16 11:15:00-05:00",
+   "brief_day": "2026-12-16",
+   "stance": "down|trend",
+   "pending": null,
+   "pending_n": 0,
+   "alerts": {},
    "changes": {
-    "2026-12-15": 2
+    "2026-12-16": 1
    },
-   "last_change_at": "2026-12-15T16:20:40.000250+00:00",
-   "stance_desc": "LEANING DOWN, not trending cleanly"
+   "last_change_at": "2026-12-16T15:50:40.000170+00:00",
+   "stance_desc": "TRENDING DOWN"
   },
   "IWM": {
    "record": {
@@ -336,7 +334,6 @@
  "summary_day": "2026-12-15",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43536",
   "https://www.trumpstruth.org/statuses/43537",
   "https://www.trumpstruth.org/statuses/43538",
   "https://www.trumpstruth.org/statuses/43539",
@@ -735,7 +732,8 @@
   "https://www.trumpstruth.org/statuses/43949",
   "https://www.trumpstruth.org/statuses/43950",
   "https://www.trumpstruth.org/statuses/43951",
-  "https://www.trumpstruth.org/statuses/43952"
+  "https://www.trumpstruth.org/statuses/43952",
+  "https://www.trumpstruth.org/statuses/43953"
  ],
  "trump_checks": [],
  "trump_seeded": true,
