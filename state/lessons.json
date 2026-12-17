@@ -326,7 +326,8 @@
 "conditions": [],
 "date": "2026-12-01",
 "findings": [
-"gave some back"
+"gave some back",
+"sold too early"
 ]
 },
 {
@@ -353,18 +354,6 @@
 }
 ],
 "pending": [
-{
-"id": "IXI.L|breakout|2026-10-28",
-"symbol": "IXI.L",
-"exit_date": "2026-12-01",
-"entry": 11.75,
-"stop": 9.218355901123676,
-"exit": 12.0,
-"long": true,
-"reason": "trailing stop",
-"r": 0.08936880191825612,
-"setup": "breakout"
-},
 {
 "id": "AAPL|breakout|2026-11-12",
 "symbol": "AAPL",
@@ -532,6 +521,7 @@
 "gapped through the stop": 1,
 "gave it back": 1,
 "gave some back": 1,
+"sold too early": 1,
 "wrong from the start": 1
 }
 },
