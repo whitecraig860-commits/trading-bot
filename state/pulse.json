@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-17T08:05:40.000224+00:00",
+   "record_at": "2026-12-17T13:25:40.000167+00:00",
    "last_bar": "2026-12-16 15:55:00-05:00",
    "brief_day": "2026-12-16",
    "stance": "up|trend",
@@ -334,15 +334,6 @@
  "summary_day": "2026-12-16",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43549",
-  "https://www.trumpstruth.org/statuses/43550",
-  "https://www.trumpstruth.org/statuses/43552",
-  "https://www.trumpstruth.org/statuses/43551",
-  "https://www.trumpstruth.org/statuses/43553",
-  "https://www.trumpstruth.org/statuses/43554",
-  "https://www.trumpstruth.org/statuses/43555",
-  "https://www.trumpstruth.org/statuses/43556",
-  "https://www.trumpstruth.org/statuses/43557",
   "https://www.trumpstruth.org/statuses/43558",
   "https://www.trumpstruth.org/statuses/43559",
   "https://www.trumpstruth.org/statuses/43560",
@@ -733,7 +724,16 @@
   "https://www.trumpstruth.org/statuses/43961",
   "https://www.trumpstruth.org/statuses/43963",
   "https://www.trumpstruth.org/statuses/43964",
-  "https://www.trumpstruth.org/statuses/43965"
+  "https://www.trumpstruth.org/statuses/43965",
+  "https://www.trumpstruth.org/statuses/43967",
+  "https://www.trumpstruth.org/statuses/43966",
+  "https://www.trumpstruth.org/statuses/43969",
+  "https://www.trumpstruth.org/statuses/43968",
+  "https://www.trumpstruth.org/statuses/43971",
+  "https://www.trumpstruth.org/statuses/43970",
+  "https://www.trumpstruth.org/statuses/43974",
+  "https://www.trumpstruth.org/statuses/43972",
+  "https://www.trumpstruth.org/statuses/43976"
  ],
  "trump_checks": [],
  "trump_seeded": true,
