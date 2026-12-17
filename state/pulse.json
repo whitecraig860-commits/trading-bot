@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-16T21:40:40.000189+00:00",
+   "record_at": "2026-12-16T23:50:40.000156+00:00",
    "last_bar": "2026-12-16 15:55:00-05:00",
    "brief_day": "2026-12-16",
    "stance": "up|trend",
@@ -334,12 +334,6 @@
  "summary_day": "2026-12-16",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43543",
-  "https://www.trumpstruth.org/statuses/43545",
-  "https://www.trumpstruth.org/statuses/43544",
-  "https://www.trumpstruth.org/statuses/43546",
-  "https://www.trumpstruth.org/statuses/43547",
-  "https://www.trumpstruth.org/statuses/43548",
   "https://www.trumpstruth.org/statuses/43549",
   "https://www.trumpstruth.org/statuses/43550",
   "https://www.trumpstruth.org/statuses/43552",
@@ -733,9 +727,31 @@
   "https://www.trumpstruth.org/statuses/43956",
   "https://www.trumpstruth.org/statuses/43955",
   "https://www.trumpstruth.org/statuses/43959",
-  "https://www.trumpstruth.org/statuses/43958"
+  "https://www.trumpstruth.org/statuses/43958",
+  "https://www.trumpstruth.org/statuses/43960",
+  "https://www.trumpstruth.org/statuses/43962",
+  "https://www.trumpstruth.org/statuses/43961",
+  "https://www.trumpstruth.org/statuses/43963",
+  "https://www.trumpstruth.org/statuses/43964",
+  "https://www.trumpstruth.org/statuses/43965"
  ],
- "trump_checks": [],
+ "trump_checks": [
+  {
+   "id": "https://www.trumpstruth.org/statuses/43965",
+   "text": "The Historic White House Accord on Super Intelligence, which was signed by me an",
+   "at": "2026-12-17T00:00:40.388727+00:00",
+   "markets": [
+    {
+     "market": "QQQ",
+     "direction": 1,
+     "p0": 638.8499755859375,
+     "open": false,
+     "topic": "Nvidia"
+    }
+   ],
+   "done": []
+  }
+ ],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
