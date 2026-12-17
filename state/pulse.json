@@ -119,17 +119,17 @@
      "sessions": 60
     },
     "fade": {
-     "trades": 2,
-     "win_rate": 0.5,
-     "avg_r": 0.27819012704108237,
-     "total_r": 0.5563802540821647,
+     "trades": 3,
+     "win_rate": 0.6666666666666666,
+     "avg_r": 0.6656249204480236,
+     "total_r": 1.9968747613440707,
      "sessions": 60
     },
     "vwap": {
-     "trades": 191,
-     "win_rate": 0.21465968586387435,
-     "avg_r": -0.06178210111045697,
-     "total_r": -11.800381312097281,
+     "trades": 193,
+     "win_rate": 0.21243523316062177,
+     "avg_r": -0.06441618502984311,
+     "total_r": -12.432323710759722,
      "sessions": 60
     },
     "late": {
@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-16T23:50:40.000156+00:00",
+   "record_at": "2026-12-17T02:55:40.000334+00:00",
    "last_bar": "2026-12-16 15:55:00-05:00",
    "brief_day": "2026-12-16",
    "stance": "up|trend",
@@ -735,23 +735,7 @@
   "https://www.trumpstruth.org/statuses/43964",
   "https://www.trumpstruth.org/statuses/43965"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/43965",
-   "text": "The Historic White House Accord on Super Intelligence, which was signed by me an",
-   "at": "2026-12-17T00:00:40.388727+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": 1,
-     "p0": 638.8499755859375,
-     "open": false,
-     "topic": "Nvidia"
-    }
-   ],
-   "done": []
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -769,10 +753,10 @@
    "last": 1794459641.3043454
   },
   "nightly scan": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "tries": 1,
    "done": true,
-   "last": 1797380740.2198036
+   "last": 1797467140.3848696
   },
   "weekly learning": {
    "day": "2026-12-11",
@@ -787,7 +771,7 @@
    "last": 1794465041.5383055
   }
  },
- "scan_day": "2026-12-16",
+ "scan_day": "2026-12-17",
  "trump_record": {
   "Iran / war / strikes": [
    3,
