@@ -107,15 +107,15 @@
     "trend": {
      "trades": 45,
      "win_rate": 0.4,
-     "avg_r": 0.21510876672558218,
-     "total_r": 9.679894502651198,
+     "avg_r": 0.21510941381480575,
+     "total_r": 9.679923621666259,
      "sessions": 60
     },
     "orb": {
-     "trades": 55,
-     "win_rate": 0.41818181818181815,
-     "avg_r": 0.10050593716140442,
-     "total_r": 5.527826543877243,
+     "trades": 54,
+     "win_rate": 0.42592592592592593,
+     "avg_r": 0.12142592638135799,
+     "total_r": 6.557000024593331,
      "sessions": 60
     },
     "fade": {
@@ -126,31 +126,31 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 190,
-     "win_rate": 0.21578947368421053,
-     "avg_r": -0.05513706106671981,
-     "total_r": -10.476041602676764,
+     "trades": 189,
+     "win_rate": 0.2222222222222222,
+     "avg_r": -0.04667734909314013,
+     "total_r": -8.822018978603484,
      "sessions": 60
     },
     "late": {
-     "trades": 46,
-     "win_rate": 0.1956521739130435,
-     "avg_r": -0.49652424333171064,
-     "total_r": -22.84011519325869,
+     "trades": 45,
+     "win_rate": 0.17777777777777778,
+     "avg_r": -0.5172857117221865,
+     "total_r": -23.277857027498392,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-18T11:25:40.000166+00:00",
-   "last_bar": "2026-12-17 15:55:00-05:00",
-   "brief_day": "2026-12-17",
-   "stance": "up|None",
+   "record_at": "2026-12-18T16:45:40.000202+00:00",
+   "last_bar": "2026-12-18 12:00:00-05:00",
+   "brief_day": "2026-12-18",
+   "stance": "up|trend",
    "pending": null,
    "pending_n": 0,
    "alerts": {},
    "changes": {
-    "2026-12-16": 3
+    "2026-12-18": 2
    },
-   "last_change_at": "2026-12-16T19:00:40.000187+00:00",
+   "last_change_at": "2026-12-18T16:05:40.000193+00:00",
    "stance_desc": "TRENDING UP"
   },
   "IWM": {
@@ -334,13 +334,6 @@
  "summary_day": "2026-12-17",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43560",
-  "https://www.trumpstruth.org/statuses/43561",
-  "https://www.trumpstruth.org/statuses/43562",
-  "https://www.trumpstruth.org/statuses/43563",
-  "https://www.trumpstruth.org/statuses/43564",
-  "https://www.trumpstruth.org/statuses/43565",
-  "https://www.trumpstruth.org/statuses/43566",
   "https://www.trumpstruth.org/statuses/43567",
   "https://www.trumpstruth.org/statuses/43568",
   "https://www.trumpstruth.org/statuses/43569",
@@ -733,7 +726,14 @@
   "https://www.trumpstruth.org/statuses/43972",
   "https://www.trumpstruth.org/statuses/43976",
   "https://www.trumpstruth.org/statuses/43977",
-  "https://www.trumpstruth.org/statuses/43978"
+  "https://www.trumpstruth.org/statuses/43978",
+  "https://www.trumpstruth.org/statuses/43983",
+  "https://www.trumpstruth.org/statuses/43982",
+  "https://www.trumpstruth.org/statuses/43981",
+  "https://www.trumpstruth.org/statuses/43980",
+  "https://www.trumpstruth.org/statuses/43979",
+  "https://www.trumpstruth.org/statuses/43984",
+  "https://www.trumpstruth.org/statuses/43985"
  ],
  "trump_checks": [],
  "trump_seeded": true,
