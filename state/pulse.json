@@ -105,17 +105,17 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 49,
-     "win_rate": 0.3877551020408163,
-     "avg_r": 0.09352619928568372,
-     "total_r": 4.582783764998502,
+     "trades": 50,
+     "win_rate": 0.4,
+     "avg_r": 0.13070151863247192,
+     "total_r": 6.535075931623596,
      "sessions": 60
     },
     "orb": {
-     "trades": 54,
-     "win_rate": 0.4074074074074074,
-     "avg_r": 0.06715888654051407,
-     "total_r": 3.62657987318776,
+     "trades": 55,
+     "win_rate": 0.41818181818181815,
+     "avg_r": 0.10200567142064033,
+     "total_r": 5.610311928135219,
      "sessions": 60
     },
     "fade": {
@@ -133,15 +133,15 @@
      "sessions": 60
     },
     "late": {
-     "trades": 45,
-     "win_rate": 0.2,
-     "avg_r": -0.4764786388237068,
-     "total_r": -21.441538747066804,
+     "trades": 46,
+     "win_rate": 0.1956521739130435,
+     "avg_r": -0.48891818353028765,
+     "total_r": -22.490236442393233,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-17T18:40:40.000156+00:00",
-   "last_bar": "2026-12-17 14:20:00-05:00",
+   "record_at": "2026-12-17T23:55:40.000285+00:00",
+   "last_bar": "2026-12-17 15:55:00-05:00",
    "brief_day": "2026-12-17",
    "stance": "up|None",
    "pending": null,
@@ -331,10 +331,9 @@
   }
  ],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-16",
+ "summary_day": "2026-12-17",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43559",
   "https://www.trumpstruth.org/statuses/43560",
   "https://www.trumpstruth.org/statuses/43561",
   "https://www.trumpstruth.org/statuses/43562",
@@ -733,7 +732,8 @@
   "https://www.trumpstruth.org/statuses/43974",
   "https://www.trumpstruth.org/statuses/43972",
   "https://www.trumpstruth.org/statuses/43976",
-  "https://www.trumpstruth.org/statuses/43977"
+  "https://www.trumpstruth.org/statuses/43977",
+  "https://www.trumpstruth.org/statuses/43978"
  ],
  "trump_checks": [],
  "trump_seeded": true,
