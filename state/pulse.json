@@ -105,42 +105,42 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 50,
+     "trades": 45,
      "win_rate": 0.4,
-     "avg_r": 0.13070210101883567,
-     "total_r": 6.535105050941784,
+     "avg_r": 0.21510941381480575,
+     "total_r": 9.679923621666259,
      "sessions": 60
     },
     "orb": {
      "trades": 55,
      "win_rate": 0.43636363636363634,
-     "avg_r": 0.15670207166934927,
-     "total_r": 8.61861394181421,
+     "avg_r": 0.15520233741011333,
+     "total_r": 8.536128557556234,
      "sessions": 60
     },
     "fade": {
-     "trades": 4,
-     "win_rate": 0.75,
-     "avg_r": 0.5111250444121828,
-     "total_r": 2.044500177648731,
+     "trades": 3,
+     "win_rate": 0.6666666666666666,
+     "avg_r": 0.6656249204480236,
+     "total_r": 1.9968747613440707,
      "sessions": 60
     },
     "vwap": {
-     "trades": 158,
-     "win_rate": 0.2721518987341772,
-     "avg_r": 0.028864371172068665,
-     "total_r": 4.560570645186849,
+     "trades": 189,
+     "win_rate": 0.2222222222222222,
+     "avg_r": -0.047876492743160914,
+     "total_r": -9.048657128457412,
      "sessions": 60
     },
     "late": {
      "trades": 46,
      "win_rate": 0.17391304347826086,
-     "avg_r": -0.5250402917645193,
-     "total_r": -24.151853421167885,
+     "avg_r": -0.5289410607009856,
+     "total_r": -24.33128879224534,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-19T08:30:40.000259+00:00",
+   "record_at": "2026-12-21T06:05:40.000264+00:00",
    "last_bar": "2026-12-18 15:55:00-05:00",
    "brief_day": "2026-12-18",
    "stance": "up|None",
@@ -334,46 +334,6 @@
  "summary_day": "2026-12-18",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43570",
-  "https://www.trumpstruth.org/statuses/43572",
-  "https://www.trumpstruth.org/statuses/43571",
-  "https://www.trumpstruth.org/statuses/43573",
-  "https://www.trumpstruth.org/statuses/43574",
-  "https://www.trumpstruth.org/statuses/43575",
-  "https://www.trumpstruth.org/statuses/43576",
-  "https://www.trumpstruth.org/statuses/43577",
-  "https://www.trumpstruth.org/statuses/43579",
-  "https://www.trumpstruth.org/statuses/43578",
-  "https://www.trumpstruth.org/statuses/43580",
-  "https://www.trumpstruth.org/statuses/43581",
-  "https://www.trumpstruth.org/statuses/43582",
-  "https://www.trumpstruth.org/statuses/43583",
-  "https://www.trumpstruth.org/statuses/43585",
-  "https://www.trumpstruth.org/statuses/43584",
-  "https://www.trumpstruth.org/statuses/43586",
-  "https://www.trumpstruth.org/statuses/43587",
-  "https://www.trumpstruth.org/statuses/43588",
-  "https://www.trumpstruth.org/statuses/43589",
-  "https://www.trumpstruth.org/statuses/43590",
-  "https://www.trumpstruth.org/statuses/43592",
-  "https://www.trumpstruth.org/statuses/43591",
-  "https://www.trumpstruth.org/statuses/43593",
-  "https://www.trumpstruth.org/statuses/43594",
-  "https://www.trumpstruth.org/statuses/43597",
-  "https://www.trumpstruth.org/statuses/43596",
-  "https://www.trumpstruth.org/statuses/43595",
-  "https://www.trumpstruth.org/statuses/43598",
-  "https://www.trumpstruth.org/statuses/43600",
-  "https://www.trumpstruth.org/statuses/43599",
-  "https://www.trumpstruth.org/statuses/43601",
-  "https://www.trumpstruth.org/statuses/43602",
-  "https://www.trumpstruth.org/statuses/43603",
-  "https://www.trumpstruth.org/statuses/43604",
-  "https://www.trumpstruth.org/statuses/43605",
-  "https://www.trumpstruth.org/statuses/43606",
-  "https://www.trumpstruth.org/statuses/43608",
-  "https://www.trumpstruth.org/statuses/43607",
-  "https://www.trumpstruth.org/statuses/43611",
   "https://www.trumpstruth.org/statuses/43610",
   "https://www.trumpstruth.org/statuses/43609",
   "https://www.trumpstruth.org/statuses/43612",
@@ -733,9 +693,67 @@
   "https://www.trumpstruth.org/statuses/43985",
   "https://www.trumpstruth.org/statuses/43986",
   "https://www.trumpstruth.org/statuses/43988",
-  "https://www.trumpstruth.org/statuses/43987"
+  "https://www.trumpstruth.org/statuses/43987",
+  "https://www.trumpstruth.org/statuses/43989",
+  "https://www.trumpstruth.org/statuses/43991",
+  "https://www.trumpstruth.org/statuses/43990",
+  "https://www.trumpstruth.org/statuses/43992",
+  "https://www.trumpstruth.org/statuses/43995",
+  "https://www.trumpstruth.org/statuses/43994",
+  "https://www.trumpstruth.org/statuses/43993",
+  "https://www.trumpstruth.org/statuses/43998",
+  "https://www.trumpstruth.org/statuses/43997",
+  "https://www.trumpstruth.org/statuses/43996",
+  "https://www.trumpstruth.org/statuses/44000",
+  "https://www.trumpstruth.org/statuses/43999",
+  "https://www.trumpstruth.org/statuses/44001",
+  "https://www.trumpstruth.org/statuses/44002",
+  "https://www.trumpstruth.org/statuses/44004",
+  "https://www.trumpstruth.org/statuses/44006",
+  "https://www.trumpstruth.org/statuses/44005",
+  "https://www.trumpstruth.org/statuses/44007",
+  "https://www.trumpstruth.org/statuses/44008",
+  "https://www.trumpstruth.org/statuses/44009",
+  "https://www.trumpstruth.org/statuses/44010",
+  "https://www.trumpstruth.org/statuses/44012",
+  "https://www.trumpstruth.org/statuses/44011",
+  "https://www.trumpstruth.org/statuses/44013",
+  "https://www.trumpstruth.org/statuses/44014",
+  "https://www.trumpstruth.org/statuses/44016",
+  "https://www.trumpstruth.org/statuses/44015",
+  "https://www.trumpstruth.org/statuses/44017",
+  "https://www.trumpstruth.org/statuses/44018",
+  "https://www.trumpstruth.org/statuses/44019",
+  "https://www.trumpstruth.org/statuses/44020",
+  "https://www.trumpstruth.org/statuses/44022",
+  "https://www.trumpstruth.org/statuses/44021",
+  "https://www.trumpstruth.org/statuses/44024",
+  "https://www.trumpstruth.org/statuses/44023",
+  "https://www.trumpstruth.org/statuses/44025",
+  "https://www.trumpstruth.org/statuses/44028",
+  "https://www.trumpstruth.org/statuses/44027",
+  "https://www.trumpstruth.org/statuses/44026",
+  "https://www.trumpstruth.org/statuses/44029"
  ],
- "trump_checks": [],
+ "trump_checks": [
+  {
+   "id": "https://www.trumpstruth.org/statuses/44028",
+   "text": "Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effect",
+   "at": "2026-12-21T04:50:40.225317+00:00",
+   "markets": [
+    {
+     "market": "QQQ",
+     "direction": -1,
+     "p0": 677.7999877929688,
+     "open": false,
+     "topic": "Iran / war / strikes"
+    }
+   ],
+   "done": [
+    30
+   ]
+  }
+ ],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -753,10 +771,10 @@
    "last": 1794459641.3043454
   },
   "nightly scan": {
-   "day": "2026-12-19",
+   "day": "2026-12-21",
    "tries": 1,
    "done": true,
-   "last": 1797639940.258593
+   "last": 1797814405.9594965
   },
   "weekly learning": {
    "day": "2026-12-18",
@@ -771,7 +789,7 @@
    "last": 1794465041.5383055
   }
  },
- "scan_day": "2026-12-19",
+ "scan_day": "2026-12-21",
  "trump_record": {
   "Iran / war / strikes": [
    3,
