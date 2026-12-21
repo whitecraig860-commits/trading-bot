@@ -107,15 +107,15 @@
     "trend": {
      "trades": 45,
      "win_rate": 0.4,
-     "avg_r": 0.21510941381480575,
-     "total_r": 9.679923621666259,
+     "avg_r": 0.2153079996814517,
+     "total_r": 9.688859985665326,
      "sessions": 60
     },
     "orb": {
-     "trades": 55,
-     "win_rate": 0.43636363636363634,
-     "avg_r": 0.15520233741011333,
-     "total_r": 8.536128557556234,
+     "trades": 53,
+     "win_rate": 0.4528301886792453,
+     "avg_r": 0.20004674104057363,
+     "total_r": 10.602477275150402,
      "sessions": 60
     },
     "fade": {
@@ -126,32 +126,32 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 189,
-     "win_rate": 0.2222222222222222,
-     "avg_r": -0.047876492743160914,
-     "total_r": -9.048657128457412,
+     "trades": 187,
+     "win_rate": 0.2192513368983957,
+     "avg_r": -0.04569189992012171,
+     "total_r": -8.54438528506276,
      "sessions": 60
     },
     "late": {
-     "trades": 46,
-     "win_rate": 0.17391304347826086,
-     "avg_r": -0.5289410607009856,
-     "total_r": -24.33128879224534,
+     "trades": 45,
+     "win_rate": 0.15555555555555556,
+     "avg_r": -0.5519038917602945,
+     "total_r": -24.835675129213254,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-21T11:15:40.000236+00:00",
-   "last_bar": "2026-12-18 15:55:00-05:00",
-   "brief_day": "2026-12-18",
-   "stance": "up|None",
+   "record_at": "2026-12-21T16:35:40.000156+00:00",
+   "last_bar": "2026-12-21 12:00:00-05:00",
+   "brief_day": "2026-12-21",
+   "stance": "down|None",
    "pending": null,
    "pending_n": 0,
    "alerts": {},
    "changes": {
-    "2026-12-18": 3
+    "2026-12-21": 2
    },
-   "last_change_at": "2026-12-18T18:40:40.000199+00:00",
-   "stance_desc": "LEANING UP, not trending cleanly"
+   "last_change_at": "2026-12-21T15:50:40.000160+00:00",
+   "stance_desc": "LEANING DOWN, not trending cleanly"
   },
   "IWM": {
    "record": {
@@ -334,8 +334,6 @@
  "summary_day": "2026-12-18",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43610",
-  "https://www.trumpstruth.org/statuses/43609",
   "https://www.trumpstruth.org/statuses/43612",
   "https://www.trumpstruth.org/statuses/43613",
   "https://www.trumpstruth.org/statuses/43615",
@@ -733,9 +731,27 @@
   "https://www.trumpstruth.org/statuses/44028",
   "https://www.trumpstruth.org/statuses/44027",
   "https://www.trumpstruth.org/statuses/44026",
-  "https://www.trumpstruth.org/statuses/44029"
+  "https://www.trumpstruth.org/statuses/44029",
+  "https://www.trumpstruth.org/statuses/44030",
+  "https://www.trumpstruth.org/statuses/44031"
  ],
- "trump_checks": [],
+ "trump_checks": [
+  {
+   "id": "https://www.trumpstruth.org/statuses/44031",
+   "text": "We\u2019re about to win the war with Iran, and the Democrats want to stop all militar",
+   "at": "2026-12-21T16:35:41.274467+00:00",
+   "markets": [
+    {
+     "market": "QQQ",
+     "direction": -1,
+     "p0": 674.1400146484375,
+     "open": true,
+     "topic": "Iran / war / strikes"
+    }
+   ],
+   "done": []
+  }
+ ],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -774,8 +790,8 @@
  "scan_day": "2026-12-21",
  "trump_record": {
   "Iran / war / strikes": [
-   3,
-   13
+   4,
+   14
   ],
   "tariffs raised": [
    0,
