@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-21T06:05:40.000264+00:00",
+   "record_at": "2026-12-21T11:15:40.000236+00:00",
    "last_bar": "2026-12-18 15:55:00-05:00",
    "brief_day": "2026-12-18",
    "stance": "up|None",
@@ -735,25 +735,7 @@
   "https://www.trumpstruth.org/statuses/44026",
   "https://www.trumpstruth.org/statuses/44029"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/44028",
-   "text": "Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effect",
-   "at": "2026-12-21T04:50:40.225317+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": -1,
-     "p0": 677.7999877929688,
-     "open": false,
-     "topic": "Iran / war / strikes"
-    }
-   ],
-   "done": [
-    30
-   ]
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
