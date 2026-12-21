@@ -112,10 +112,10 @@
      "sessions": 60
     },
     "orb": {
-     "trades": 53,
-     "win_rate": 0.4528301886792453,
-     "avg_r": 0.20004674104057363,
-     "total_r": 10.602477275150402,
+     "trades": 54,
+     "win_rate": 0.4444444444444444,
+     "avg_r": 0.17749454088945124,
+     "total_r": 9.584705208030368,
      "sessions": 60
     },
     "fade": {
@@ -126,32 +126,32 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 187,
-     "win_rate": 0.2192513368983957,
-     "avg_r": -0.04569189992012171,
-     "total_r": -8.54438528506276,
+     "trades": 192,
+     "win_rate": 0.21354166666666666,
+     "avg_r": -0.05729545225043353,
+     "total_r": -11.000726832083238,
      "sessions": 60
     },
     "late": {
-     "trades": 45,
-     "win_rate": 0.15555555555555556,
-     "avg_r": -0.5519038917602945,
-     "total_r": -24.835675129213254,
+     "trades": 46,
+     "win_rate": 0.15217391304347827,
+     "avg_r": -0.5630042293090168,
+     "total_r": -25.898194548214775,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-21T16:35:40.000156+00:00",
-   "last_bar": "2026-12-21 12:00:00-05:00",
+   "record_at": "2026-12-21T21:50:40.000177+00:00",
+   "last_bar": "2026-12-21 15:55:00-05:00",
    "brief_day": "2026-12-21",
-   "stance": "down|None",
-   "pending": null,
-   "pending_n": 0,
+   "stance": "up|None",
+   "pending": "up|trend",
+   "pending_n": 1,
    "alerts": {},
    "changes": {
-    "2026-12-21": 2
+    "2026-12-21": 3
    },
-   "last_change_at": "2026-12-21T15:50:40.000160+00:00",
-   "stance_desc": "LEANING DOWN, not trending cleanly"
+   "last_change_at": "2026-12-21T17:55:40.000203+00:00",
+   "stance_desc": "LEANING UP, not trending cleanly"
   },
   "IWM": {
    "record": {
@@ -331,7 +331,7 @@
   }
  ],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-18",
+ "summary_day": "2026-12-21",
  "scalper_day": "2026-11-05",
  "trump_seen": [
   "https://www.trumpstruth.org/statuses/43612",
@@ -735,23 +735,7 @@
   "https://www.trumpstruth.org/statuses/44030",
   "https://www.trumpstruth.org/statuses/44031"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/44031",
-   "text": "We\u2019re about to win the war with Iran, and the Democrats want to stop all militar",
-   "at": "2026-12-21T16:35:41.274467+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": -1,
-     "p0": 674.1400146484375,
-     "open": true,
-     "topic": "Iran / war / strikes"
-    }
-   ],
-   "done": []
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -791,7 +775,7 @@
  "trump_record": {
   "Iran / war / strikes": [
    4,
-   14
+   15
   ],
   "tariffs raised": [
    0,
