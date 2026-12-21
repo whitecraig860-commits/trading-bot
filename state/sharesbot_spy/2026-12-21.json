@@ -1,0 +1,57 @@
+{
+ "trade": {
+  "side": -1,
+  "t": "2026-12-21 10:10:03",
+  "entry": 728.74,
+  "qty": 1.8056,
+  "atr": 1.3517857142856948,
+  "best": 0.2949999999999591
+ },
+ "done": true,
+ "sent": [],
+ "checked": [
+  "10:00",
+  "10:10"
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-21 10:00:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 729.67,
+    "vwap": 731.19,
+    "range_high": 733.41,
+    "range_low": 729.88,
+    "atr5m": 1.269,
+    "noise_band_pct": 0.344,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 46.3
+   }
+  },
+  {
+   "t": "2026-12-21 10:10:03",
+   "out": "entered",
+   "why": "breakout down: shorted SPY at 728.75",
+   "ind": {
+    "price": 728.75,
+    "vwap": 730.87,
+    "range_high": 733.41,
+    "range_low": 729.88,
+    "atr5m": 1.352,
+    "noise_band_pct": 0.337,
+    "trend": "Sideways",
+    "choppy": true,
+    "volatility": "Normal",
+    "rsi": 38.1
+   },
+   "sig": {
+    "side": "S",
+    "trigger": "one-a-day breakout",
+    "qqq": 728.75
+   }
+  }
+ ]
+}
