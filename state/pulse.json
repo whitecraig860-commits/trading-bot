@@ -105,52 +105,54 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 44,
-     "win_rate": 0.4090909090909091,
-     "avg_r": 0.23939655251926145,
-     "total_r": 10.533448310847504,
-     "sessions": 59
+     "trades": 45,
+     "win_rate": 0.4222222222222222,
+     "avg_r": 0.27726673831660376,
+     "total_r": 12.47700322424717,
+     "sessions": 60
     },
     "orb": {
-     "trades": 55,
-     "win_rate": 0.43636363636363634,
-     "avg_r": 0.15560700473528538,
-     "total_r": 8.558385260440696,
-     "sessions": 59
+     "trades": 56,
+     "win_rate": 0.42857142857142855,
+     "avg_r": 0.13434335427987237,
+     "total_r": 7.5232278396728525,
+     "sessions": 60
     },
     "fade": {
      "trades": 3,
      "win_rate": 0.6666666666666666,
      "avg_r": 0.6656249204480236,
      "total_r": 1.9968747613440707,
-     "sessions": 59
+     "sessions": 60
     },
     "vwap": {
-     "trades": 184,
-     "win_rate": 0.21739130434782608,
-     "avg_r": -0.0358804110519507,
-     "total_r": -6.601995633558929,
-     "sessions": 59
+     "trades": 187,
+     "win_rate": 0.21390374331550802,
+     "avg_r": -0.0429288544107368,
+     "total_r": -8.027695774807782,
+     "sessions": 60
     },
     "late": {
      "trades": 46,
      "win_rate": 0.15217391304347827,
      "avg_r": -0.5630041465546484,
      "total_r": -25.898190741513822,
-     "sessions": 59
+     "sessions": 60
     }
    },
-   "record_at": "2026-12-22T14:30:40.000201+00:00",
-   "last_bar": "2026-12-22 09:40:00-05:00",
+   "record_at": "2026-12-22T19:50:40.000310+00:00",
+   "last_bar": "2026-12-22 15:05:00-05:00",
    "brief_day": "2026-12-22",
    "stance": "none|None",
    "pending": null,
    "pending_n": 0,
-   "alerts": {},
-   "changes": {
-    "2026-12-21": 3
+   "alerts": {
+    "2026-12-22": 1
    },
-   "last_change_at": "2026-12-21T17:55:40.000203+00:00",
+   "changes": {
+    "2026-12-22": 2
+   },
+   "last_change_at": "2026-12-22T18:20:40.000177+00:00",
    "stance_desc": "MIXED: no clear direction"
   },
   "IWM": {
@@ -328,14 +330,32 @@
    "reason": "closed back above VWAP",
    "r": -0.7300366445713963,
    "money": -1.0719182234905953
+  },
+  {
+   "symbol": "QQQ",
+   "approach": "trend",
+   "side": "short",
+   "signal_time": "2026-12-22 11:55:00-05:00",
+   "signal_price": 665.969970703125,
+   "entry": 665.969970703125,
+   "stop": 667.1498253385136,
+   "target": 663.6102614323479,
+   "opened_said": true,
+   "entry_time": "2026-12-22 12:00:00-05:00",
+   "risk": 1.1798546353885513,
+   "session": "2026-12-22",
+   "status": "closed",
+   "exit": 663.6102614323479,
+   "exit_time": "2026-12-22 12:25:00-05:00",
+   "reason": "target",
+   "r": 1.943554913399666,
+   "money": 1.205143371479663
   }
  ],
  "insiders_day": "2026-11-05",
  "summary_day": "2026-12-21",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43620",
-  "https://www.trumpstruth.org/statuses/43619",
   "https://www.trumpstruth.org/statuses/43621",
   "https://www.trumpstruth.org/statuses/43623",
   "https://www.trumpstruth.org/statuses/43624",
@@ -733,27 +753,11 @@
   "https://www.trumpstruth.org/statuses/44033",
   "https://www.trumpstruth.org/statuses/44032",
   "https://www.trumpstruth.org/statuses/44036",
-  "https://www.trumpstruth.org/statuses/44037"
+  "https://www.trumpstruth.org/statuses/44037",
+  "https://www.trumpstruth.org/statuses/44038",
+  "https://www.trumpstruth.org/statuses/44039"
  ],
- "trump_checks": [
-  {
-   "id": "https://www.trumpstruth.org/statuses/44037",
-   "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China m",
-   "at": "2026-12-22T13:25:40.676724+00:00",
-   "markets": [
-    {
-     "market": "QQQ",
-     "direction": -1,
-     "p0": 678.0,
-     "open": false,
-     "topic": "China"
-    }
-   ],
-   "done": [
-    30
-   ]
-  }
- ],
+ "trump_checks": [],
  "trump_seeded": true,
  "briefing_day": "2026-11-05",
  "scalper": {
@@ -793,7 +797,7 @@
  "trump_record": {
   "Iran / war / strikes": [
    4,
-   15
+   16
   ],
   "tariffs raised": [
    0,
