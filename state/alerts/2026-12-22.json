@@ -1,1 +1,1 @@
-["target:combo:30", "target:combo:40"]
+["loss:oneaday", "loss:oneaday_ctx", "target:combo:30", "target:combo:40"]
