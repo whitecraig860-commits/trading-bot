@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-23T00:05:40.000295+00:00",
+   "record_at": "2026-12-23T01:10:40.000185+00:00",
    "last_bar": "2026-12-22 15:55:00-05:00",
    "brief_day": "2026-12-22",
    "stance": "range|None",
@@ -356,7 +356,6 @@
  "summary_day": "2026-12-22",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43621",
   "https://www.trumpstruth.org/statuses/43623",
   "https://www.trumpstruth.org/statuses/43624",
   "https://www.trumpstruth.org/statuses/43625",
@@ -755,7 +754,8 @@
   "https://www.trumpstruth.org/statuses/44036",
   "https://www.trumpstruth.org/statuses/44037",
   "https://www.trumpstruth.org/statuses/44038",
-  "https://www.trumpstruth.org/statuses/44039"
+  "https://www.trumpstruth.org/statuses/44039",
+  "https://www.trumpstruth.org/statuses/44040"
  ],
  "trump_checks": [],
  "trump_seeded": true,
@@ -775,10 +775,10 @@
    "last": 1794459641.3043454
   },
   "nightly scan": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "tries": 1,
    "done": true,
-   "last": 1797899140.2648835
+   "last": 1797985540.3994389
   },
   "weekly learning": {
    "day": "2026-12-18",
@@ -793,7 +793,7 @@
    "last": 1794465041.5383055
   }
  },
- "scan_day": "2026-12-22",
+ "scan_day": "2026-12-23",
  "trump_record": {
   "Iran / war / strikes": [
    4,
