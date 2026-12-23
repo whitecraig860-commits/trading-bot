@@ -1,6 +1,17 @@
 {
- "trade": null,
- "done": false,
+ "trade": {
+  "side": 1,
+  "t": "2026-12-23 13:40:07",
+  "entry": 674.66,
+  "qty": 1.9503,
+  "atr": 0.4642857142857305,
+  "best": 1.3400000000000318,
+  "exit": 675.4300000000001,
+  "exit_t": "2026-12-23 15:45:07",
+  "why": "time",
+  "pnl_usd": 1.5
+ },
+ "done": true,
  "sent": [],
  "checked": [
   "10:00",
@@ -19,7 +30,12 @@
   "12:10",
   "12:20",
   "12:30",
-  "12:40"
+  "12:40",
+  "13:00",
+  "13:10",
+  "13:20",
+  "13:30",
+  "13:40"
  ],
  "decisions": [
   {
@@ -309,6 +325,96 @@
     "choppy": true,
     "volatility": "Low",
     "rsi": 65.4
+   }
+  },
+  {
+   "t": "2026-12-23 13:00:03",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 673.67,
+    "vwap": 671.5,
+    "range_high": 672.91,
+    "range_low": 666.41,
+    "atr5m": 0.562,
+    "noise_band_pct": 0.999,
+    "trend": "Bullish",
+    "choppy": false,
+    "volatility": "Low",
+    "rsi": 55.8
+   }
+  },
+  {
+   "t": "2026-12-23 13:10:07",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 674.16,
+    "vwap": 671.59,
+    "range_high": 672.91,
+    "range_low": 666.41,
+    "atr5m": 0.525,
+    "noise_band_pct": 0.961,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 63.8
+   }
+  },
+  {
+   "t": "2026-12-23 13:20:07",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 674.14,
+    "vwap": 671.67,
+    "range_high": 672.91,
+    "range_low": 666.41,
+    "atr5m": 0.494,
+    "noise_band_pct": 0.984,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 54.2
+   }
+  },
+  {
+   "t": "2026-12-23 13:30:07",
+   "out": "no signal",
+   "why": "no breakout: needs a close beyond the opening range by 0.3 ATR, beyond VWAP and beyond the noise band",
+   "ind": {
+    "price": 674.66,
+    "vwap": 671.87,
+    "range_high": 672.91,
+    "range_low": 666.41,
+    "atr5m": 0.5,
+    "noise_band_pct": 0.972,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 62.6
+   }
+  },
+  {
+   "t": "2026-12-23 13:40:07",
+   "out": "entered",
+   "why": "breakout up: bought QQQ at 674.65",
+   "ind": {
+    "price": 674.65,
+    "vwap": 671.98,
+    "range_high": 672.91,
+    "range_low": 666.41,
+    "atr5m": 0.464,
+    "noise_band_pct": 0.924,
+    "trend": "Bullish",
+    "choppy": true,
+    "volatility": "Low",
+    "rsi": 57.4
+   },
+   "sig": {
+    "side": "L",
+    "trigger": "one-a-day breakout",
+    "qqq": 674.65
    }
   }
  ]
