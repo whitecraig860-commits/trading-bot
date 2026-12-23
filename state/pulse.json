@@ -105,55 +105,55 @@
   "QQQ": {
    "record": {
     "trend": {
-     "trades": 44,
-     "win_rate": 0.4318181818181818,
-     "avg_r": 0.30763836314092297,
-     "total_r": 13.53608797820061,
+     "trades": 51,
+     "win_rate": 0.43137254901960786,
+     "avg_r": 0.23383904749633924,
+     "total_r": 11.925791422313301,
      "sessions": 60
     },
     "orb": {
-     "trades": 54,
-     "win_rate": 0.4444444444444444,
-     "avg_r": 0.17742359520228249,
-     "total_r": 9.580874140923255,
+     "trades": 55,
+     "win_rate": 0.45454545454545453,
+     "avg_r": 0.19749299543826032,
+     "total_r": 10.862114749104318,
      "sessions": 60
     },
     "fade": {
-     "trades": 3,
-     "win_rate": 0.6666666666666666,
-     "avg_r": 0.6656249204480236,
-     "total_r": 1.9968747613440707,
+     "trades": 4,
+     "win_rate": 0.75,
+     "avg_r": 0.5111250444121828,
+     "total_r": 2.044500177648731,
      "sessions": 60
     },
     "vwap": {
-     "trades": 185,
-     "win_rate": 0.22702702702702704,
-     "avg_r": -0.020618122680375335,
-     "total_r": -3.8143526958694367,
+     "trades": 158,
+     "win_rate": 0.2721518987341772,
+     "avg_r": 0.04777635920979801,
+     "total_r": 7.548664755148085,
      "sessions": 60
     },
     "late": {
-     "trades": 46,
-     "win_rate": 0.15217391304347827,
-     "avg_r": -0.5627576217831048,
-     "total_r": -25.88685060202282,
+     "trades": 47,
+     "win_rate": 0.1702127659574468,
+     "avg_r": -0.5075979689963118,
+     "total_r": -23.857104542826654,
      "sessions": 60
     }
    },
-   "record_at": "2026-12-23T17:05:40.000167+00:00",
-   "last_bar": "2026-12-23 12:45:00-05:00",
+   "record_at": "2026-12-23T22:20:40.000158+00:00",
+   "last_bar": "2026-12-23 15:55:00-05:00",
    "brief_day": "2026-12-23",
-   "stance": "up|None",
-   "pending": "up|trend",
-   "pending_n": 2,
+   "stance": "up|trend",
+   "pending": null,
+   "pending_n": 0,
    "alerts": {
-    "2026-12-23": 1
+    "2026-12-23": 2
    },
    "changes": {
-    "2026-12-23": 1
+    "2026-12-23": 2
    },
-   "last_change_at": "2026-12-23T15:15:40.000299+00:00",
-   "stance_desc": "LEANING UP, not trending cleanly"
+   "last_change_at": "2026-12-23T17:55:40.000304+00:00",
+   "stance_desc": "TRENDING UP"
   },
   "IWM": {
    "record": {
@@ -309,19 +309,7 @@
    "last_change_at": "2026-11-13T00:20:40.000351+00:00"
   }
  },
- "trades": [
-  {
-   "symbol": "QQQ",
-   "approach": "trend",
-   "side": "long",
-   "signal_time": "2026-12-23 10:30:00-05:00",
-   "signal_price": 671.3800048828125,
-   "entry": 671.4110717773438,
-   "stop": 669.6303648391695,
-   "target": 674.9724856536923,
-   "opened_said": true
-  }
- ],
+ "trades": [],
  "closed": [
   {
    "symbol": "QQQ",
@@ -362,13 +350,52 @@
    "reason": "target",
    "r": 1.943554913399666,
    "money": 1.205143371479663
+  },
+  {
+   "symbol": "QQQ",
+   "approach": "trend",
+   "side": "long",
+   "signal_time": "2026-12-23 10:30:00-05:00",
+   "signal_price": 671.3800048828125,
+   "entry": 671.4110717773438,
+   "stop": 669.6303557525584,
+   "target": 674.9725038269144,
+   "opened_said": true,
+   "entry_time": "2026-12-23 10:35:00-05:00",
+   "risk": 1.7807160247853062,
+   "session": "2026-12-23",
+   "status": "closed",
+   "exit": 670.8599243164062,
+   "exit_time": "2026-12-23 10:35:00-05:00",
+   "reason": "closed back below VWAP",
+   "r": -0.34721345768187767,
+   "money": -0.3223077603821461
+  },
+  {
+   "symbol": "QQQ",
+   "approach": "trend",
+   "side": "long",
+   "signal_time": "2026-12-23 14:25:00-05:00",
+   "signal_price": 674.6900024414062,
+   "entry": 674.719970703125,
+   "stop": 674.1427955528712,
+   "target": 675.8743210036325,
+   "opened_said": true,
+   "entry_time": "2026-12-23 14:30:00-05:00",
+   "risk": 0.5771751502537654,
+   "session": "2026-12-23",
+   "status": "closed",
+   "exit": 675.8743210036325,
+   "exit_time": "2026-12-23 15:10:00-05:00",
+   "reason": "target",
+   "r": 1.8830996153582718,
+   "money": 0.563800424947559
   }
  ],
  "insiders_day": "2026-11-05",
- "summary_day": "2026-12-22",
+ "summary_day": "2026-12-23",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43651",
   "https://www.trumpstruth.org/statuses/43650",
   "https://www.trumpstruth.org/statuses/43649",
   "https://www.trumpstruth.org/statuses/43648",
@@ -767,7 +794,8 @@
   "https://www.trumpstruth.org/statuses/44067",
   "https://www.trumpstruth.org/statuses/44066",
   "https://www.trumpstruth.org/statuses/44068",
-  "https://www.trumpstruth.org/statuses/44069"
+  "https://www.trumpstruth.org/statuses/44069",
+  "https://www.trumpstruth.org/statuses/44070"
  ],
  "trump_checks": [],
  "trump_seeded": true,
