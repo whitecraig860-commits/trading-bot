@@ -35,3 +35,5 @@ date,bot,status,exp_side,live_side,exp_entry_t,live_entry_t,exp_entry,live_entry
 2026-12-22,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
 2026-12-23,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
 2026-12-23,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
+2026-12-24,shares_oneaday,match,0,0,,,,,,,,,,,,,,"no trade, as expected"
+2026-12-24,oneaday_options,not running,,,,,,,,,,,,,,,,no state file (bot not deployed or no trade)
