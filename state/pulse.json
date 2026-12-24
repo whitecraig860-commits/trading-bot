@@ -106,9 +106,9 @@
    "record": {
     "trend": {
      "trades": 51,
-     "win_rate": 0.43137254901960786,
-     "avg_r": 0.23383904749633924,
-     "total_r": 11.925791422313301,
+     "win_rate": 0.45098039215686275,
+     "avg_r": 0.2791235357634979,
+     "total_r": 14.235300323938393,
      "sessions": 60
     },
     "orb": {
@@ -126,10 +126,10 @@
      "sessions": 60
     },
     "vwap": {
-     "trades": 158,
-     "win_rate": 0.2721518987341772,
-     "avg_r": 0.04777635920979801,
-     "total_r": 7.548664755148085,
+     "trades": 156,
+     "win_rate": 0.27564102564102566,
+     "avg_r": 0.05714631205501229,
+     "total_r": 8.914824680581917,
      "sessions": 60
     },
     "late": {
@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-23T23:20:40.000272+00:00",
+   "record_at": "2026-12-24T04:40:40.000168+00:00",
    "last_bar": "2026-12-23 15:55:00-05:00",
    "brief_day": "2026-12-23",
    "stance": "up|trend",
@@ -396,7 +396,6 @@
  "summary_day": "2026-12-23",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43660",
   "https://www.trumpstruth.org/statuses/43659",
   "https://www.trumpstruth.org/statuses/43658",
   "https://www.trumpstruth.org/statuses/43657",
@@ -795,7 +794,8 @@
   "https://www.trumpstruth.org/statuses/44070",
   "https://www.trumpstruth.org/statuses/44071",
   "https://www.trumpstruth.org/statuses/44072",
-  "https://www.trumpstruth.org/statuses/44073"
+  "https://www.trumpstruth.org/statuses/44073",
+  "https://www.trumpstruth.org/statuses/44074"
  ],
  "trump_checks": [],
  "trump_seeded": true,
@@ -815,10 +815,10 @@
    "last": 1794459641.3043454
   },
   "nightly scan": {
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "tries": 1,
    "done": true,
-   "last": 1797985540.3994389
+   "last": 1798071940.723021
   },
   "weekly learning": {
    "day": "2026-12-18",
@@ -833,7 +833,7 @@
    "last": 1794465041.5383055
   }
  },
- "scan_day": "2026-12-23",
+ "scan_day": "2026-12-24",
  "trump_record": {
   "Iran / war / strikes": [
    4,
