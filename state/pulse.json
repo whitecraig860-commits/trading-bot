@@ -140,7 +140,7 @@
      "sessions": 60
     }
    },
-   "record_at": "2026-12-23T22:20:40.000158+00:00",
+   "record_at": "2026-12-23T23:20:40.000272+00:00",
    "last_bar": "2026-12-23 15:55:00-05:00",
    "brief_day": "2026-12-23",
    "stance": "up|trend",
@@ -396,9 +396,6 @@
  "summary_day": "2026-12-23",
  "scalper_day": "2026-11-05",
  "trump_seen": [
-  "https://www.trumpstruth.org/statuses/43650",
-  "https://www.trumpstruth.org/statuses/43649",
-  "https://www.trumpstruth.org/statuses/43648",
   "https://www.trumpstruth.org/statuses/43660",
   "https://www.trumpstruth.org/statuses/43659",
   "https://www.trumpstruth.org/statuses/43658",
@@ -795,7 +792,10 @@
   "https://www.trumpstruth.org/statuses/44066",
   "https://www.trumpstruth.org/statuses/44068",
   "https://www.trumpstruth.org/statuses/44069",
-  "https://www.trumpstruth.org/statuses/44070"
+  "https://www.trumpstruth.org/statuses/44070",
+  "https://www.trumpstruth.org/statuses/44071",
+  "https://www.trumpstruth.org/statuses/44072",
+  "https://www.trumpstruth.org/statuses/44073"
  ],
  "trump_checks": [],
  "trump_seeded": true,
